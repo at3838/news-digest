@@ -47070,6 +47070,38 @@
           "time": "23:19"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "date": "2026-12-01",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "輝達加強出口管制合規，要求海外資料中心回報設備位置",
+          "summary": "輝達宣布強化出口管制同國安合規，要求美國以外嘅 AI 資料中心業者用晶片追蹤工具 Fleet Intelligence 證明晶片身份同位置，畀美國商務部轄下 BIS 稽核；工具 2025 年推出，而家覆蓋超過 10 萬粒數據中心 GPU。公司另設法遵長、資安長同全球情報暨國安副總裁三個高層職位。",
+          "url": null,
+          "time": "00:21"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "Anthropic 延後下一代 AI 模型預訓練，強化安全防護",
+          "summary": "Anthropic CEO Amodei 發長文話，為咗安全，公司將下一代 AI 模型預訓練延後至少六週，仲會喺用新一代前沿模型協助開發後續模型之前，設 14 日等待期，減慢 AI 自我改進。佢亦呼籲國會立法，要求開發商評估風險、設 60 至 90 日強制等待期，並賦予政府暫停開發過於強大模型嘅權力。",
+          "url": null,
+          "time": "00:21"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "Summit 肺癌新藥三期試驗公布，ivonescimab 合併化療優於 Keytruda",
+          "summary": "Summit Therapeutics 公布同康方生物合作嘅肺癌新藥 ivonescimab 全球三期試驗 HARMONi-3 結果：603 名一線轉移性鱗狀非小細胞肺癌患者，ivonescimab 合併化療嘅無惡化存活期顯著優於 Keytruda 合併化療，風險比 0.70，中位數延長 4 個月；整體存活期期中分析呈有利趨勢。",
+          "url": null,
+          "time": "00:21"
+        }
+      ]
     }
   ]
 }
