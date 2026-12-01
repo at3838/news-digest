@@ -47748,6 +47748,132 @@
           "summary": "NVDA、AMD 同 Broadcom 三隻晶片股今日齊成焦點。",
           "url": "https://www.benzinga.com/markets/tech/26/12/63739531/what-is-going-on-with-nvidia-amd-broadcom-stocks-tuesday",
           "time": "14:06"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "黃仁勳今日閉門見國會議員",
+          "summary": "眾議院議員今朝閉門約見黃仁勳，問佢同前 Megaspeed 高層 Alice Huang 嘅婚外情——Alice Huang 據講俾中國最高情報機關招募。華盛頓正調查 Megaspeed 呢間所謂「neocloud」供應商係咪幫手將 Nvidia 晶片走私入中國，違反美國出口管制。",
+          "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "Nvidia 開三個新職位加強出口管制合規",
+          "summary": "Nvidia 尋日宣佈開三個新職位——首席合規官、首席安全官同全球情報及國家安全副總裁——加強出口管制合規。黃仁勳星期四會公開出席參議院銀行委員會。",
+          "url": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "黃仁勳：唔相信曾向 Alice Huang 提供敏感或機密資料",
+          "summary": "國會想問佢幾樣嘢：佢對 Alice Huang 間諜指控知幾多、佢嘅安全許可狀態點、點解佢冇收到所謂防禦性安全簡報。黃仁勳喺 FT 攞到嘅事先講稿入面話：「我唔相信我曾經向 Alice Huang 提供過任何關於 Nvidia 或者其他嘢嘅敏感或者機密資料。」",
+          "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "美國警告在華美企法律風險升溫",
+          "summary": "美國政府警告美國公司，中國新法規令喺中國做生意嘅法律風險提高咗。",
+          "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "特朗普家族 WLFI 代幣一星期跌 69%",
+          "summary": "特朗普家族嘅 World Liberty Financial 加密代幣過去一星期跌咗 69%，尋日跌到 $0.013 歷史新低。家族傳媒集團 TMTG 亦賣咗比特幣兼新借錢，去還差唔多 10 億美元債務。",
+          "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "Anthropic 新模型推遲至少六星期",
+          "summary": "Anthropic 將新 AI 模型工作推遲「至少」六星期去加強安全同保安，同時發表咗一份備受關注嘅格基加密（lattice-based cryptography）報告。",
+          "url": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "特朗普和平委員會話已達成協議派維和部隊去加沙",
+          "summary": "特朗普嘅 Board of Peace 話已達成「正式協議」，派國際維和部隊去加沙。",
+          "url": "https://www.ft.com/content/cc0be51d-2da6-45fd-9e6e-0d31ef72e677",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "馬斯克擴建 SpaceX 德州設施遇阻力",
+          "summary": "民主黨上個月「藍色浪潮」勝選之後，馬斯克擴建 SpaceX 德州設施面對新阻力。",
+          "url": "https://www.ft.com/content/268385eb-c630-4a93-a2d5-c91d2f35ad55",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "爭議石油大亨為同特朗普數十億美元交易辯護",
+          "summary": "具爭議嘅石油大亨 Alejandro Betancourt 喺 FT 訪問入面，為佢同特朗普嗰單備受爭議、價值數十億美元嘅交易辯護。",
+          "url": "https://www.ft.com/content/2586bde3-a1e1-463c-b5fc-0775e8512d28",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "美國頁岩油熱潮係咪完結？",
+          "summary": "美國頁岩業喺全美最大產油盆地 Permian 越嚟越難搵到新油源去取代抽乾咗嘅油井。Devon Energy 行政總裁 Clay Gaspar 話：「容易鑽嘅井我哋尋日已經鑽晒，剩低嘅都係難鑽嘅井。」呢個放緩威脅終結美國石油產量近 20 年嘅急速增長。",
+          "url": "https://www.ft.com/content/68be9c58-2789-4f90-aecc-6ff3f2374353",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "Nvidiagate 會點影響特朗普、共和黨、美中關係同美國增長引擎",
+          "summary": "Edward Luce 寫道。",
+          "url": "https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "前財長 Hank Paulson：監管機構必須審視 AI 生態系統入面唔透明嘅循環交叉投資",
+          "summary": "前財長 Hank Paulson 寫道：「監管機構必須審視目前大體上唔透明嘅 AI 生態系統入面嘅循環交叉投資，包括私人信貸曝險、軟性合約同資產負債表外承諾。」",
+          "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "Rana Foroohar：美國退休人士比想像中脆弱",
+          "summary": "Rana Foroohar 話美國退休人士比想像中脆弱，因為大家對股票財富嘅依賴前所未有咁高。",
+          "url": "https://www.ft.com/content/efac7d69-5804-409b-9ab7-a5eaefbfebca",
+          "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "FT",
+          "briefing": "FT White House Watch",
+          "title": "Ruchir Sharma：Kevin Warsh 需要終結「聯儲局兜底」",
+          "summary": "Ruchir Sharma 認為 Kevin Warsh 需要終結「聯儲局兜底」（Fed put），唔好再令央行習慣偏袒華爾街多過 Main Street。",
+          "url": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f",
+          "time": "14:19"
         }
       ]
     }
