@@ -47874,6 +47874,96 @@
           "summary": "Ruchir Sharma 認為 Kevin Warsh 需要終結「聯儲局兜底」（Fed put），唔好再令央行習慣偏袒華爾街多過 Main Street。",
           "url": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f",
           "time": "14:19"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "伊朗威脅打擊海灣美國 AI 數據中心，AI 泡沫軟肋",
+          "summary": "伊朗高官話如果美國再開戰，會針對海灣嗰啲美國 AI 數據中心，連阿布扎比嗰個 Stargate UAE 都點埋名；文章話海灣主權基金係撐起 AI 估值嘅大水喉，呢個係 AI 泡沫嘅軟肋。",
+          "url": "https://larrycjohnson.substack.com/p/iran-has-found-the-ai-bubbles-pressure",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "CoreWeave 五年違約機會 68%，AI 公司今年借債 5,990 億美元",
+          "summary": "債市而家計 CoreWeave 五年內違約機會有 68%，AI 公司今年借咗 5,990 億美元債，係上年兩倍幾；作者話依家似足 1987 年股災前嗰陣，估值冇人再提。",
+          "url": "https://georgenoble.substack.com/p/what-a-1987-meeting-at-fidelity-can",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "Trump Media 借 10 億美元買比特幣，債主可要求即刻還 8.835 億",
+          "summary": "Trump Media 借咗約 10 億美元買比特幣，而家股價跌到 3.96 美元，債主可以要求即刻還 8.835 億美元現金；同系加密公司 World Liberty 嗰隻 WLFI 跌咗 96%，為咗唔俾貸款斬倉，三日內賣走近 3,000 萬美元真資產。",
+          "url": "https://deanblundell.substack.com/p/the-grift-is-out-of-gas-inside-the",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "美國兩年幾最大宗銀行執笠，United Fidelity Bank 被 FDIC 接管",
+          "summary": "美國兩年幾以來最大宗銀行執笠，印第安納州 United Fidelity Bank 有 59 億美元資產，聯邦存款保險公司接管，First Citizens 接手，存款保險基金要蝕 18.3 億美元。",
+          "url": "https://badlands.substack.com/p/badlands-brief-965",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "AI 能力集中喺少數人手上，公司整體跟唔上",
+          "summary": "公司入面少數幾個人用 AI 做到成個部門嘅產量，但公司整體跟唔上；文章話 AI 而家仲係單打獨鬥式工具，組織要諗點樣先可以將呢啲能力變成全公司嘅優勢。",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "實測六隻前沿模型做 25 樣真實工作，Gemini 4 Neon 意外贏晒",
+          "summary": "實測六隻前沿模型做 25 樣真實工作，Google 嘅 Gemini 4 Neon 意外贏晒 GPT-6.2 同 Claude；不過作者話日常用最順手嘅始終係 Claude Opus 5.5，跑分同好用係兩回事。",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "Airbnb 令生產環境 LLM 出錯可以即日修好",
+          "summary": "Airbnb 整咗套方法，令生產環境嘅 LLM 出錯可以即日修好：評測結果快取重用，加埋細細個嘅針對性模型補丁，一個鐘內訓練好，唔使成個模型重訓。",
+          "url": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "未來 18 個月前沿實驗室做啲乜會決定成個世紀",
+          "summary": "未來 18 個月前沿實驗室做啲乜會決定成個世紀；作者列出十步，包括公開 AI 目標、大家一齊放慢節奏、將算力撥去對齊研究，同埋美中之間訂返套對齊協議。",
+          "url": "https://metatrends.substack.com/p/alignment-containment-and-fear",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "同一個模型擺入唔同 agent 框架變四隻完全唔同嘅 agent",
+          "summary": "同一個模型擺入唔同嘅 agent 框架會變成四隻完全唔同嘅 agent；文章用 30 幾幅圖拆解每隻框架點樣處理記憶、工具同埋會話。",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "time": "14:35"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "後訓練 18 個月內變前沿模型進步主力",
+          "summary": "作者分享幾場演講，講後訓練喺 18 個月內由配角變成前沿模型進步嘅主力；開放模型經濟而家面對嘅最大問題係點樣持續有錢去起下一代模型。",
+          "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+          "time": "14:35"
         }
       ]
     }
