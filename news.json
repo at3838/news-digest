@@ -49778,6 +49778,177 @@
           "summary": "兩個冒充 Microsoft 嘅 npm 套件藏咗竊密程式，開發者一開 Claude Code 就會再跑一次，GitHub 已經列為嚴重惡意程式。",
           "url": "https://www.threads.com/@whaleagent/post/DgdE5Z0k40u",
           "time": "18:58"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "title": "Fomo研究院：巴菲特先將 CEO 交棒畀 Greg Abel，兩個幾月前再將主席交畀仔 Howard",
+          "summary": "巴菲特先將 CEO 交棒畀 Greg Abel，兩個幾月前再將主席交畀仔 Howard；佢話散戶學唔到巴菲特嗰套，因為冇保險浮存金呢種近乎零成本嘅長期資金；最受用嗰句唔係「別人恐懼時我貪婪」，而係「冇人願意慢慢變富」。",
+          "url": "https://facebook.com/61573146584049/posts/pfbid0ZXcT5QX2odpHwSQZhJdYTjLH1TJanLoQTBjdcmD7Xjy2M6K844Gtizg4vF1T1V6Nl/",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "Pahud Hsieh：Muse 而家有三種瀏覽器",
+          "summary": "Muse 而家有三種瀏覽器：雲端瀏覽器適合放喺度跑長任務，Chrome 擴充功能用你電腦已登入嘅網站最方便，手機 In-App 瀏覽器就隨身處理最快。",
+          "url": "https://facebook.com/660510468/posts/pfbid02zPqevcebRTjeCskap6EZGjcsgHyHxEqf6p34JqEQh5FYoEeaGsBb8rpT1NYKPuZql/",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "胡嘉璽：AWS 喺 re:Invent 宣布企業可以經 AI Factories 喺自己數據中心跑 Claude",
+          "summary": "企業可以經 AI Factories 喺自己數據中心跑 Claude（Opus、Sonnet、Haiku），Nitro v7 保證 AWS 同 Anthropic 睇唔到數據；佢話要 2 億美金起跳。",
+          "url": "https://facebook.com/61579313407097/posts/pfbid0ujmGie66ziJ7yed8YXAqhBDSGZdYg7gmA19hTUbq7PoQ1HBpN8SNZZVxtq2bcmPBl/",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "金順歐：SentriPet 更新到 v2.8，幫你監測 Claude 額度",
+          "summary": "SentriPet 更新到 v2.8，幫你監測 Claude 額度，仲分享咗幾招：官方額度可以由 statusLine 攞到，換模型燒額度速度差好遠，唔同模型要按 API 價加權先計得準。",
+          "url": "https://facebook.com/groups/1224997379198346/permalink/1465206771844071/",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "RammCodes：有人用 Claude 整咗個 WSM",
+          "summary": "有人用 Claude 整咗個 WSM，原意係好似 WSL 咁喺 Windows 跑 macOS app，仲係好早期實驗階段，唔係所有 app 都得，自己試要自負風險。",
+          "url": "https://facebook.com/61554891783841/posts/pfbid0oXhTcSjAALtWdxTR2qKqpfneeSLvnvofhqEhySBhKCkUuu39R4jynd5zfpmR2Jsal/",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "蘋果妹：AI 幫手整 iPhone 捷徑",
+          "summary": "AI 幫手整 iPhone 捷徑，鈴聲、天氣鬧鐘 30 秒搞掂，仲有成份提示詞懶人包。",
+          "url": "https://facebook.com/reel/1019962917825648/",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@unusual_whales：高盛睇金價",
+          "summary": "高盛睇金價 2027 年底 $4,650、2028 年底破紀錄 $5,600；央行每月買 60 噸到 2028 年，加上聯儲局最終減息推動。",
+          "url": "https://x.com/unusual_whales/status/2128193983234834815",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@zerohedge：AI 資本開支推高核心通脹",
+          "summary": "引述 Jared Bernstein 嘅分析：AI 相關開支係核心商品通脹超標嘅主要動力之一，變成聯儲局新頭痛，需求側目標令加息壓力唔易消。",
+          "url": "https://x.com/zerohedge/status/2128122379628843232",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@zerohedge：司法部副部長 Blanche 話冇查 Nvidia",
+          "summary": "Blanche 話司法部冇就賣晶片調查 Nvidia；跟進今朝傳召做證人嗰單，Nvidia 係證人，唔係調查對象。",
+          "url": "https://x.com/zerohedge/status/2128201181411561867",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@zerohedge：美國財政部回購國債",
+          "summary": "收到 $75.775B 回購報價，只接受 $6B，42 隻合資格債券入面只揀咗 2 隻；目標係 2037–2046 年到期嘅票息債。",
+          "url": "https://x.com/zerohedge/status/2128203132148818253",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@zerohedge：記憶體價升係聯儲局加息原因之一",
+          "summary": "話大家而家先醒覺，破紀錄嘅記憶體價係聯儲局加息背後原因，同 Micron 話短缺持續到 2028 年互相呼應。",
+          "url": "https://x.com/zerohedge/status/2128202327693869265",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@theallinpod：Databricks CEO 話黑客用 AI agent 佔優",
+          "summary": "Databricks CEO 話黑客用 AI agent 有不對稱優勢；Jason 反駁話好人嗰邊算力多好多。",
+          "url": "https://x.com/theallinpod/status/2128181866826023014",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@theallinpod：CrowdStrike CEO 講北韓黑客應徵入職",
+          "summary": "北韓特工直接應徵遙距工，入職後將公司手提電腦寄去中間人地址，再由北韓經 VPN 登入；德州有個女人屋企被搜出約 80 部手提電腦，CrowdStrike 首 40 宗通知全部準確。",
+          "url": "https://x.com/theallinpod/status/2128153128721629642",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台夜晚",
+          "title": "@Jason：無人駕駛的士浪潮殺到，倫敦最難搞",
+          "summary": "FT 記者 John Reed 坐倫敦無人駕駛的士，講技術同普及挑戰；Jason 話好多人仲未意識到真實世界 AI 浪潮殺到，倫敦係最難搞一關。",
+          "url": "https://x.com/Jason/status/2128157847837900929",
+          "time": "19:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "Meet Kevin：Jensen is Screwing Men more than Bonnie Blue.",
+          "summary": "黃仁勳國會作供超過 11 個鐘，話唔相信 Alice Huang 係中國情報人員，唔少問題用「唔記得」「唔知」帶過；誓章最後一頁承認同 Alice Huang 有染，Kevin 話搵到證供矛盾。另外 The Information 話 Nvidia 伺服器積壓、租賃價跌，B200/B300 多年租約租金近幾星期跌 20–40%。",
+          "url": "https://www.youtube.com/watch?v=RofloZ7-vqM",
+          "time": "19:10"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "Meet Kevin：The Stock Market & Jensen.",
+          "summary": "ADP 11 月新增 7.6 萬職位，差過預期 8 萬；黃仁勳 12 小時閉門聽證，Kevin 話「大體上係雷聲大雨點小」，冇新料；Tesla/SpaceX 合併賭盤成交量升到 220 萬，Kevin 話年底前搞掂唔 likely。",
+          "url": "https://www.youtube.com/watch?v=wLjIgUSuHrI",
+          "time": "19:10"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "All-In Podcast：CrowdStrike CEO: AI Agent Swarms Can Compromise a Company in Three Hours",
+          "summary": "CrowdStrike CEO George Kurtz 話新出嘅 AI 攻擊框架，畀人設定目標之後，一班 agent 會自己做偵察、搵漏洞、寫攻擊程式、提權偷數據，唔夠三個鐘就攻陷成間公司；韓國銀行受襲嗰陣，搵到攻擊者用 agent 同時針對 200 間機構。",
+          "url": "https://www.youtube.com/watch?v=r7Vn17rFiK4",
+          "time": "19:10"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "pjfp：Enterprise AI Implementation Challenges: The 103 Pain Points Buyers Face",
+          "summary": "企業 AI 落地顧問整理咗買家電話入面提到嘅 103 個痛點，頭三位係公司根本冇內部工程師或者 CTO、請唔到識行業嘅 AI 工程師、寫 code 快但審查同上線慢；103 項入面冇一項話模型唔夠聰明，樽頸係核查唔係生成。",
+          "url": "https://pjfp.com/enterprise-ai-implementation-challenges-103-pain-points/",
+          "time": "19:10"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "pjfp：Noah Shinn on Instinct: Trust, No Ads and AI Costs Falling 10x",
+          "summary": "Instinct 創辦人 Noah Shinn 講佢嘅個人 AI 助手住喺 iMessage，唔賣廣告、只限邀請制；佢話服務成本每三個月跌 10 倍，12–18 個月內服務一個背景 agent 嘅成本會接近零。",
+          "url": "https://pjfp.com/noah-shinn-instinct-david-senra-trust-no-ads/",
+          "time": "19:10"
         }
       ]
     }
