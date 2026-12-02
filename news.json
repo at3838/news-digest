@@ -49184,6 +49184,78 @@
           "summary": "美國銀行維持 NuScale Power neutral 評級，目標價由 $12 劈到 $4，減幅三分之二；理由係股權大幅攤薄、部署時間推遲同收入預期下調。股價當日升約 3.5% 收 $3.85，消息係收市後先出，盤後微跌。",
           "url": "https://www.byteseu.com/2561727/",
           "time": "07:57"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "高盛：Delek US 目標價由 97 美元削至 72 美元",
+          "summary": "高盛更新美國煉油股模型，將 Delek US 目標價由 97 美元大削至 72 美元，跌幅約 26%，維持買入評級；削價反映第三季業績、管理層最新指引，以及煉油產能利用率、利潤率同商品價格預測的調整。",
+          "url": "https://www.tipranks.com/news/the-fly/delek-us-price-target-lowered-to-72-from-97-at-goldman-sachs-thefly-news",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "摩根大通：中國股市 2027 年展望，滬深 300 基本情景 4800 點",
+          "summary": "摩通係幾間大行之中對中國股市最樂觀，滬深 300 基本情景目標 4800 點，較 11 月 25 日收市有約 23% 上升空間；樂觀情景 5600 點，悲觀情景 3500 點。升幅主要靠盈利復甦帶動，唔係估值擴張；摩通預期滬深 300 每股盈利 2027 年升 13% 至 310 元人民幣，2028 年再升 16%。",
+          "url": "https://finance.biggo.com/news/6b0d4cef-a77e-4c9d-8931-d53a8a772f33",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "摩根大通：聯儲局料繼續加息，美債息升至 2027 年第一季",
+          "summary": "摩通環球利率策略主管話，聯儲局料繼續加息，利率向 4 厘中高段推進，12 月、明年 1 月同 3 月各加 25 點子；十年期美債息料升至 2027 年第一季約 5.10% 見頂，之後先至企穩回落，年底約 4.95%。",
+          "url": "https://www.morningstar.com/news/dow-jones/202612011487/us-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-update",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "美銀：企業軟件報告，睇好微軟同 SAP 等人工智能應用變現",
+          "summary": "美銀話最受惠人工智能應用普及同變現的企業軟件股，包括微軟、SAP、Salesforce、ServiceNow、Snowflake 同 MongoDB；報告話應用軟件開支未來幾年保持雙位數增長，Gartner 預測 2025 至 2030 年每年升 13.2%。",
+          "url": "https://www.tradingview.com/news/seekingalpha:281953b19094b:0-microsoft-sap-stand-among-top-global-software-names-as-ai-adoption-advances-bofa/",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "花旗：中國互聯網 2027 年上半年首選股，PDD 維持買入",
+          "summary": "花旗話中國互聯網板塊第三季業績之後進一步轉弱，但將 PDD 列為 2027 年上半年首選股之一，維持買入評級，目標價 143 美元，理由係盈利有反彈潛力、估值吸引同執行力強；同列首選的仲有美團同滿幫。",
+          "url": "https://www.ad-hoc-news.de/boerse/corporate-news/pdd-holdings-stock-citi-keeps-buy-high-risk-rating-usd143-target/70572227",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "瑞銀：金價 2027 年均價 4600 美元，年底目標維持 5000 美元",
+          "summary": "瑞銀將 2026 年底金價目標由 4500 美元下調至 4250 美元；2027 年均價預測由 4800 美元下調至 4600 美元，但 2027 年底目標維持 5000 美元不變。",
+          "url": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "德銀：Tesla FSD V15 接管率改善 25 倍，維持買入",
+          "summary": "德銀 11 月 30 日報告維持 Tesla 買入評級，目標價 420 美元；FSD V15 喺 11 月 21 日開始有限度推送，關鍵接管率較上一代改善 25 倍；留意返：Tesla 未公開接管率的基準數字，外界無法獨立核實 25 倍呢個講法。",
+          "url": "https://www.techflowpost.com/en-US/article/35862/deutsche-bank-tesla-fsd-v15",
+          "time": "08:54"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "滙豐：印度央行料 12 月加息 50 點子，回購利率升至 6 厘",
+          "summary": "滙豐經濟師預期印度央行 12 月會議加息 50 點子，回購利率升至 6 厘；10 月通脹 6.1%，第二季 GDP 增長 7.9%，兩者一齊支持加息；通脹料 11 月升至 6.4%，未來九個月平均約 6%。",
+          "url": "https://www.newkerala.com/news/a/rbi-likely-unveil-upwardly-revised-inflation-growth-forecasts-446.htm",
+          "time": "08:54"
         }
       ]
     }
