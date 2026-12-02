@@ -49058,6 +49058,114 @@
           "summary": "Nvidia 繼續大賣晶片，而呢啲晶片全部都要用電。文章介紹兩隻被市場忽略、喺 AI 供應鏈入面扮演角色嘅股份。",
           "url": "https://www.fool.com/investing/2026/12/01/beyond-nvidia-2-ai-stocks-the-market-is-overlooking/",
           "time": "07:26"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@unusual_whales：美國司法部向 Nvidia 發傳票，查晶片走私",
+          "summary": "據 Bloomberg 報道，美國司法部近幾星期向 Nvidia 發出傳票，協助調查先進晶片走私去中國嘅刑事案件；Nvidia 唔係調查目標，檢察官將佢當證人，索取有關 Super Micro 產品被轉移同新加坡雲端公司 Megaspeed 嘅資料。",
+          "url": "https://x.com/unusual_whales/status/2127954901133304057",
+          "time": "07:21"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@unusual_whales：黃仁勳作供話白宮曾向 Nvidia 攞 2,500 萬美元捐款",
+          "summary": "據議員向 CNN 透露，黃仁勳喺超過 11 小時作供中話，白宮另一人曾向 Nvidia 攞捐款做白宮宴會廳項目，而當時政府正審視晶片出口政策；兩黨議員對作供普遍唔滿意，完整謄本預計幾日內公開。",
+          "url": "https://x.com/unusual_whales/status/2127995454550053088",
+          "time": "07:21"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@elerianm：日圓弱勢逼近干預區間",
+          "summary": "日圓跌返 159 至 161 兌一美元，係 7 月底以嚟最弱，El-Erian 話已逼近歷來干預出現嘅區間；背後係美國強勁數據鞏固聯儲局下星期加息預期，美元指數升穿 104 創 20 個月新高。",
+          "url": "https://x.com/elerianm/status/2127900405468139954",
+          "time": "07:21"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@tbpn：約兩成美國成年人食過 GLP-1",
+          "summary": "調查話約 20% 美國成年人曾經用過 GLP-1 藥物，但 CDC 報告話過去 12 個月用過嘅約一成，45% 至 65% 用家喺首年內停藥，主因係貴同副作用。",
+          "url": "https://x.com/tbpn/status/2127899316794867778",
+          "time": "07:21"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@Jason：美國數據公司靜靜賣訓練數據俾中國",
+          "summary": "Jason 話喺討論緊晶片出口之際，美國數據公司靜靜將訓練數據賣俾中國，要堵塞呢個漏洞；美國訓練算力係中國 16 倍，唔應該將優勢拱手讓人。",
+          "url": "https://x.com/Jason/status/2127971269270528001",
+          "time": "07:21"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "今日焦點：黃仁勳國會聽證＋政府入股傳聞",
+          "summary": "黃仁勳星期一出席眾議院閉門聽證，否認向 Alice Huang 提供敏感資料，強調 Nvidia 遵守所有出口管制；Semafor 引述白宮官員話特朗普認真考慮美國政府入股 Nvidia，目前未展開談判，NVDA 週二收 $156.67，升 2.70%。Samuel 提醒，過去政府公開入股嘅 19 間公司，17 間消息後股價持續下跌。",
+          "url": null,
+          "time": "07:18"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "宏觀大市：標普連漲第五日，10 年期債息迫近 5%",
+          "summary": "標普收 7,404.20，升 0.81%，納指升 1.31%，AI 股繼續領漲；隱憂係 10 年期債息升到 5.05%，VIX 跌到 19.26。Samuel 話技術反彈能否延續，睇星期五非農、12 月 9 日聯儲局議息同黃仁勳聽證，現金係耐心的體現，唔係 All-in 時機。",
+          "url": null,
+          "time": "07:18"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "AI 半導體：Cerebras 同 Amazon 自研夾擊、記憶體生態系",
+          "summary": "Nvidia 同 Cerebras 合作攻 AI 推理，Cerebras 盤中一度暴漲 28%，收市升幅收窄至 17%，因為 Amazon 同日揭露 Trainium3SR 快 5.5 倍；YMTC NAND 市占升至 16%，Micron 週二升 5.96% 至 $731.58。",
+          "url": null,
+          "time": "07:18"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "財報同個股：Marvell、Credo、MongoDB、Okta 盤後齊跌",
+          "summary": "四間業績數字冇崩，但成長動能稍稍放慢半步，盤後跌 3.2% 至 8.4%；Tesla 獲 CLSA 上調至買入、目標價 $520，週二收 $424.46，升 2.59%；Amazon 發行 130 億美元可轉債支撐雲端同 AI 基建。",
+          "url": null,
+          "time": "07:18"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "ARK 披露：12 月 1 日減持 Palantir、加倉 SpaceX",
+          "summary": "ARK 六隻 ETF 披露：ARKW 買入 SpaceX 24,458 股，同時賣出 Tesla、CrowdStrike、Cloudflare 同 Palantir；Palantir 週二升 7.22% 之後，兩隻基金合共減持逾 4.3 萬股。",
+          "url": null,
+          "time": "07:18"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "商品：摩根大通下調金價預測、美國頁岩見頂",
+          "summary": "摩根大通將 2027 年金價預測下調至 $4,500，銀價 $56；HFI 話 EIA 過去五個月嘅產量「調整」全部係負數，實際產量約 1,375 萬桶/日，美國頁岩已經見頂。",
+          "url": null,
+          "time": "07:18"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "其他：大叔付費預覽、ChatMrLee 論黃仁勳事件",
+          "summary": "大叔兩封都係付費預覽，全文要登入；ChatMrLee 話黃仁勳事件要分清情緒同事實，創辦人可以係護城河嘅創造者，但唔一定係護城河本身；The Daily Upside、Beth Kindig、Terry Cheng 過去 24 小時未見新信。",
+          "url": null,
+          "time": "07:18"
         }
       ]
     }
