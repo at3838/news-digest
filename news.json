@@ -49409,6 +49409,69 @@
           "summary": "Cracker Barrel 虧損扭轉過嚟，仲上調全年展望。",
           "url": "https://www.benzinga.com/markets/earnings/26/12/63785180/cracker-barrel-turns-the-tables-on-losses-raises-annual-outlook",
           "time": "14:05"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "KBL 每日市況：標普連升三日，AI 晶片領漲",
+          "summary": "12 月 1 號標普 +0.81% 收 7,404.20、納指 +1.31%，連升三日，AI 晶片領漲，NVDA +2.7%、AMD +8.4%、BE +18.1%；ISM 55.4 同 JOLTS 770 萬都勝預期，十年債息重上 5.06%；今日睇 ADP 同收市後 Salesforce、Snowflake 業績。",
+          "url": "https://kbldestinations.substack.com/p/daily-market-report-12-01-26",
+          "time": "14:42"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "The Bull Sheet：納指四日彈一成，作者話短線已超買",
+          "summary": "納指四日由低位彈一成，QQQ 收 670.01 美元，升穿 20 日線；SPY 收 739.05 美元，重上 200 日線；作者話短線已超買，預期未來兩三日會有回吐，寧願等回落先買，唔追第四日。",
+          "url": "https://thebullsheet00.substack.com/p/nasdaq-ripped-10-in-four-days-watchlist",
+          "time": "14:42"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "Compounders Weekly：標普上週升 5.6%，係 2025 年 4 月以來最好一週",
+          "summary": "上週標普升 5.6% 至 7,297.49 點，係 2025 年 4 月以來最好一週，黃仁勳復職嗰日 NVDA 單日升逾三成；Dell AI 伺服器收入升 291% 至 220 億美元，訂單積壓 1,323 億美元。",
+          "url": "https://compoundersweekly.substack.com/p/stocks-post-their-best-week-since",
+          "time": "14:42"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "AI Controller：Anthropic 下一代前沿模型押後最少六週",
+          "summary": "Anthropic 將下一代前沿模型押後最少六週，由 11 月延至 1 月，Amodei 提議立法限速，包括遞歸自我改進設 60 至 90 日等候期；OpenAI 幾小時後亦出文話超級智能要留喺人類控制之下，但冇數字、冇執行機制。",
+          "url": "https://theaicontroller.substack.com/p/ai-daily-5-the-week-the-frontier",
+          "time": "14:42"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "AI Money Wire：Anthropic 押後新模型、SpaceX 同 Tesla 傳全股票合併",
+          "summary": "11 月 30 號嗰朝早嘅 AI 主線：Anthropic 押後新模型、SpaceX 同 Tesla 傳全股票合併、黃仁勳國會作供一週。",
+          "url": "https://aimoneywire.substack.com/p/anthropic-delays-next-model-spacex-tesla-merger-nvidia-nov-30-2026",
+          "time": "14:42"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "Embassy 長文：作者列五個 AI 股跌嘅原因",
+          "summary": "作者列五個 AI 股跌嘅原因，估值貴、循環融資、Anthropic 上市內部人沽貨、黃仁勳被炒風波、最終需求存疑；佢話最大風險其實係主權債市，到 2030 年代初股市可能仲有一輪大升。",
+          "url": "https://embassy.substack.com/p/ai-bubble-peril-and-promise-part",
+          "time": "14:42"
+        },
+        {
+          "date": "2026-12-02",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "PBL Future Labs：新模型個個有「思考掣」，推理過程未必講真話",
+          "summary": "新模型個個有「思考掣」，可以較長較短，但推理過程未必講真話，Anthropic 研究話模型平均只係 25% 至 39% 機會提及提示；學生抄住推理過程交功課，未必等於真係識。",
+          "url": "https://pblfuturelabs.substack.com/p/the-ai-that-shows-its-working",
+          "time": "14:42"
         }
       ]
     }
