@@ -51457,6 +51457,33 @@
           "summary": "Delores McGinty 評論（專欄文，觀點為主）：Anthropic 股價今朝升至 119.98 美元歷史新高，較 83 美元招股價高約 45%——Amodei 宣布主動推遲下一個訓練週期三日之後就創新高；佢引述數字話 Anthropic 上季收入約 170 億美元、經營虧損 5.67 億，OpenAI 收入約 100 億、調整後經營虧損 109 億，認為市場開始俾「機構成熟度溢價」，唔再淨係鬥快出模型。",
           "url": "https://deloresmcginty.substack.com/p/it-pays-to-be-the-calm-voice-in-ai",
           "time": "21:28"
+        },
+        {
+          "date": "2026-12-03",
+          "source": "Benzinga",
+          "briefing": "Benzinga收市後",
+          "title": "Anthropic 創歷史新高、網絡安全股大升，標普微升約 0.1%",
+          "summary": "Anthropic 股價創歷史新高、網絡安全股大升，標普 500 微升約 0.1% 收市；Salesforce 跌 7.8%，Bitcoin 全日跌幅收窄至約 8.6%。",
+          "url": "https://signalpro.markets/news/stock-market-today-anthropic-hits-record-high-as-cyber-stocks-soar-bitcoin-slides-vlqfx",
+          "time": "21:34"
+        },
+        {
+          "date": "2026-12-03",
+          "source": "Benzinga",
+          "briefing": "Benzinga收市後",
+          "title": "Bitcoin 急跌近 12%，資金轉去加密防護股",
+          "summary": "受 AI 同量子加密憂慮加國安局提醒影響，Bitcoin 一度跌近 12%，加密資產出現大規模清算；賣加密防護嘅 Cloudflare、Palo Alto 同 Quantinuum 就逆勢造好，資金一日內由風險資產轉去「解藥股」。",
+          "url": "https://www.tradingview.com/news/benzinga:326b6e5f8094b:0-bitcoin-crashes-12-on-ai-encryption-scare-cloudflare-palo-alto-and-quantinuum-cash-in/",
+          "time": "21:34"
+        },
+        {
+          "date": "2026-12-03",
+          "source": "Benzinga",
+          "briefing": "Benzinga收市後",
+          "title": "Rigetti 升近 7% 至 11.05 美元",
+          "summary": "量子運算股 Rigetti（RGTI）升近 7% 至 11.05 美元：國安局警告帶動成個量子板塊，加上公司獲 Riverlane 1,500 萬美元投資消息加持。",
+          "url": "https://www.tradingview.com/news/benzinga:d0890ae41094b:0-why-is-rigetti-computing-stock-surging-thursday/",
+          "time": "21:34"
         }
       ]
     }
