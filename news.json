@@ -51630,6 +51630,74 @@
           "time": "23:02"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "date": "2026-12-04",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "特斯拉同 SpaceX 據報力求聖誕節前宣布合併",
+          "summary": "CNBC 引述消息人士報導，Tesla 同 SpaceX 希望喺聖誕節前宣布合併，雙方特別委員會正密集談判；Tesla 董事長 Denholm 證實由佢主導 Tesla 嗰邊嘅特別委員會，但強調尚未達成協議。SpaceX 估值約 1.9 萬億美元、Tesla 約 1.7 萬億美元，若成事會係史上最大合併案，仲要過換股比例、Tesla 過半數流通股東支持同監管審查三關；呢單係據報消息，未有正式公布。",
+          "url": null,
+          "time": "00:17"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "黃仁勳聽證會後續",
+          "summary": "FinGuider 整理：黃仁勳話供應鏈複雜，晶片可能因此外流至中國，並坦承同 Alice Huang 嘅婚外情。參議員 Kennedy 質疑佢係咪真係咁天真，Warren 批評成件事係「重大國安與貪腐醜聞」、話聽證只係第一步；委員會暗示可能傳喚 Nvidia 董事會成員，政策壓力短期難消退。",
+          "url": null,
+          "time": "00:17"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "Meta 開賣 Muse Charm 口袋 AI 裝置，售價 299 美元",
+          "summary": "Meta 喺 Meta Lab 門市開賣專為 Muse AI 代理設計嘅口袋裝置 Muse Charm：2 吋 OLED 螢幕、續航最長 24 小時、包 12 個月 Verizon 5G 服務，撳掣就向 Muse 落指令，唔使開 App。彭博另報道，Meta 技術長 Bosworth 話會考慮出類似智能手機嘅手持裝置，之前擱置嘅智能手錶計劃亦因 Muse 而重新變得吸引。",
+          "url": null,
+          "time": "00:17"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "Finimize",
+          "briefing": "Finimize Daily（即時）",
+          "title": "AI 可能撬開加密幣嘅鎖",
+          "summary": "一班業界領袖同政府機構警告，而家嘅加密協議可能頂唔住 AI：國安局星期三敦促企業加快升級加密系統，理由係 AI 公司有咗可以削弱加密安全嘅「新發現」，蘋果、Google、微軟都支持呼籲。市場反應：Bitcoin 跌至兩年低位，加密股同 Bitcoin 星期四齊齊急跌；另一面網絡安全股受捧，Finimize 分析師偏好平台型大公司，旗下 CrowdStrike 上個月仲宣布計劃收購同組合另一隻 Zscaler。",
+          "url": null,
+          "time": "00:17"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "Finimize",
+          "briefing": "Finimize Daily（即時）",
+          "title": "美國消費者買嘢越來越揀擇",
+          "summary": "Dollar General 同 Kroger 上季銷售都差過預期：Dollar General 同店銷售升 3.1%，差過預期嘅 3.2%；Kroger 撇除燃料嘅同店銷售只升 0.1%，遠差過預期嘅 0.6%，兩間公司盈利都勝預期，但投資者盤前照樣沽貨。不過 Dick's、Dollar Tree、Best Buy 11 月尾公布嘅銷售都勝預期，黑色星期五全球網上銷售創新高、升 5%，結論係消費者冇停手，只係揀住嚟買。",
+          "url": null,
+          "time": "00:17"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "Finimize",
+          "briefing": "Finimize Daily（即時）",
+          "title": "研究精選：最好的投資可能喺冇人肯使錢嘅地方",
+          "summary": "Finimize 今日嘅深度分析講「資本周期」：每個投資熱潮都有個需求故事（鐵路、互聯網、AI），故事通常係真，但決定投資者賺幾多嘅往往係隨之而來嘅供應洪水——人人信同一個願景，錢就湧去起工廠、礦場、數據中心，新供應先係回報嘅關鍵；呢個鏡頭而家喺市場一角閃紅燈、其他角落閃綠燈。",
+          "url": null,
+          "time": "00:17"
+        },
+        {
+          "date": "2026-12-04",
+          "source": "Finimize",
+          "briefing": "Finimize Daily（即時）",
+          "title": "其他快訊：倫敦股市、Adobe 前瞻、11 月裁員",
+          "summary": "倫敦股市升 0.06% 收場，資金由科技股輪動走，觸發點係黃仁勳承認有晶片最終流入中國；Adobe 業績前瞻方面，RBC 預期第四季業績貼近預期，市場睇緊免費版變現、Creative Cloud 加價延遲，同 AI 成本對毛利嘅壓力；11 月企業裁員計劃跳升至 75,321 宗，市場環境同 AI 相關重組係最常引用嘅原因。",
+          "url": null,
+          "time": "00:17"
+        }
+      ]
     }
   ]
 }
