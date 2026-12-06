@@ -55378,6 +55378,51 @@
           "summary": "Goodman 嘅數據中心擴張被指係一個吸引嘅投資主題（Market Talk）。",
           "url": "https://www.tradingview.com/news/DJN_DN20261206000666:0-goodman-s-data-center-drive-represents-compelling-investment-thesis-market-talk/",
           "time": "22:00"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "美股開夜班：交易所推近 23 小時交易",
+          "summary": "由 12 月 6 日起，Nasdaq、紐交所 Arca、Cboe EDGX 等俾投資者每週五日、每日近 23 小時交易合資格美股同 ETF，隔夜時段美東晚 9 點至朝早約 4 點；隔夜成交暫時好薄、買賣差價闊，Finimize 提醒凌晨可以交易唔代表應該交易。",
+          "url": null,
+          "time": "23:16"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "巴菲特逝世，享年 96 歲",
+          "summary": "巴菲特 11 歲買第一隻股票，將一間掙扎中嘅紡織公司變成 1.2 萬億美元控股集團；1965 至 2025 年巴郡股價平均每年回報 19.7%，接近標普 500 嘅 10.5% 嘅兩倍；個人財富約 1,600 億美元，承諾捐出超過 99%。",
+          "url": "https://finimize.com/content/warren-buffett-legendary-oracle-of-omaha-died-at-96",
+          "time": "23:16"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "OpenAI 籌資目標降至 200 億美元，估值 1.25 萬億",
+          "summary": "ChatGPT 出道四年，OpenAI 據報將籌資目標由 300 億降到 200 億美元，估值 1.25 萬億美元，低過 Anthropic 上市嗰陣嘅 1.5 萬億；月收入同兩個月前一樣、較自己目標低 20%。Anthropic 就將下一個模型訓練推遲至少六週，話要確保安全可靠。",
+          "url": "https://app.finimize.com/content/openai-lowered-its-funding-target-and-valuation",
+          "time": "23:16"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "NSA 警告 AI 或令加密更易破解",
+          "summary": "星期三 NSA 喺 Apple、Google、微軟支持下，敦促機構升級加密（包括保護加密貨幣嗰種），因為 AI 公司嘅發現顯示 AI 可能令破解加密變得更容易。",
+          "url": "https://app.finimize.com/content/warnings-of-potential-encryption-cracks-sent-crypto-tumbling",
+          "time": "23:16"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "美國 11 月就業意外減少 6,000 份",
+          "summary": "星期五美國就業數字差過預期——經濟學家預期 11 月新增約 90,000 份工，最悲觀估計都有 39,000，結果係減少 6,000 份；交易員收窄咗對未來加息幅度嘅押注，但 12 月加息仍然被視為幾乎肯定。",
+          "url": null,
+          "time": "23:16"
         }
       ]
     }
