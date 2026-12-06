@@ -54874,6 +54874,96 @@
           "summary": "路透社引述目擊者報道，一架無人機撞向沙特阿拉伯首都利雅得嘅地標費薩利亞塔（Faisaliah Tower，高 267 米嘅商業大廈），撞擊後出現火球，胡塞武裝星期六曾威脅襲擊呢個目標；市場角度：中東地緣風險再升溫，要留意今晚期貨重開嗰陣油價同避險資產反應，同埋沙特會點樣回應。",
           "url": "https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/",
           "time": "15:54"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "輝達要快交 10-Q 先走出罰球區，Dan Ives",
+          "summary": "分析師 Dan Ives 話，輝達要快手交返份 10-Q，先可以令股價走出「罰球區」——申報一日未交，市場一日都當佢有問題咁定價。",
+          "url": "https://www.tradingview.com/news/seekingalpha:a23942e65094b:0-nvidia-needs-to-file-10-q-fast-to-get-the-stock-out-of-the-penalty-box-dan-ives/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "司法部話冇證據顯示輝達犯罪",
+          "summary": "司法部表示，手頭冇證據顯示輝達犯咗罪——雖然晶片出口審查愈收愈緊，但執法嗰邊暫時未有刑事把柄。",
+          "url": "https://www.tradingview.com/news/seekingalpha:c0f61a985094b:0-doj-says-it-doesn-t-have-any-evidence-of-nvidia-crimes-as-chip-export-scrutiny-grows/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "特朗普要求聯儲局今週大幅減息",
+          "summary": "特朗普公開要求聯儲局今個星期「大幅減息」，同市場而家全面預期嘅加息方向完全相反，議息前政治壓力再升溫。",
+          "url": "https://www.tradingview.com/news/seekingalpha:a9755f524094b:0-trump-calls-for-a-giant-fed-rate-cut-this-week/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "Jefferies Wood 睇年尾仍有升市空間",
+          "summary": "Jefferies 嘅 Wood 話，就算市場擔心 AI 開支，佢仍然睇到年尾有升市空間。",
+          "url": "https://www.tradingview.com/news/seekingalpha:4c73b1b4c094b:0-jefferies-wood-sees-scope-for-year-end-rally-despite-ai-spending-concerns/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "本週前瞻：多隻業績夾住議息同 CPI",
+          "summary": "本週市場前瞻：AVGO、GameStop、Adobe、Lululemon、COST 相繼出業績，夾住聯儲局議息同 CPI，係今年最密嘅一週。",
+          "url": "https://www.tradingview.com/news/stocktwits:08ebd8e31094b:0-what-to-expect-in-markets-this-week-avgo-gme-adbe-lulu-cost-earnings-fed-meeting-cpi-and-more/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "AI 加密恐慌令加密市場蒸發約 2,000 億美元",
+          "summary": "AI 加密恐慌繼續發酵，加密貨幣市場最多蒸發約 2,000 億美元市值。",
+          "url": "https://www.tradingview.com/news/cryptobriefing:9cc331312094b:0-crypto-sheds-up-to-200-billion-as-ai-encryption-fears-rattle-markets/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "NSA 後量子指引後黃金升 5%、Bitcoin 跌 26%",
+          "summary": "NSA 後量子指引之後，資金明顯換馬：黃金升約 5%，Bitcoin 同期跌約 26%。",
+          "url": "https://www.tradingview.com/news/cryptobriefing:2f8936c74094b:0-gold-gains-5-as-bitcoin-drops-26-after-nsa-s-quantum-directive/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "摩爾線程交付 20,000 張 GPU AI 集群",
+          "summary": "中國 GPU 商摩爾線程（Moore Threads）交付首個用 MTT S5000 嘅 20,000 張 GPU 單一 AI 運算集群，國產替代再行前一步。",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47H012:0-moore-threads-delivers-first-20-000-gpu-single-ai-computing-cluster-with-mtt-s5000/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "Tesla 本週：Cybercab 押注、晶片麻煩、歐洲銷量反彈",
+          "summary": "Tesla 本週回顧：馬斯克押注 Cybercab、晶片供應有麻煩，同時間歐洲銷量出現反彈。",
+          "url": "https://www.tradingview.com/news/benzinga:9db1a6694094b:0-this-week-in-tsla-elon-musk-s-cybercab-bets-chip-trouble-and-a-european-sales-rebound/",
+          "time": "16:59"
+        },
+        {
+          "date": "2026-12-06",
+          "source": "TradingView",
+          "briefing": "TradingView 新聞摘要（中午）",
+          "title": "美股走向近乎全日交易",
+          "summary": "美股正走向全日交易（近乎 24 小時），市場結構再變，流通量多咗但隔夜風險同價差問題亦會跟住嚟。",
+          "url": "https://www.tradingview.com/news/seekingalpha:05d7ac652094b:0-u-s-stocks-move-toward-all-day-trading-bringing-new-access-and-risks/",
+          "time": "16:59"
         }
       ]
     }
