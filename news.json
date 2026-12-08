@@ -58394,6 +58394,15 @@
           "summary": "Google 新圖像模型可以將一張圖分做背景、物件同文字圖層，用色碼精準改色，可以輸出透明背景同可編輯文字嘅向量檔，實測文字拼寫準確；但將圖縮細之後，內容憑證元數據會消失，只剩像素入面嘅浮水印。",
           "url": "https://pjfp.com/nano-banana-3-hands-on-google-image-model-layers/",
           "time": "19:05"
+        },
+        {
+          "date": "2026-12-08",
+          "source": "FT",
+          "briefing": "FT 突發新聞（即時）",
+          "title": "US regulators keep Citi under consent orders in setback for turnaround",
+          "summary": "美國監管機構最近幾星期通知花旗集團：喺銀行證明到有進一步進展之前，唔會撤銷嗰道懲罰性嘅監管同意令。呢個係花旗轉型計劃嘅又一次挫折——監管機構認為花旗做嘅嘢仲未夠，未達到解除懲罰措施嘅要求。",
+          "url": null,
+          "time": "20:00"
         }
       ]
     }
