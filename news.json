@@ -57032,6 +57032,38 @@
           "time": "23:15"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "date": "2026-12-08",
+          "source": "FinGuider",
+          "briefing": "FinGuider（即時）",
+          "title": "輝達股東入稟告董事會",
+          "summary": "股東 Rob Jennis 上星期五喺德拉瓦州衡平法院控告輝達董事會，指佢哋喺黃仁勳同 Alice Huang 嘅關係曝光後仍然俾佢回任，違反受託義務，求償範圍可能涵蓋舊年授權嘅 2,900 億美元回購計劃。副總統 Vance 7 號向記者講明：黃仁勳冇、亦從來冇受美國調查。",
+          "url": null,
+          "time": "00:30"
+        },
+        {
+          "date": "2026-12-08",
+          "source": "FinGuider",
+          "briefing": "FinGuider（即時）",
+          "title": "Verizon 兩筆收購共約 80 億美元",
+          "summary": "Verizon 以約 65 億美元收購光纖商 Fidium（網絡覆蓋 13 州約 200 萬戶，交易預計 2028 年初完成，屆時 Verizon 光纖服務擴至 39 州）；另以 15 億美元現金向 Array Digital Infrastructure 買 255 張頻譜執照，覆蓋 98 個區域市場。",
+          "url": null,
+          "time": "00:30"
+        },
+        {
+          "date": "2026-12-08",
+          "source": "FinGuider",
+          "briefing": "FinGuider（即時）",
+          "title": "聯儲局開今年最後一次議息會議，市場預期加息 25 點子",
+          "summary": "聯儲局今明兩日開今年最後一次議息會議，CME FedWatch 顯示加息 25 點子（上限去到 4.25%）機率約 94.9%。本周另一焦點係星期四嘅 11 月 CPI：市場預估按年 +3.7%，核心 CPI 預估由 2.6% 升至 2.9%。",
+          "url": null,
+          "time": "00:30"
+        }
+      ]
     }
   ]
 }
