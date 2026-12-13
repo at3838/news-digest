@@ -65517,6 +65517,281 @@
           "time": "21:59"
         }
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "date": "2026-12-13",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "移民資料庫疑洩露：哈里、梅根同多名前首相護照資料疑曝光",
+          "summary": "哈里、梅根同多名前首相嘅護照資料疑被曝光，政府已宣布檢視事件。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "首相 Andy Burnham 將公布十年計劃，BBC 新收費模式惹爭議",
+          "summary": "首相 Andy Burnham 將公布十年計劃，聲稱要扭轉緊縮；同時 BBC 新收費模式引起爭議，係今日多份星期日報章頭條。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "Ryanair 約 50 萬乘客資料外洩，Jet2 亦報第三方資料外洩",
+          "summary": "Ryanair 約 50 萬乘客資料外洩，Jet2 亦報有第三方資料外洩，航空公司數據安全再受關注。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "塞爾維亞軍火廠爆炸，1 死約 1,000 人受傷",
+          "summary": "塞爾維亞一間軍火廠爆炸，造成 1 死、約 1,000 人受傷。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "財經：英國 10 月 GDP 原地踏步，英倫銀行星期四議息料加息",
+          "summary": "英國 10 月 GDP 原地踏步（0%，預期 +0.1%），服務業收縮抵銷生產同建造增長，FTSE 100 星期五曾跌約 1.8%。英倫銀行星期四（12月17日）議息，市場約 87% 預期加息 0.25 厘去到 4.25%，通脹 10 月升至 3.6%，星期三先公布最新 CPI；英鎊兌美元星期五曾跌至 2026 年低位 1.2897，其後回升至約 1.292–1.296 區間，仍受強美元壓住。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "東岸跪婦的大城小事：輝達 10-Q 表外承諾三個月跳升至 5,180 億美元",
+          "summary": "深拆輝達壓線交嘅 10-Q：數字同 11 月業績會公布嘅一致，重點喺後面七千幾字——表外承諾三個月內由 3,860 億跳到 5,180 億美元，供應鏈同產能採購承諾單季增 1,110 億去到 3,900 億，已經大過過去 12 個月總收入；10-Q 罕有直白警告部分 neocloud 夥伴面臨融資延誤同數據中心基建挑戰。",
+          "url": "https://facebook.com/100071791046301/posts/pfbid0YNfxwhThJtgu6egV72D3LqR8mF5caKxm9E1q76FMnefBa9raBLxs6Htk2sLrizwol/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "偉大航道－李勁華：開源 CoGravity——一個 Windows profile manager 做 Antigravity 賬號隔離，一部機行多個賬號，唔使兩部機；佢強調方案同慳錢無關（20x 價錢等於 4 個 5x，開幾多個 plan 都慳唔到錢），純粹解決「一部機定兩部機」",
+          "summary": "開源 CoGravity——一個 Windows profile manager 做 Antigravity 賬號隔離，一部機行多個賬號，唔使兩部機；佢強調方案同慳錢無關（20x 價錢等於 4 個 5x，開幾多個 plan 都慳唔到錢），純粹解決「一部機定兩部機」",
+          "url": "https://facebook.com/100057938116151/posts/pfbid02pYgCwxLhoiaQVTDg3o6MKvp6JmEZrJbcRKSx24RHZhWZLci4mw4XrcC33VGY8Dpzl/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Kakashi Liu：用 Claude 做嘅免費 iPhone 剪片 App KakuCut 更新到 1.3.6——自動上字幕、勾走講錯嘅句子同長停頓，一撳就剪走，唔使上傳、飛航模式都剪到，另加主影片縮放同關鍵影格",
+          "summary": "用 Claude 做嘅免費 iPhone 剪片 App KakuCut 更新到 1.3.6——自動上字幕、勾走講錯嘅句子同長停頓，一撳就剪走，唔使上傳、飛航模式都剪到，另加主影片縮放同關鍵影格",
+          "url": "https://facebook.com/groups/1317626560441303/permalink/1466201928917098/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "一人公司研究所：實測邊幾間「免費網域」係真免費——條件係唔使錢、唔綁卡、可接 Cloudflare，試足一日成功攞到 3 個；重點係有自己門牌，平台改規則或者封賬都唔會冇咗入口，一個網域仲可以拆好多子網域俾唔同項目用",
+          "summary": "實測邊幾間「免費網域」係真免費——條件係唔使錢、唔綁卡、可接 Cloudflare，試足一日成功攞到 3 個；重點係有自己門牌，平台改規則或者封賬都唔會冇咗入口，一個網域仲可以拆好多子網域俾唔同項目用",
+          "url": "https://facebook.com/61588107756334/posts/pfbid022strQSzu8K3dXGhPA6PUgcTG13NYCGWitNtGmNiYK949Atkvd73UrbUPzmiFYoKml/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "金寧偉：用 Claude Code 唔夠三週整咗個免費 3D 裝潢模擬網站——心得係唔好俾 AI 睇 3D 截圖（視角一擋就誤判又燒 token），改俾文字報告（每件家具四邊剩幾多 cm、朝向、走道有冇卡）加自動測試驗位，截圖只睇光影；仲自己合成上萬張平面圖訓練咗個 7.5MB 細模型做辨識",
+          "summary": "用 Claude Code 唔夠三週整咗個免費 3D 裝潢模擬網站——心得係唔好俾 AI 睇 3D 截圖（視角一擋就誤判又燒 token），改俾文字報告（每件家具四邊剩幾多 cm、朝向、走道有冇卡）加自動測試驗位，截圖只睇光影；仲自己合成上萬張平面圖訓練咗個 7.5MB 細模型做辨識",
+          "url": "https://facebook.com/groups/1224997379198346/permalink/1475932680771480/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "一股GoodJob：專訪一個做咗 15 年 PM、唔識寫程式嘅人——先寫超過 20 萬字產品規格書，再用 Claude 同 ChatGPT 做出 AI 漫畫翻譯工具，上線冇耐單月收入破 1 萬美元；最難係譯文塞唔返入對話框、打鬥漫畫藝術字難認、韓式條漫版式唔同",
+          "summary": "專訪一個做咗 15 年 PM、唔識寫程式嘅人——先寫超過 20 萬字產品規格書，再用 Claude 同 ChatGPT 做出 AI 漫畫翻譯工具，上線冇耐單月收入破 1 萬美元；最難係譯文塞唔返入對話框、打鬥漫畫藝術字難認、韓式條漫版式唔同",
+          "url": "https://facebook.com/61564031484220/posts/pfbid0qk2Vw78rbFVUxT5q5sUDR9hQrmoycekWaBXY6VtSN6FgWZ2PTGfHzYtYNomRQbavl/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Aluan Wang：分享 Claude Duet 用法——主頻道做 PM 只負責聽需求、派工、驗收，底下開兩個頻道分管模型訓練同程式開發，真正動手嘅係屋企 4090 電腦上嘅 Claude Code session 遙距連返嚟；分工之後訓練同開發唔再互撞，可以同時行幾件事",
+          "summary": "分享 Claude Duet 用法——主頻道做 PM 只負責聽需求、派工、驗收，底下開兩個頻道分管模型訓練同程式開發，真正動手嘅係屋企 4090 電腦上嘅 Claude Code session 遙距連返嚟；分工之後訓練同開發唔再互撞，可以同時行幾件事",
+          "url": "https://facebook.com/1826535693/posts/pfbid02MADU49ikfk38gVrdFZxyV6A2ySTviSghYS2oBKcWoFBFFVsYA6Uf8y6tfJHKNbh4l/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "羅達老師：短片教用 Muse 專有信箱處理電郵——要佢睇邊封就轉寄邊封，佢只睇到轉過去嗰封，呢個就係最小權限原則；片入面講開通四步、訂房確認信點轉寄，同邊啲信絕對唔好轉",
+          "summary": "短片教用 Muse 專有信箱處理電郵——要佢睇邊封就轉寄邊封，佢只睇到轉過去嗰封，呢個就係最小權限原則；片入面講開通四步、訂房確認信點轉寄，同邊啲信絕對唔好轉",
+          "url": "https://facebook.com/reel/41189257617325044/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Yangsheng Chen：一個月改造 Metalio 電子紙做 AI 助理嘅實錄——刷社群韌體變繁體介面，接自己嘅 AI 助理，撳住講就查到行事曆、天氣同公司數字，待機輪播晨報、開會掛「會議中」牌；最卡係撳住錄音錄唔到，12 月 12 日合併上游 157 個衝突有 153 個靠一條規則自動解",
+          "summary": "一個月改造 Metalio 電子紙做 AI 助理嘅實錄——刷社群韌體變繁體介面，接自己嘅 AI 助理，撳住講就查到行事曆、天氣同公司數字，待機輪播晨報、開會掛「會議中」牌；最卡係撳住錄音錄唔到，12 月 12 日合併上游 157 個衝突有 153 個靠一條規則自動解",
+          "url": "https://facebook.com/groups/ereaderfamily/permalink/29653239774306141/",
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：Cramer 話 Rocket Lab 近排股價回落，反而造就一個值得認真睇嘅機會",
+          "summary": "Cramer 話 Rocket Lab 近排股價回落，反而造就一個值得認真睇嘅機會",
+          "url": "https://www.threads.com/@thestreet/post/Dg4L2GuDuJS",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：Eric Trump 持有嘅比特幣挖礦公司 American Bitcoin 股份價值由逾 9.9 億美元跌到約 2,000 萬美元，《福布斯》估計佢身家喺 15 個月內由約 13 億美元跌到約 2.7 億美元",
+          "summary": "Eric Trump 持有嘅比特幣挖礦公司 American Bitcoin 股份價值由逾 9.9 億美元跌到約 2,000 萬美元，《福布斯》估計佢身家喺 15 個月內由約 13 億美元跌到約 2.7 億美元",
+          "url": "https://www.threads.com/@whaleagent/post/Dg4HPl3k9Jj",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：Tesla 家用電池 Powerwall 更新韌體後拒絕用戶自己嘅充放電指令，有用戶報告經智能家居系統強制放電時被系統回覆未獲授權",
+          "summary": "Tesla 家用電池 Powerwall 更新韌體後拒絕用戶自己嘅充放電指令，有用戶報告經智能家居系統強制放電時被系統回覆未獲授權",
+          "url": "https://www.threads.com/@whaleagent/post/Dg4Fhrlk0kW",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "辺の美股筆記：Google Brain 共同創辦人話 AI 安全正被用作武器去攻擊開源模型，又話唔少重度用戶拒用 Claude，唔想支持被指想封閉獨大嘅 Anthropic 掌舵人",
+          "summary": "Google Brain 共同創辦人話 AI 安全正被用作武器去攻擊開源模型，又話唔少重度用戶拒用 Claude，唔想支持被指想封閉獨大嘅 Anthropic 掌舵人",
+          "url": "https://www.threads.com/@watanabe.wei/post/Dg4NbVZE8e-",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲新聞：比利時政府倒台、塞爾維亞軍火廠爆炸、烏俄停火訊號",
+          "summary": "比利時政府倒台：首相 De Wever 因五黨聯盟傾唔掂明年預算（2029 年前要削減 100 億歐元開支）星期六辭職，國王已接納，政府以看守形式運作；比利時財赤逾 GDP 5%，係歐洲最高之一。塞爾維亞一間軍火廠爆炸，造成 1 死、約 1,000 人受傷。烏俄方面再有停火訊號傳出，但歐盟成員國對繼續援烏嘅規模同方式仍有分歧。加泰隆尼亞獨立議題再次被提出，西班牙政局再添變數。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "英國新聞：希斯路第三跑道可能再延、10 月 GDP 原地踏步、護照資料疑外洩",
+          "summary": "希斯路第三跑道可能再延：首相 Burnham 冇公開支持呢個 490 億英鎊擴建，機場內部已準備將啟用時間由 2039 年再推遲到 2041–42 年嘅後備方案（官方口徑仍以 2039 年為主線）。經濟停滯：10 月 GDP 原地踏步（0%），低過預期嘅 +0.1%。皇室同前首相護照資料疑外洩，政府已宣布檢視事件。Ryanair 約 50 萬乘客資料外洩，Jet2 亦報告第三方資料外洩，航空業數據安全再受質疑。水務公司債務轉移安排同 BAE 新合約亦係今日報章話題。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲財經：英倫銀行同歐洲央行星期四同日議息，英鎊曾跌至今年低位",
+          "summary": "星期四（12月17日）英倫銀行同歐洲央行同日議息：英倫銀行市場約 87% 預期加息 0.25 厘去到 4.25%，星期三先公布最新 CPI。英鎊兌美元星期五曾跌至 2026 年低位 1.2897，其後回升至約 1.292–1.296，仍受強美元壓住。歐股星期五跟隨跌勢，市場等緊下星期連串央行決定。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@KobeissiLetter：信用卡息率同聯邦基金利率差距破紀錄",
+          "summary": "美國平均信用卡利率同實際聯邦基金利率嘅差距擴闊到 18.5 個百分點，係有紀錄以來最闊；即係聯儲局加息嘅成本大部分落咗消費者身上，銀行息差食到盡（尾段截斷，只報已核實部份）",
+          "url": "https://x.com/KobeissiLetter/status/2131894639019925828",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@KobeissiLetter：AI 正在接管全球出口",
+          "summary": "全球半導體出口第三季增加 820 億美元，去到破紀錄嘅 6,000 億美元；連續第六季上升，累計增加 3,340 億美元",
+          "url": "https://x.com/KobeissiLetter/status/2131834802928263558",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@biancoresearch：黏性通脹仍然高企",
+          "summary": "黏性 CPI（價格唔易跌嗰部分）三個月年率化升幅仍有 3.76%；佢話呢個係對抗通脹戰役嘅又一個不利訊號",
+          "url": "https://x.com/biancoresearch/status/2131841632324702250",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@unusual_whales：高盛追蹤到 20.8 萬宗 AI 裁員",
+          "summary": "高盛統計 2023 年 5 月以來有 208,000 宗裁員歸咎於 AI，最傷係市場推廣、平面設計、客戶服務同科技崗位；美國 call center 職位比趨勢低 39%（尾段截斷，只報已核實部份）",
+          "url": "https://x.com/unusual_whales/status/2131917267311165488",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@zerohedge：初級職位持續萎縮",
+          "summary": "ChatGPT 推出以來，初級職位人數跌咗 7.4%；高級職位人數反而升咗 1.4%",
+          "url": "https://x.com/zerohedge/status/2131971823705186679",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@Beth_Kindig：Anthropic 同 OpenAI 壟斷企業 LLM 開支",
+          "summary": "兩間公司估計佔企業 LLM API 總開支 86%，比去年嘅 67% 大幅上升；Anthropic 份額升幅最大（尾段截斷，只報已核實部份）",
+          "url": "https://x.com/Beth_Kindig/status/2131850899714683145",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@Beth_Kindig：AI 應用開支一年升逾四倍",
+          "summary": "AI 應用開支由 2025 年 190 億美元升到 2026 年至今 773 億美元；編程同聊天機械人佔成個市場 76%，編程開支升幅約 7 倍（尾段截斷，只報已核實部份）",
+          "url": "https://x.com/Beth_Kindig/status/2131835636944363795",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@SemiAnalysis_：先進封裝技術換代",
+          "summary": "2023 年台積電 CoWoS 晶圓有 98% 係 CoWoS-S，到 2030 年會跌到 3%；AI 晶片已經大過自己嘅封裝，接棒嘅係 CoWoS-L 同 EMIB-T 兩種技術",
+          "url": "https://x.com/SemiAnalysis_/status/2131902068990279769",
+          "time": "07:04"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@unusual_whales：《時代》年度人物背後嘅利益問題",
+          "summary": "《時代》行政總裁喺公布 Dario Amodei 做年度人物之前，投資咗 5,000 萬美元入 Anthropic；封面故事作者亦被指收過由 Anthropic 投資者資助嘅慈善機構嘅錢（尾段截斷，只報已核實部份）",
+          "url": "https://x.com/unusual_whales/status/2131880665541218752",
+          "time": "07:04"
+        }
+      ]
     }
   ]
 }
