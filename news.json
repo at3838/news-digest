@@ -66636,6 +66636,60 @@
           "summary": "CryptoQuant 估計，12 月 6 日比特幣「幣天銷毀」急升主要係幣安冷錢包調動造成，唔係長線持有人大手沽貨",
           "url": "https://www.tradingview.com/news/cryptobriefing:6a430ea15094b:0-binance-cold-wallet-moves-drove-most-of-bitcoin-s-dec-6-coin-days-destroyed-spike-cryptoquant-estimates/",
           "time": "22:01"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "Oracle 星期一出業績：AI 大買家仲俾唔俾得起錢成焦點",
+          "summary": "Oracle 增長最快業務已變成租算力畀 AI 公司，為交付大量 AI 合約大灑金錢起數據中心，資金一半靠再借、一半靠發新股；成盤生意好睇最大客戶 OpenAI 俾唔俾到錢，據報其銷售比目標低近兩成，Oracle 股價已由 2025 年 9 月高位跌約七成。",
+          "url": null,
+          "time": "23:15"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "Micron 星期四出業績：記憶體強勢仲維持到幾耐成焦點",
+          "summary": "Micron 係美國最大記憶體晶片商，AI 數據中心搶記憶體搶到供唔應求，股價由 2025 年初至今升約七倍；但投資者近排轉冷，股價已由 6 月高位回落約四成，部分記憶體產品價格已經企穩甚至回落，市場更重視展望。",
+          "url": null,
+          "time": "23:15"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "華爾街開通隔夜交易，美股近乎全日買賣",
+          "summary": "美國華爾街開通隔夜交易時段，連同正常、盤前盤後時段，好多美股而家可以一星期五日、每日 23 小時買賣；第一晚成交以科技股為主，但成交量同日間比仲係小巫見大巫。",
+          "url": null,
+          "time": "23:15"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "Tesla 同 SpaceX 終止合併談判",
+          "summary": "Tesla 同 SpaceX 終止合併談判——單交易原本會造就一間值超過 3.5 萬億美元嘅公司，會係史上最大交易，兩邊至少由 10 月傾起。",
+          "url": null,
+          "time": "23:15"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "記憶體市場部分環節降溫，長約同現貨價企穩甚至回落",
+          "summary": "最新數據顯示記憶體市場部分環節降溫，三大廠 Samsung、SK Hynix、Micron 所在嘅市場，長約價格停滯甚至下跌，數據中心用嘅 DRAM 現貨價亦開始企穩。",
+          "url": null,
+          "time": "23:15"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Finimize",
+          "briefing": "Finimize Weekly",
+          "title": "Nscale 暫停大型數據中心項目，Neocloud 融資受壓",
+          "summary": "英國 Nscale 暫停西維珍尼亞大型數據中心項目，嗰個項目係佢同 Anthropic 450 億美元交易嘅核心，公司話融資難排；上個月投資者要求 CoreWeave 債券回報近 18% 先肯持有，反映市場覺得呢類注碼風險高。",
+          "url": null,
+          "time": "23:15"
         }
       ]
     }
