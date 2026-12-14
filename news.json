@@ -66692,6 +66692,20 @@
           "time": "23:15"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "date": "2026-12-14",
+          "source": "突發財經新聞",
+          "briefing": "突發財經新聞 alert",
+          "title": "伊朗革命衛隊襲擊科威特美軍基地無人機通訊中心",
+          "summary": "伊朗革命衛隊（IRGC）聲稱，佢哋襲擊咗科威特 Ali Al Salem 空軍基地入面、美軍用嚟引導無人機嘅通訊中心；科威特軍方亦證實，防空部隊今朝正應對「敵對」無人機威脅，唔係得伊朗單方面吹噓。呢次係幾星期嚟首次有報道嘅伊朗襲擊科威特，IRGC 話係報復美軍周日晚空襲伊朗 Hengam 島一座通訊塔，美伊報復循環有再升級跡象。暫時未有傷亡或損毀報告；星期日晚美市未開，油價仍近 8 月低位（Bloomberg 話供應過剩暫時蓋過霍爾木茲風險），要留意星期一開市反應。",
+          "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
+          "time": "03:53"
+        }
+      ]
     }
   ]
 }
