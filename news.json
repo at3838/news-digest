@@ -68479,6 +68479,20 @@
           "time": "23:15"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "date": "2026-12-15",
+          "source": "突發財經新聞",
+          "briefing": "突發財經新聞 alert",
+          "title": "Nvidia 停付運多款 AI 晶片去中國，連合規型號都停",
+          "summary": "Reuters 獨家：Nvidia 已通知中國客戶，暫停付運幾款本身符合美國出口規則嘅 AI 晶片，包括 L20、RTX Pro 5000 同 RTX Pro 6000D，仲取消咗新款 RTX Pro 5500 原定 12 月嘅小批量付運，原因同幾耐都未講，Nvidia 暫時冇回應。呢次係策略大逆轉——背景係美國兩黨加強審查同出口管制違規調查嘅餘波，而中國／香港客戶上季就貢獻咗 110.5 億美元收入，ByteDance、阿里同騰訊之前更訂咗超過 300 萬張 RTX Pro 5500、總值逾 350 億美元；NVDA 係觀察名單核心股，中國收入同 AI 晶片供應鏈都會直接受影響，要留意開市後股價同其他晶片股反應。",
+          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+          "time": "05:23"
+        }
+      ]
     }
   ]
 }
