@@ -75454,6 +75454,348 @@
           "summary": "美銀話網絡安全股今年係最好嘅一年，睇好 CrowdStrike 同 Palo Alto Networks。",
           "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64302068/cybersecurity-stocks-best-year-bank-of-america-buy-crowdstrike-palo-alto",
           "time": "17:30"
+        },
+        {
+          "briefing": "Threads 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "紐約時報報道，輝達董事會向國會解釋，決定請回黃仁勳做執行長，係因為冇明顯接班人選，驚冇咗佢會影響公司前景。",
+          "time": "18:58",
+          "title": "watanabe.wei：輝達董事會向國會解釋請回黃仁勳，話冇明顯接班人",
+          "url": "https://www.threads.com/@watanabe.wei/post/DhGaglqk64X"
+        },
+        {
+          "briefing": "Threads 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "記憶體價格開始回落，篇文探討呢個變化對 Micron 嘅業績同前景意味住啲乜。",
+          "time": "18:58",
+          "title": "TheStreet：記憶體價格開始回落，對 Micron 前景意味住啲乜",
+          "url": "https://www.threads.com/@thestreet/post/DhGYf3ZFDJp"
+        },
+        {
+          "briefing": "Threads 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "價值股跑贏增長股嘅幅度，係 2000 年以來最大。",
+          "time": "18:58",
+          "title": "StockSharks：價值股跑贏增長股幅度係 2000 年以來最大",
+          "url": "https://www.threads.com/@stocksharks/post/DhGQ43VDVAs"
+        },
+        {
+          "briefing": "Threads 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "微軟打算喺 2027 年底前，將核心產品同服務轉用後量子加密，比原定 2029 年目標提早兩年。",
+          "time": "18:58",
+          "title": "StockSharks：微軟 2027 年底前轉用後量子加密，提早兩年",
+          "url": "https://www.threads.com/@stocksharks/post/DhGZF9gkdBv"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "Google 推出新 AI 模型 Gemini Helium，話比自家 Hydrogen 更快更平，預設設定下表現追平對方最高分，但輸出 token 少逾四成，即日登陸 Gemini 應用程式同 API。",
+          "time": "18:58",
+          "title": "WhaleAgent：Google 推出 Gemini Helium，更快更平",
+          "url": "https://www.threads.com/@whaleagent/post/DhGb6ljk_Or"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "Google 同意就同聯邦貿易委員會嘅和解俾 10 億美元民事罰款，金額創紀錄，學校仲可以揀用冇 AI 總覽功能嘅搜尋版本。",
+          "time": "18:58",
+          "title": "Yahoo Finance：Google 同意就 FTC 和解俾 10 億美元罰款",
+          "url": "https://www.threads.com/@yahoofinance/post/DhGXZtJFKY0"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "字節跳動旗下 Dreamina 推出 AI 影片模型 Seedance 2.6，生成一秒影片限時 0.053 美元起，今日全球上線，仲有更平嘅輕量版。",
+          "time": "18:58",
+          "title": "WhaleAgent：Dreamina 推出 AI 影片模型 Seedance 2.6",
+          "url": "https://www.threads.com/@whaleagent/post/DhGaMxOk7-T"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "OpenAI 公布語音模型 GPT-Live-1.2，可以一邊聽、一邊講、一邊睇鏡頭畫面，ChatGPT 亦新增咗 15 款聲音。",
+          "time": "18:58",
+          "title": "TestingCatalog：OpenAI 公布語音模型 GPT-Live-1.2",
+          "url": "https://www.threads.com/@testingcatalog/post/DhGSlZpDfCy"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "Grok 機械人登陸 Apple CarPlay，用家可以喺車機熒幕用語音叫佢做嘢，隨 Grok 流動版 1.32.0 一齊推出。",
+          "time": "18:58",
+          "title": "TestingCatalog：Grok 機械人登陸 Apple CarPlay",
+          "url": "https://www.threads.com/@testingcatalog/post/DhGVDBaCbCW"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "Anthropic 喺 GitHub 開源實驗程式語言 Rattle，想喺 AI 寫出大部分程式碼嘅年代證明程式正確無誤，官方話只屬研究預覽，唔會有人維護。",
+          "time": "18:58",
+          "title": "WhaleAgent：Anthropic 開源實驗程式語言 Rattle",
+          "url": "https://www.threads.com/@whaleagent/post/DhGWxB1k99n"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "矽谷投資人 Elad Gil 發表長文，預測 AI 進步到 2027 年可能加速 10 倍，又話未來兩年只有約 1% 人會大幅加速；馬斯克三日內第二次喺佢帖文底下留言附和。",
+          "time": "18:58",
+          "title": "fox.hsiao：Elad Gil 預測 AI 到 2027 年可能加速 10 倍",
+          "url": "https://www.threads.com/@fox.hsiao/post/DhGSTJXTLtx"
+        },
+        {
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Threads",
+          "summary": "Anthropic 有研究員私下分享咗 41 項主張嘅 Lean 證明，包括 abc 猜想，但嗰 1,450 萬行程式碼被刻意混淆，俾人批評係反科學做法。",
+          "time": "18:58",
+          "title": "Quanta Magazine：Anthropic 研究員私下分享 41 項主張 Lean 證明惹批評",
+          "url": "https://www.threads.com/@quantamag/post/DhGWwyKnVVf"
+        },
+        {
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "代管帳戶今日開始新實驗，將交易政策寫成結構化規則（expression），由評估器每 15 秒自動比對執行，純價格規則自動辦、需要判斷嘅只發警報由人決定，靈感嚟自 FTX 以前嘅量化空間。",
+          "time": "19:02",
+          "title": "Pahud Hsieh：代管帳戶新實驗，交易政策寫成結構化規則自動執行",
+          "url": "https://facebook.com/660510468/posts/pfbid07UhXYfqHHM9JriRwDvb4q53uBA4tDoC2YhZ5mTsatYA8skHZA74DTT2nnGYE1m2Wl/"
+        },
+        {
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "福特科隆廠工人罷工要求加薪 5%，唔夠一個月福特就宣佈呢間百年工廠 2028 年 6 月停產；德國每輛車勞工成本約 3,300 美元，中國唔夠 600 美元，差五倍半。",
+          "time": "19:02",
+          "title": "Fung Chi-ching Jacky：福特科隆百年廠罷工後宣佈 2028 年停產",
+          "url": "https://facebook.com/622323948/posts/pfbid0tT5D1xHNd71FTSzjxUDEesPjR9JZYmemNyWr3sNsyZYbbSurbpoko599WCB5zxSVl/"
+        },
+        {
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "話 AI 股票成為頗具吸引力嘅買入標的（帖文有註明唔構成投資建議）。",
+          "time": "19:02",
+          "title": "吉米投資理財補給站 Ver2.0：AI 股票成為頗具吸引力買入標的",
+          "url": "https://facebook.com/61565088683715/posts/pfbid0o2sn87YsYbWwbrEedLgeNz9RMBnjaqHavVJSn12WrKegvjVfYuuXEzDwsGD9Ftjkl/"
+        },
+        {
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "Mistral 5 攞到中國以外開放權重模型最高分，細模型 Nano 可以喺單張 GPU 行，資安可以自己管理。",
+          "time": "19:02",
+          "title": "TechOrange 科技報橘：Mistral 5 攞中國以外開放權重模型最高分",
+          "url": "https://facebook.com/100064882260014/posts/pfbid0ZJ5XkDN6KY5RsaXSveCoRG8tUDQyDj6teW78KfEe33htcBydd9DLypoDWUzP9NmCl/"
+        },
+        {
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "Claude 免費推出 AI 語音輸入功能，幾乎所有 App 都用得，仲識自動修正口誤，直接挑戰 Typeless、Wispr Flow 呢類付費工具。",
+          "time": "19:02",
+          "title": "電腦王阿達：Claude 免費推出 AI 語音輸入，挑戰付費工具",
+          "url": "https://facebook.com/100044581292684/posts/pfbid0BkpoH8bEYJMDM7ib5cijjWjgvsi5gZgqi1pVmXXHPhow9c85oix9DnDqfFibhbAnl/"
+        },
+        {
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "Anthropic 分享 Claude Code 最佳實踐——執行指令前用 auto mode 判斷風險、搵另一個冇睇過實作過程嘅 Claude 審查程式碼、收工前用 Stop hook 跑驗收測試，唔過就交返去繼續修。",
+          "time": "19:02",
+          "title": "Maple Kuo：Anthropic 分享 Claude Code 最佳實踐",
+          "url": "https://facebook.com/groups/1224997379198346/permalink/1480879830276765/"
+        },
+        {
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "Facebook",
+          "summary": "感嘆模型同算力吞食一切，而家仲出現專為 LLM 而設嘅新程式語言；冇能源冇算力嘅公司同國家，機會越嚟越少。",
+          "time": "19:02",
+          "title": "大齡工程師：模型同算力吞食一切，冇能源冇算力機會越嚟越少",
+          "url": "https://facebook.com/100043063376584/posts/pfbid0WpaQjueESeERL6bUjBnZcAKTLvc9PNKhW1M3MSYEUuD4PnXDXT1e9gzZsediCzaEl/"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "標普升穿 7,300，係 12 月 4 日以嚟首次，今日升 1.4%；納指一百由 48 小時前低位累計反彈 7%。佢哋話市場重拾信心，Lutnick 聽證呢關過咗，結果算係最好嗰種。",
+          "time": "19:03",
+          "title": "@KobeissiLetter：標普升穿 7,300，今日升 1.4%",
+          "url": "https://x.com/KobeissiLetter/status/2133967275057418604"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "標普自星期二低位三日反彈超過 6%，疫情以嚟只有一次三日升幅大過今次；技術上，12% 調整之後出現雙底形態。",
+          "time": "19:03",
+          "title": "@biancoresearch：標普三日反彈超過 6%，調整後現雙底",
+          "url": "https://x.com/biancoresearch/status/2133986851312832618"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "標普兩日廣度有望係 2025 年 4 月以嚟最強；羅素 1000 入面有 112 隻股自星期二收市以嚟升超過 10%，但佢哋 10 月至 12 月中嗰段普遍跑得差。",
+          "time": "19:03",
+          "title": "@bespokeinvest：大市廣度強勁，112 隻股兩日升逾 10%",
+          "url": "https://x.com/bespokeinvest/status/2133986158975524976"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "12 月密歇根消費者信心終值 56.4，好過初值 55.7 同上次 51.5，現況同預期分項都改善；不過 11 月領先經濟指標跌 0.5%，差過預期嘅跌 0.1%。",
+          "time": "19:03",
+          "title": "@LizAnnSonders：12 月密歇根消費者信心終值 56.4 勝預期",
+          "url": "https://x.com/LizAnnSonders/status/2133949992331329624"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "中國十年期國債息跌到 1.48 厘歷史新低，2026 年以嚟累計跌咗 40 個基點；同期日本十年債息反方向上升，中日債息走勢完全背馳。",
+          "time": "19:03",
+          "title": "@KobeissiLetter：中國十年期國債息跌到 1.48 厘歷史新低",
+          "url": "https://x.com/KobeissiLetter/status/2133979606419972300"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "建商 Lennar 上季只賺 1,400 萬美元，去年同期係 4.9 億，季度盈利大跌 97%；股價業績後跌 7%，樓市弱勢再有實證。",
+          "time": "19:03",
+          "title": "@unusual_whales：建商 Lennar 季度盈利大跌 97%",
+          "url": "https://x.com/unusual_whales/status/2133980864564339145"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "Nike 據報凍結招聘兼削減員工出差開支，消息嚟自彭博，距離佢哋公佈差勁業績唔夠 24 小時，銷售下滑之下開始節流。",
+          "time": "19:03",
+          "title": "@KobeissiLetter：Nike 據報凍結招聘兼削減出差開支",
+          "url": "https://x.com/KobeissiLetter/status/2133993071616438339"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "高盛圖表拆解下半年股市有幾慘，標題直頭話「三日唔見咗六個月」；同場仲有篇文講黃金係「破碎金融系統嘅測謊機」，列咗五個 sanity check。",
+          "time": "19:03",
+          "title": "@zerohedge：高盛圖表拆解下半年股市走勢",
+          "url": "https://x.com/zerohedge/status/2133993997920088522"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "今個星期美國數據顯示「K 型經濟」唔再只係需求面故事，供應面因素嘅角色越嚟越大（帖文後段截斷，只報已核實部分）。",
+          "time": "19:03",
+          "title": "@elerianm：美國「K 型經濟」唔再只係需求面故事",
+          "url": "https://x.com/elerianm/status/2133917828671496401"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "智能體 AI 會令傳統 DRAM 需求急升：數以千計甚至百萬計同時運行嘅 agent 工作負載，全部要快速存取上下文同工具輸出，記憶體需求唔再只係 HBM 嗰邊嘅事。",
+          "time": "19:03",
+          "title": "@Beth_Kindig：智能體 AI 會令傳統 DRAM 需求急升",
+          "url": "https://x.com/Beth_Kindig/status/2133970803100467342"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "引述 Western Digital 講 HDD 對 SSD 嘅資本強度差距：快閃記憶體嘅資本強度係傳統硬碟嘅 50 倍，要生產同等容量，兩者投資規模完全唔同級數。",
+          "time": "19:03",
+          "title": "@Beth_Kindig：HDD 對 SSD 資本強度差距達 50 倍",
+          "url": "https://x.com/Beth_Kindig/status/2133963297837761002"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "Larry McDonald 話 AI 數據中心熱潮嘅問題唔係需求，係融資：算力需求無窮，但要靠融資先買得起；佢形容聯儲局喺槓桿過高嘅系統入面「玩火」。",
+          "time": "19:03",
+          "title": "@Convertbond：AI 數據中心熱潮問題唔係需求，係融資",
+          "url": "https://x.com/Convertbond/status/2133949845635248516"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "Google AI Ultra 嘅用量額度，按 Gemini Helium API 價計值每月 10,416 美元，訂閱價只係 200 美元，即係額度價值係售價嘅 52 倍。",
+          "time": "19:03",
+          "title": "@SemiAnalysis_：Google AI Ultra 額度價值係售價 52 倍",
+          "url": "https://x.com/SemiAnalysis_/status/2134000809830412641"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "初步實測 Gemini Helium 印象非常好，細模型進步到呢個地步令人驚訝；佢拎自己幾個月前拍嘅一條假片嚟試佢嘅理解能力。",
+          "time": "19:03",
+          "title": "@emollick：初步實測 Gemini Helium 印象非常好",
+          "url": "https://x.com/emollick/status/2133973655617150994"
+        },
+        {
+          "briefing": "X財經台（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "X財經台",
+          "summary": "過去 48 小時 AI 界大事連連，Anthropic、Google、OpenAI、Nvidia 都有大新聞，其中一單係四個州起訴 OpenAI、Anthropic、Google、Meta 同 SpaceX（帖文列表後段截斷）。",
+          "time": "19:03",
+          "title": "@rowancheung：過去 48 小時 AI 界大事連連",
+          "url": "https://x.com/rowancheung/status/2133963505602855414"
+        },
+        {
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "YouTube",
+          "summary": "片段講一項叫「Astra」嘅 AI 技術，可以同時分析唇部動作、語音同面部微表情嚟偵測謊言；主持 Patrick Bet-David 認為 AI 令隱藏謊言越嚟越難，政客同公眾人物嘅舊言論將會無所遁形，同時 AI 可協助還原被銷毀文件，透明度會被迫提高，但私隱同被誤判風險未有深入交代。",
+          "time": "19:04",
+          "title": "Valuetainment：This AI Just Ended PRIVACY Forever（PBD Podcast 精華片段）",
+          "url": "https://www.youtube.com/watch?v=r-kpQ95AdXA"
+        },
+        {
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "YouTube",
+          "summary": "訪問 Blue Owl 聯席行政總裁 Marc Lipschultz：私人信貸填補咗銀行退場留低嘅缺口，變成主流融資方式；AI 時代數據中心同電力需要長期資本，Blue Owl 同 Meta 合作起數據中心，另類資產管理公司由融資方變成基建共建方。",
+          "time": "19:04",
+          "title": "a16z：How Blue Owl Went From Lending Money to Building Data Centers With Meta",
+          "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4"
+        },
+        {
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "YouTube",
+          "summary": "2026 年係入侵同盜竊最嚴重嘅一年，但攻擊者全部係繞過加密，冇一單係破解數學本身，比特幣基礎層全年冇丟失過一枚幣；開發者兩星期內交出升級方案 Waystone，應對 256 位元橢圓曲線風險，持幣者十日內將約 91.9 萬枚比特幣搬去更安全地址。",
+          "time": "19:04",
+          "title": "pjfp 文章：2026 年乜都俾人黑入，唯獨比特幣冇事",
+          "url": "https://pjfp.com/everything-hacked-2026-except-bitcoin/"
+        },
+        {
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "date": "2026-12-18",
+          "source": "YouTube",
+          "summary": "Google 推出 Gemini Helium，平、快嘅執行型模型，定價同五星期前 Hydrogen 一樣，賣點由每 token 價轉去每任務成本，預設思考等級下輸出 token 少逾 40%；但 xhigh 等級下非常 verbose、成本反而貴過 Hydrogen，平定貴視乎思考等級，紀律指標改善先係重點。",
+          "time": "19:04",
+          "title": "pjfp 文章：Gemini Helium：Google 五星期就換走 Hydrogen，同價接替",
+          "url": "https://pjfp.com/gemini-helium-google-pricing-benchmarks-hydrogen/"
         }
       ]
     }
