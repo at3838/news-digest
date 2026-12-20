@@ -77588,6 +77588,78 @@
           "summary": "美銀將 Micron 目標價 $950→$1,100，維持 Buy。業績之後調高銷售預測 2%、每股盈利預測 5%，話 HBM 需求強，繼續列做 2027 年半導體首選。",
           "url": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-micron-stock-price-target-after-earnings",
           "time": "07:54"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "高盛：美國數據中心電力容量 2027 年料大增",
+          "summary": "高盛估美國數據中心電力容量 2027 年增加約 28 吉瓦，總容量升至 92 吉瓦；電力容量係 AI 基建擴張嘅硬約束，電網同發電投資要繼續加速，先追得上數據中心需求。",
+          "url": "https://www.devdiscourse.com/article/business/4023300-us-data-center-power-capacity-likely-to-rise-by-28-gw-in-2027-goldman-sachs",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "摩根大通：周期股同高息債對衰退嘅定價出現大分歧",
+          "summary": "摩通計出周期股現價反映嘅衰退機率約 46%，但高息債市場只反映約 15%；兩個市場唔可能同時啱，2027 年邊邊修正都係大波動來源。",
+          "url": "https://en.theblockbeats.news/flash/383742",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "摩根大通：代理式經濟報告——銀行基建可能被機械原生系統繞過",
+          "summary": "摩通警告，當 AI 代理開始自己做交易同支付，現有銀行基建如果唔係為「機械原生」設計，就有被新系統繞過、失去中介位置嘅風險；支付同結算嘅價值鏈可能重寫。",
+          "url": "https://catenaa.com/markets/economy/jpmorgan-warns-banks-risk-losing-ground-to-autonomous-ai/",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "美銀：環球周期指標見頂轉負",
+          "summary": "美銀嘅環球周期指標見頂回落轉負；按過往紀錄，指標見頂之後一年，環球股市平均跌約 5.9%。",
+          "url": "https://unhidea.com/en/articles/topic-brief-t-88930240a0-2026-12-19-en",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "瑞銀：經濟韌性料延續至 2027 年",
+          "summary": "瑞銀認為環球經濟韌性會延續到 2027 年，市場焦點會由「會唔會衰退」轉向「AI 投資幾時見到回報」；天量資本開支要開始交出盈利證據。",
+          "url": "https://gazewire.com/economy/macroeconomics/ubs-sees-economic-resilience-extending-into-2027-amid-rate-uncertainty",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "巴克萊：Cummins 降級",
+          "summary": "巴克萊將 Cummins（CMI）由增持降至平衡，目標價由 600 美元大削至 475 美元，變動超過兩成。",
+          "url": "https://www.americanbankingnews.com/2026/12/19/cummins-nysecmi-cut-to-equal-weight-at-barclays.html",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "德銀：Xenon 上調至買入",
+          "summary": "德銀將 Xenon Pharmaceuticals（XENE）由持有上調至買入，目標價由 46 美元升至 72 美元，升幅逾五成。",
+          "url": "https://www.defenseworld.net/2026/12/19/deutsche-bank-upgrades-xenon-pharmaceuticals-nasdaqxene-to-buy.html",
+          "time": "08:53"
+        },
+        {
+          "date": "2026-12-20",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "滙豐：穩定幣支付量急升",
+          "summary": "滙豐數字顯示穩定幣首九個月支付量達 4,820 億美元，按年升 45%，支付用途已經唔再係小眾。",
+          "url": "https://zagdim.com/en/real-estate-economic-news/hsbc-stablecoin-payment-surge/",
+          "time": "08:53"
         }
       ]
     }
