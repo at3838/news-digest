@@ -1721,6 +1721,60 @@
           "summary": "SpaceX 擬建五百億美元超級電腦園區，全面落成後用電料達六吉瓦，惹嚟審查太少嘅爭議",
           "url": "https://www.threads.com/@whaleagent/post/DhQrqYXk8GR",
           "time": "18:58"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "title": "Allen Huang：開源股票消息面研究工具，圖譜加大模型對齊股市新聞",
+          "summary": "開源咗一套股票消息面研究工具，用圖譜同大模型筆記幫手對齊大量股市新聞同累積個股觀點，仲設有多個智能代理辯論功能。",
+          "url": "https://facebook.com/groups/1381920156575940/permalink/1653019799465973/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "一股GoodJob：Anthropic 免費用量重置券，建議用嚟做年度大掃除",
+          "summary": "講 Anthropic 新模型推出同時送出嘅免費用量重置券，建議攞嚟做一年一度嘅筆記庫同雲端檔案大掃除，唔好浪費喺日常工作度。",
+          "url": "https://facebook.com/61564031484220/posts/pfbid02UmeYaA31DJcoV2KQBdfiiXbAd1Xawu1yqYzJ9SVNPfYgfNLWXxpeAkheW5aZQyril/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "Sergio Roberto Sheng Yeh：自製 AI 共用中心，俾多個 AI 共用記憶同任務指派",
+          "summary": "自製咗一個可裝喺備用安卓手機嘅共用中心，俾多個 AI 共用記憶、留言版同任務指派，話測試冇問題、規劃緊上架。",
+          "url": "https://facebook.com/groups/muse.ai.taiwan/permalink/2089359128426069/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "The Shift Newsletter：問 ChatGPT 點樣活到 140 歲，探討 AI 同長壽",
+          "summary": "有人問 ChatGPT 點樣活到 140 歲，帖文探討生活習慣、預防醫療同科學進展點樣影響壽命，同埋 AI 可唔可以幫人活得更耐更健康。",
+          "url": "https://facebook.com/61576460218209/posts/pfbid0243B2sMENvGcXGewFC6mabUhFqUqET6fRJ7HyRKALSfiR5oZ2GTpQYTGBu3DNpNQGl/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "No Priors：A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "summary": "黃仁勳復職後首次受訪，先為過去一個月嘅個人錯誤道歉；最大商業消息係出租模式——對買家有疑問嘅訂單，Nvidia 唔再賣斷系統，改保留擁有權出租並全程追蹤，幫手堵出口管制漏洞，佢話有望做成全球最大經常性收入生意之一。公司同時新設合規組織、請前情報界人員，並成立臨時營運團隊應付接班真空；佢又主張企業網絡防禦九成九應該用近乎免費嘅開源模型，Nvidia 開放模型 Nemotron 只求夠接近前沿，等企業用自己數據再專門化。",
+          "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+          "time": "19:06"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "a16z：Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+          "summary": "呢集請嚟 Google 負責 Gemini 後訓練同 API 嘅高層，拆解 Google 由追趕變返加速，關鍵係成套內部回饋機器：十萬名工程師日常用緊內部模型，員工使用率接近百分百，主觀評價同使用數據直接餵返去改進模型。後訓練同 API 落地成為主戰場，DeepMind 嘅 AlphaFold、AlphaGenome 等科學資產亦正融入 Gemini；片中又引 Instacart 數據，指三成至三成半用戶三星期內就肯交出信用卡資料，反映 AI agent 商業化速度快過預期。",
+          "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
+          "time": "19:06"
         }
       ]
     },
