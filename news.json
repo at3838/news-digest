@@ -80502,6 +80502,47 @@
           "time": "22:31"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "date": "2026-12-22",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "OpenAI 推出 Voyager，企業可搶先測試 GPT-Ada",
+          "summary": "OpenAI 宣布 Voyager 計劃，等特定企業同研究人員提前用未公開嘅 AI 模型，首波係 GPT-Ada。GPT-Ada 已完成包括第三方在內嘅安全測試，但因為能力太強而限縮釋出範圍；AMD、Epic Games、Shopify 等已經喺計劃推出前試用，總裁 Greg Brockman 向彭博話 Voyager 會收費，計價可能結合用量、營收分潤或者里程碑付款。",
+          "url": null,
+          "time": "00:15"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "亞馬遜與 Instinct 合作，開放 Alexa for Shopping 導購",
+          "summary": "亞馬遜宣布同 AI 個人助理新創 Instinct 合作，美國 Instinct 用戶可以經 iMessage 同 RCS 短訊，向 Alexa for Shopping 攞商品推薦。瀏覽商品唔使亞馬遜帳號，結帳先導去亞馬遜完成；雙方冇披露財務條款，Instinct 用戶購物嗰陣會見到廣告。",
+          "url": null,
+          "time": "00:15"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "SpaceX 贈股開始撥入「川普帳戶」，總值可能逾 200 億美元",
+          "summary": "SpaceX 同馬斯克捐贈嘅股票星期一開始撥入美國兒童嘅「川普帳戶」，每個已啟用帳戶可獲 SpaceX 直接贈 1 股 A 類股，加馬斯克個人加碼 1 股。財政部已開立逾 7,000 萬個帳戶，彭博估算若全數認領，贈股總值可能超過 200 億美元；不過白宮話目前只有約 900 萬個帳戶完成認領。",
+          "url": null,
+          "time": "00:15"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "FinGuider",
+          "briefing": "FinGuider 即時",
+          "title": "投資人都在看：一週展望、MU 業績同聖誕老人行情",
+          "summary": "聖誕週得四個交易日，焦點係星期三 11 月 PCE、Q3 GDP 終值（預估維持年化 +4.3%）同消費者信心。MU FY2027Q1 營收按年 +366% 至 636.1 億美元、調整後 EPS 39.93 美元，雙雙勝預期，另追加 360 億美元回購授權；聖誕老人行情 1950–2025 年間有 58 年上升、平均 +1.25%，今年觀察期由 12 月 24 日起至 2027 年 1 月 5 日。",
+          "url": null,
+          "time": "00:15"
+        }
+      ]
     }
   ]
 }
