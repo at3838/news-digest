@@ -1829,6 +1829,87 @@
           "summary": "The Metals Company 股價今日大幅抽高，文章同時提到，中國對 AI 晶片法案嘅通過並唔係坐視不理。",
           "url": "https://www.fool.com/investing/2026/12/23/why-the-metals-company-stock-is-rocketing-higher-today/",
           "time": "19:30"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "突發財經新聞",
+          "briefing": "突發財經新聞 alert",
+          "title": "美中同意延長貿易休戰六個月",
+          "summary": "美國同中國同意將貿易休戰延長六個月、去到 7 月 10 日，財長 Bessent 同貿易代表 Greer 聯合公布。關稅升級壓力暫時緩和，對大市氣氛有利；不過同一時間特朗普正考慮簽署兩黨法案收緊先進 AI 晶片出口管制，呢一part 直接關 NVDA 等觀察名單事，要繼續跟進。美股今日收市造好。",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "time": "21:23"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "記憶體大客據報將長約由最長五年拉長到七年、鎖供到二零三三年，Micron 未履約訂單升到一千七百二十億美元，同時 Cadence 单日跌近一成四、電網容量缺口擴大。",
+          "summary": "記憶體大客據報將長約由最長五年拉長到七年、鎖供到二零三三年，Micron 未履約訂單升到一千七百二十億美元，同時 Cadence 单日跌近一成四、電網容量缺口擴大。",
+          "url": "https://456xresearch.substack.com/p/reported-7-yr-memory-ltas-to-2033",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "盤中更新話指數企穩返啲，第三季經濟增長確認年率百分之四點三，SpaceX 同 Anthropic 反彈帶動 AI 情緒，但中國可能以稀土限制回應美國晶片法案成為新風險。",
+          "summary": "盤中更新話指數企穩返啲，第三季經濟增長確認年率百分之四點三，SpaceX 同 Anthropic 反彈帶動 AI 情緒，但中國可能以稀土限制回應美國晶片法案成為新風險。",
+          "url": "https://gencefi.substack.com/p/us-market-intraday-update-506",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "年終回顧一文串連全年大事，包括 Anthropic 上市、NVDA 管理層變動同 SpaceX 大額融資，又提到特朗普仍未決定簽唔簽 AI 晶片出口管制法案。",
+          "summary": "年終回顧一文串連全年大事，包括 Anthropic 上市、NVDA 管理層變動同 SpaceX 大額融資，又提到特朗普仍未決定簽唔簽 AI 晶片出口管制法案。",
+          "url": "https://bitdigest.substack.com/p/wednesday-december-23-2026",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "十二月市場回顧集中講 AI 資金問題：五大科企自由現金流受巨額資本開支拖累，數據中心融資受阻，市場開始認真問呢個燒錢速度可以維持幾耐。",
+          "summary": "十二月市場回顧集中講 AI 資金問題：五大科企自由現金流受巨額資本開支拖累，數據中心融資受阻，市場開始認真問呢個燒錢速度可以維持幾耐。",
+          "url": "https://keyanoush.substack.com/p/markets-and-ai-the-december-review",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "作者問五個 AI 邊啲股票二零二七年有機會倍升，再同選擇權價格隱含機率對照，NVDA 入選係因為質素而唔係倍升機率最高。",
+          "summary": "作者問五個 AI 邊啲股票二零二七年有機會倍升，再同選擇權價格隱含機率對照，NVDA 入選係因為質素而唔係倍升機率最高。",
+          "url": "https://0xyfed.substack.com/p/five-ais-stocks-double-2027",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "星期二科技板塊跌百分之二點三，三十五隻 AI 股入面有二十八隻下跌，賣壓集中喺晶片同 AI 雲端股，標普五百結束四日升勢。",
+          "summary": "星期二科技板塊跌百分之二點三，三十五隻 AI 股入面有二十八隻下跌，賣壓集中喺晶片同 AI 雲端股，標普五百結束四日升勢。",
+          "url": "https://agenticbanker.substack.com/p/technology-fell-23-after-congress",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "晶片股急跌嗰日，標普全球將 NVDA 長期信貸評級由 AA 降到 AA- 並維持負面展望，文入面同時提到 Intel 據報喺中國搵到新 AI 晶片需求線索。",
+          "summary": "晶片股急跌嗰日，標普全球將 NVDA 長期信貸評級由 AA 降到 AA- 並維持負面展望，文入面同時提到 Intel 據報喺中國搵到新 AI 晶片需求線索。",
+          "url": "https://macrowatch.substack.com/p/chip-stocks-fall-as-nvidia-is-downgraded",
+          "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（收市後）",
+          "title": "國會將嚴厲晶片出口法案送交總統，眾議院以三百三十一票對零票通過，NVDA 盤前跌近百分之五，市場同時等緊 PCE 通脹數據。",
+          "summary": "國會將嚴厲晶片出口法案送交總統，眾議院以三百三十一票對零票通過，NVDA 盤前跌近百分之五，市場同時等緊 PCE 通脹數據。",
+          "url": "https://bankofvol.substack.com/p/congress-sends-chip-curbs-to-trump-nvidia-falls-5-institutional",
+          "time": "21:27"
         }
       ]
     },
