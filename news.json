@@ -1910,6 +1910,96 @@
           "summary": "國會將嚴厲晶片出口法案送交總統，眾議院以三百三十一票對零票通過，NVDA 盤前跌近百分之五，市場同時等緊 PCE 通脹數據。",
           "url": "https://bankofvol.substack.com/p/congress-sends-chip-curbs-to-trump-nvidia-falls-5-institutional",
           "time": "21:27"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Reddit",
+          "briefing": "Reddit 熱門美股＋AI（收市後）",
+          "title": "有帖講 NVDA 喺十二月十五號通知中國客，停出幾款美國規則仲容許嘅 AI 晶片，另一邊 INTC 就向中國客推銷新晶片，中國移動最新採購入圍嘅七間供應商全部嚟自華為昇騰生態。",
+          "summary": "有帖講 NVDA 喺十二月十五號通知中國客，停出幾款美國規則仲容許嘅 AI 晶片，另一邊 INTC 就向中國客推銷新晶片，中國移動最新採購入圍嘅七間供應商全部嚟自華為昇騰生態。",
+          "url": "https://www.reddit.com/r/stocks/comments/1yrqyht/with_nvidia_pausing_china_shipments_is_intels/",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Reddit",
+          "briefing": "Reddit 熱門美股＋AI（收市後）",
+          "title": "有帖拆 Anthropic 份招股書，指佢寫住九千零九億美元開支承諾，下年自由現金流預計負大約六百億美元，又質疑幫佢上市嘅銀行一邊收費一邊唱好，立場唔中立。",
+          "summary": "有帖拆 Anthropic 份招股書，指佢寫住九千零九億美元開支承諾，下年自由現金流預計負大約六百億美元，又質疑幫佢上市嘅銀行一邊收費一邊唱好，立場唔中立。",
+          "url": "https://www.reddit.com/r/stocks/comments/1yrv80m/anyone_else_read_anthropics_ipo_prospectus/",
+          "time": "21:30"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "甲骨文（ORCL）股價靠穩：研究機構 TrendForce 將 2027 年 AI 伺服器出貨增長預測由接近 36% 下調到 28% 至 29%，仲點名話中國限制會令甲骨文有風險；甲骨文早前披露可能要退返客戶 133 億美元，積壓訂單亦由 6,640 億美元跌到 6,380 億美元。",
+          "summary": "甲骨文（ORCL）股價靠穩：研究機構 TrendForce 將 2027 年 AI 伺服器出貨增長預測由接近 36% 下調到 28% 至 29%，仲點名話中國限制會令甲骨文有風險；甲骨文早前披露可能要退返客戶 133 億美元，積壓訂單亦由 6,640 億美元跌到 6,380 億美元。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64418161/oracle-stock-steadies-whats-going-on",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "SanDisk（SNDK）股價受壓：國會通過收緊對中國嘅晶片出口限制之後，Wedbush 話 NAND 快閃記憶體最容易俾中國需求轉弱拖累，成個記憶體板塊都俾人重新估值。",
+          "summary": "SanDisk（SNDK）股價受壓：國會通過收緊對中國嘅晶片出口限制之後，Wedbush 話 NAND 快閃記憶體最容易俾中國需求轉弱拖累，成個記憶體板塊都俾人重新估值。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64402144/why-is-sandisk-stock-falling-wednesday-3",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "蓋茨開腔鬧美國政策：佢話美國一邊講限制、一邊又俾中國大規模攞到輝達（NVDA）晶片，做法「好可笑」，反映出口管制實際執行同講法有好大落差。",
+          "summary": "蓋茨開腔鬧美國政策：佢話美國一邊講限制、一邊又俾中國大規模攞到輝達（NVDA）晶片，做法「好可笑」，反映出口管制實際執行同講法有好大落差。",
+          "url": "https://www.benzinga.com/news/26/12/64401794/so-laughable-bill-gates-says-us-policy-let-china-have-massive-access-to-nvidia-chips-despite-official-restrictions",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "GE Vernova 嘅 AI 電力熱潮撞到警告：有分析話訂單可能已經見頂，連帶 Quanta、Eaton 同 Vistra 呢幾隻電力設備同發電股都要留意風險。",
+          "summary": "GE Vernova 嘅 AI 電力熱潮撞到警告：有分析話訂單可能已經見頂，連帶 Quanta、Eaton 同 Vistra 呢幾隻電力設備同發電股都要留意風險。",
+          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64403244/ge-vernovas-ai-power-boom-faces-a-peak-orders-warning-whats-at-risk-for-quanta-eaton-and-vistra",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "Robinhood（HOOD）行政總裁 Tenev 話，特朗普兒童投資戶口係「新美國夢」嘅起點，不過到而家只得大約八分之一戶口俾人領取咗，反應遠未算熱烈。",
+          "summary": "Robinhood（HOOD）行政總裁 Tenev 話，特朗普兒童投資戶口係「新美國夢」嘅起點，不過到而家只得大約八分之一戶口俾人領取咗，反應遠未算熱烈。",
+          "url": "https://www.benzinga.com/news/26/12/64402740/robinhood-ceo-vlad-tenev-says-the-new-american-dream-is-a-birthright-but-only-about-1-in-8-trump-accounts-has-been-claimed-so-far",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "Robinhood（HOOD）股價今日受關注：Cantor Fitzgerald 啱啱將目標價由 120 美元下調到 105 美元，但維持增持評級，市場繼續睇佢業績同產品消息點走。",
+          "summary": "Robinhood（HOOD）股價今日受關注：Cantor Fitzgerald 啱啱將目標價由 120 美元下調到 105 美元，但維持增持評級，市場繼續睇佢業績同產品消息點走。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64408661/whats-going-on-with-robinhood-stock-wednesday-2",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "GE Aerospace（GE）股價今日造好，係市場焦點之一，飛機引擎同國防業務繼續係投資者留意嘅主線。",
+          "summary": "GE Aerospace（GE）股價今日造好，係市場焦點之一，飛機引擎同國防業務繼續係投資者留意嘅主線。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64418602/ge-aerospace-stock-climbs-whats-going-on",
+          "time": "21:32"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（收市後）",
+          "title": "今日異動最大嗰批細股好誇張：HeartCore Enterprises 單日急升 148%，MediciNova 就急跌 56%，Virax Biolabs 亦升超過 54%，成交量遠高過平時。",
+          "summary": "今日異動最大嗰批細股好誇張：HeartCore Enterprises 單日急升 148%，MediciNova 就急跌 56%，Virax Biolabs 亦升超過 54%，成交量遠高過平時。",
+          "url": "https://www.benzinga.com/news/26/12/64419014/heartcore-enterprises-soars-148-medicinova-sinks-56-in-wednesdays-biggest-moves",
+          "time": "21:32"
         }
       ]
     },
