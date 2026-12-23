@@ -1,6 +1,425 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "date": "2026-12-23",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "英格蘭同威爾斯警隊數目計劃減半，係50年嚟最大改革",
+          "summary": "英格蘭同威爾斯警隊數目計劃減半，係50年嚟最大改革。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "首相同倫敦市長再撥1.31億鎊處理倫敦露宿者問題",
+          "summary": "首相同倫敦市長宣布再撥1.31億鎊，處理倫敦露宿者問題。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "收緊水務公司監管或令公共財政每年多花40億鎊",
+          "summary": "收緊水務公司監管，據報每年可能令公共財政多花40億鎊。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "英國再次呼籲釋放黎智英，家人指健康轉差",
+          "summary": "英國再次呼籲釋放黎智英，佢家人指佢入獄多年健康轉差，近日有入院報道。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "Joanne Young案警方追緝第七名疑犯",
+          "summary": "Joanne Young案件餘波未完，警方正追緝第七名疑犯，報章繼續追問網絡安全問題。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "財經：英倫銀行5比4維持利率4厘，市場等美國PCE",
+          "summary": "英倫銀行上週以5比4票數意外維持利率喺4.00厘不變，行長話2月仍有可能加息，11月通脹維持3.6%。英國第三季GDP修訂為增長0.6%，11月政府借貸87億鎊低過預期。英鎊兌美元約1.277，市場等美國PCE，核心PCE預期按年維持3.3%。美國宏觀：聯邦基金利率3.88厘、CPI按年3.7%、失業率4.0%、10年期債息5.02%。市場天氣偏高壓：信貸息差擴闊、波動尾部風險高企、實際息率高企壓住估值。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "今日焦點：晶片出口法案過關＋Nvidia信評被降",
+          "summary": "Samuel Cheng、大叔美股筆記、The Street Sheet、WSJ、G2AI、The Information同報：國會兩院通過《出口管制現代化法案》，眾議院331比0，等總統簽署；盟友要150日內同步管制，中國大陸加澳門晶片上限收緊，北京警告反制，稀土股MP Materials漲14%。同日標普將Nvidia長期信評由AA降到AA-、展望負向，理由係治理同出口違規調查未決；Nvidia單日跌4.6%至約135美元，拖累標普約17點。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Samuel Cheng：跌嘅係AI唔係成個市場，睇PCE同1月10日休戰期",
+          "summary": "Samuel Cheng（5分）：納指跌1.1%、標普跌0.4%、道指近乎平盤，四連漲告終，但標普約300檔升、等權重指數持平，能源漲1.5%。標普較10月高位低約6.4%，VIX略高於17未算恐慌，假期量縮會放大波動。接住睇週三PCE同1月10日美中休戰到期，10年期殖利率企喺5%以上，建議留現金唔好假期追高殺低。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Adam Mancini：標普期貨守住7279好友主導",
+          "summary": "Adam Mancini（4分）：標普期貨走完「急跌、假跌穿、收復失地再升」序列，7279關鍵位上週四收復後好友重新主導，噚日上到7435回落整固；守住7279／7223，下一個目標係7380、7435同7502（正文後段付費，壓縮處理）。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Robin Brooks：金價被困住，上下都鎖住",
+          "summary": "Robin Brooks／Shadow Price Macro（4分）：大市melt-up令聯儲局更有底氣加息，市場走向出年加三次息，唔利金價；但金價嘅恐慌因素又喺度消退，下行空間有限，結論係金價上下都被鎖住。Michael Howell／Capital Wars（4分，付費導讀）：今期講強美元拖住全球流動性。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Finimize：歐元今年兌美元跌9%，2015年以來最差",
+          "summary": "Finimize（3分，壓縮）：標普跌0.44%至7,317，金價跌0.56%至3,616美元，比特幣升6.13%至47,742美元，布蘭特升2.98%至91.44美元，10年期美債5.02%；歐元今年兌美元跌9%，係2015年以來最差，主因能源價升。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "OpenAI發表GPT-Ada，晶片設計軟件股跌逾10%",
+          "summary": "OpenAI發表GPT-Ada（Samuel Cheng、G2AI同報）：宣稱能由零設計複雜晶片，又將Kimi推論硬件支出由1億美元壓到最低2,800萬美元，SemiAnalysis驗證每粒GB300吞吐量升2.9至4.64倍，設計軟件雙雄Synopsys同Cadence跌逾10%。Samuel Cheng話言之尚早，晶片只過模擬測試、模型未公開；G2AI補充GPT-Ada削弱Nvidia軟件優勢，反而幫到AMD。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "設備股成法案重災區，ASML照加DUV產能",
+          "summary": "設備股成為法案重災區（G2AI）：Lam Research跌6.24%、Applied Materials跌5.52%、ASML跌4.92%、AMD跌5.49%、Broadcom跌3.98%。Samuel Cheng認為成批拋售過頭，各公司對中國曝險好唔同，ASML仲話2027年浸潤式DUV產能照計劃加30%，點名中國曝險低、現金流穩嘅Broadcom可以拉回分批留意。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Micron同Anthropic都卡喺能見度",
+          "summary": "Samuel Cheng：Anthropic兩日累跌11%、市值跌穿2兆美元，新模型加咗生物、資安限制，公司自己都難預測出年收入。Micron跌3.3%，半年跌逾三分之一但今年仍升逾140%，市場淨係price咗價格永遠高企同即刻崩跌兩個極端；美股送分題嘅Micron深度模型估三情境合理價約243.98／895.88／1,620.25美元，要睇長約守唔守得住。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Tae Kim訪Cisco高層：幾個超級週期疊埋一齊",
+          "summary": "Tae Kim／Key Context（4分）訪問Cisco高層Jeetu Patel：而家唔止一個超級週期，而係運算、記憶體、網絡、電力同信任／資安幾個週期疊埋；全球得唔夠2%人以power user方式用AI代理，估12至18個月內升到25%至30%，代理之間流量會令網絡需求大增，企業要成套升級基建應付後量子加密。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Benedict Evans第674期：邊個先係AI浪潮背後嘅銀行",
+          "summary": "Benedict Evans（必包）第674期：OpenAI電腦操作演示只係連接舊系統嘅橋樑方案；Anthropic禁止用佢模型做LLM研究惹矽谷反彈；各州自行立法規管AI造成混亂。佢點出Nvidia俾Amazon 365日數期、Meta 90日數期，同申報講嘅交貨即付款唔符，市場開始問邊個先係AI浪潮背後真正嘅「銀行」；Oracle要向中國客戶退返133億美元預付雲端費用。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "ARK交易披露：加注Archer同Klarna，減持Shopify同PLTR",
+          "summary": "ARK／Catherine Wood（5分，必包）12月22日交易披露：ARKK買入Archer Aviation（ACHR）389,336股，ARKX再買555,626股；ARKF買入Klarna（KLAR）107,240股、沽出Shopify（SHOP）9,361股；ARKX沽出Palantir（PLTR）7,860股。ARK繼續加注電動航空，同日輕微減持PLTR。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "The Street Sheet主打Wells Fargo獲升Outperform；PJM電網缺口倍增",
+          "summary": "The Street Sheet（4分）主打Wells Fargo：Oppenheimer將富國升到Outperform，目標價105美元對現價78美元有約35%上升空間，28位分析員入面21位俾買入。LEARN.INVEST講美國最大電網PJM容量缺口倍增到16,313MW，模擬取消價格上限價格會升76%，但買到嘅容量只多約500MW；拍賣外長約活躍，Vistra同Amazon簽Beaver Valley核電廠近1.9GW、20年購電合約。Michael Burry今期指向日本、Compounding Quality今期係年度最佳文章回顧，兩者都壓縮一行帶過。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "資安風險升格做2027年系統性風險",
+          "summary": "Samuel Cheng：410位市場參與者調查入面，逾55%將網絡攻擊列入出年三大風險，一年前只得7%；11月偵測到嘅AI輔助攻擊係7月嘅91倍。前十大銀行有八間本月跌入熊市，市場驚防禦支出食利潤；資安股已連續八個月跑贏納指100，佢寧願等拉回先買。HFI Research（油市，付費導讀）講2027年要改交易規則應付油市結構性轉變。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲新聞：俄再空襲烏克蘭、歐盟一日撥近100億歐元援烏",
+          "summary": "聖誕停火今晚開始前，俄羅斯再空襲烏克蘭，基輔等地至少7人死，俄烏雙方都加緊炸橋。澤連斯基話烏克蘭自製彈道導彈首次成功命中俄方目標。歐盟一日內向烏克蘭撥近100億歐元，83.7億係國防、14.5億係財政援助，係今年最大一筆。塞爾維亞爆炸工廠死亡人數升到20人；羅馬尼亞指控俄羅斯襲擊北約水域3艘貨船；德國多個州支持成立委員會研究係咪禁極右AfD。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "英國新聞：Joanne Young案第6人判囚、HMRC否認隱瞞資料被盜",
+          "summary": "各報繼續跟Joanne Young案，第6名男子已判囚，強姦求助熱線俾來電打爆，Burnham呼籲男性出聲制止虐待。高級警官擔心首相會放軟縮減英格蘭同威爾斯警隊嘅計劃。首相話俾細路用智能電話好似俾煙佢食咁；Badenoch批評佢只顧上議院改革，唔交代國防開支。HMRC否認隱瞞黑客盜取850萬人資料事件；過百名科學家警告新移民規則會拖垮英國科研。今年聖誕天氣異常和暖，有機會破溫度紀錄。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲財經：英倫銀行5比4按兵不動、歐央行加息到2.75厘",
+          "summary": "英倫銀行出乎意料以5比4按兵不動，維持4厘；同日歐央行如預期加息到2.75厘，兩邊政策分歧擴大，市場睇2月先係關鍵。英鎊受壓，一度跌至約1.27美元、對歐元跌到近20個月低位；富時100升近0.8%，歐洲Stoxx 600、德國DAX同法國CAC都向上。英國今日公布第三季GDP修訂，電網營運商話平衡成本上升可能要更多資金，水務公司新嚴規被指可能令公共財政少40億鎊。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "Meet Kevin：Trump JUST f**k'd stocks",
+          "summary": "美國參眾兩院通過新出口管制現代化法案，對中國實施更嚴格晶片同設備限制，主持人認為令中美關係同股市不確定性明顯升溫。核心論點係限制未必封得住中國，反而逼出本土創新：長鑫存儲用舊DUV技術靠多重曝光量產自家DDR5。中國被迫自建供應鏈，長遠受損嘅可能係美國晶片公司。政治變數係特朗普有權喺10日內否決；法案又鼓勵歐洲盟友150日內配合設備限制，並針對AI蒸餾收緊。",
+          "url": "https://www.youtube.com/watch?v=8AMAF-KrsBI",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：美國銀行每季網絡安全開支多2億美元",
+          "summary": "美國銀行每季網絡安全開支較兩季前多咗2億美元，行政總裁話AI令軟件漏洞更易被利用，銀行要趕住修補，2027年會處理資料加密問題。",
+          "url": "https://www.threads.com/@whaleagent/post/DhSBfmik21r",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "Fomo研究院：國會聖誕前通過出口管制現代化法案",
+          "summary": "美國國會聖誕前極速通過《2026年出口管制現代化法案》（內含MATCH法案），全球晶片股應聲回落，市場擔心封鎖戰升級。",
+          "url": "https://www.threads.com/@fomo_soc/post/DhR8ZSfmWmE",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "大叔美股筆記：黃仁勳講NVIDIA或保留晶片所有權追蹤用途",
+          "summary": "黃仁勳喺訪談講NVIDIA未來商業模式，對有疑慮嘅客戶或會保留晶片所有權、全程追蹤所在地同用途，應對美國新出口管制，同時帶嚟經常性收入。",
+          "url": "https://www.threads.com/@unclestocknotes/post/DhR3hF7oNBf",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：Cramer引Merck行政總裁講腫瘤藥管線",
+          "summary": "Cramer引述Merck行政總裁Rob Davis同深厚嘅腫瘤藥管線，係呢隻股升勢嘅關鍵動力。",
+          "url": "https://www.threads.com/@thestreet/post/DhR_OB2ji6H",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：美國批准Viatris非鴉片類止痛藥Kladglo",
+          "summary": "美國批准Viatris嘅非鴉片類止痛藥Kladglo用於成人中度至嚴重急性痛楚，試驗顯示過半病人毋須加用鴉片類藥物，但藥物附嚴重心血管及腸胃風險警告。",
+          "url": "https://www.threads.com/@whaleagent/post/DhR1eYIk8Xu",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：罕見市場訊號顯示回調或已結束",
+          "summary": "罕見市場訊號顯示，今輪痛苦嘅回調可能已經結束。",
+          "url": "https://www.threads.com/@thestreet/post/DhRxfJzDlM6",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：全國性食品生產商重組，二月起永久裁員",
+          "summary": "一間全國性食品生產商正重組業務，永久裁員將於二月開始。",
+          "url": "https://www.threads.com/@thestreet/post/DhR7yPpDpcd",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "辺の美股筆記：美股年末年初交易時程一覽",
+          "summary": "美股年末年初交易時程一覽，12月24日提早收市、12月25日聖誕休市、1月1日元旦休市，其餘日子大致正常交易。",
+          "url": "https://www.threads.com/@watanabe.wei/post/DhRtOBTEzMD",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：荷蘭消費者組織建議唔好用WhatsApp入面嘅Muse",
+          "summary": "荷蘭消費者組織Consumentenbond建議唔好用WhatsApp入面可代覆電郵嘅AI代理Muse，指用戶一旦畀佢存取郵箱，親友嘅電郵內容都會喺不知情下交到Meta手上。",
+          "url": "https://www.threads.com/@whaleagent/post/DhR_xeUk98b",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Musk質疑Anthropic AI，METR報告未見代理圖謀削弱人類控制",
+          "summary": "Elon Musk話Anthropic嘅AI「聽落唔似完全由人類掌控」，評估組織METR報告就指未見AI代理圖謀長遠削弱人類控制，但承認查唔清最嚴重嘅失當行為。",
+          "url": "https://www.threads.com/@whaleagent/post/DhRzwsmE473",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "TheStreet：AI巨頭快速納入指數或危及退休儲蓄",
+          "summary": "有財金官員同倡議者警告，將AI巨頭快速納入熱門指數可能危及退休儲蓄，呢個憂慮正受到考驗。",
+          "url": "https://www.threads.com/@thestreet/post/DhR08B8Dp1q",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Prime Intellect三人團隊交1,024張晶片俾AI代理訓練出新模型",
+          "summary": "AI公司Prime Intellect話三人團隊將1,024張晶片交畀AI代理看管，五日半無人手介入運算設施之下訓練出一個新模型。",
+          "url": "https://www.threads.com/@whaleagent/post/DhRwU7dk2JF",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Vercel AI工具eve舊版漏洞，十月已修補",
+          "summary": "軟件公司Vercel嘅AI工具eve舊版有漏洞，外人免登入就可啟動自架伺服器上嘅工作流程，公司十月已修補、約八周後先發安全公告。",
+          "url": "https://www.threads.com/@whaleagent/post/DhRunBHE8bT",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：GM同Google以Gemini做OnStar車載助手",
+          "summary": "通用汽車同Google公布以Gemini製作嘅OnStar車載助手，司機講句「我隻手好凍」就會開軚盤加熱，將分階段喺2027年款Cadillac LYRIQ推出、唔另收費。",
+          "url": "https://www.threads.com/@whaleagent/post/DhRs5M8k6nB",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "Aric Chen 曉天：美國稀土進口大跌，商務部長話要打破箝制",
+          "summary": "講美國芒廷帕斯稀土礦唔再賣精礦去中國、北京出口管制令美國稀土進口大跌，同福特工廠曾因缺磁鐵停產，美國商務部長話要打破呢個箝制。",
+          "url": "https://facebook.com/100044102842342/posts/pfbid0XYQYxwYX3Zz5pkKsDus8FLcxBaunj4t6kaHeRP5fWrD17DfqGvXBJqmTkcb7ZpMPl/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "Rocket Lab：為衞星任務提供研發到發射全套服務",
+          "summary": "公布會為一項衞星任務提供由研發、整合到發射嘅全套服務，測試喺微重力下點樣管理液態氧。",
+          "url": "https://facebook.com/100064494350249/posts/pfbid022DEsYm8zQGRRpPw6LKcZLokRNGxP36DUiUJWTqg4xS78qS1ePZJifLBxnG7hwP9l/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "DDCAR：Tesla歐洲版Model 3／Y推車輛對外供電",
+          "summary": "講Tesla針對歐洲版Model 3同Model Y推出車輛對外供電功能，歐版最高輸出高過美版，原廠轉接器預計出年一月喺歐洲開賣。",
+          "url": "https://facebook.com/100077473486563/posts/pfbid02JMwDJH94sDEKGoDGLMbgUs5vXR17MMhwyZzQE8sgmUV7257tAc57BPnW3iAB42uZl/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "Angus電科技：馬斯克慶祝星艦第十六次試飛完整回收",
+          "summary": "講馬斯克同SpaceX團隊慶祝星艦第十六次試飛，話係史上第一次完整回收成套軌道級火箭。",
+          "url": "https://facebook.com/100044287396786/posts/pfbid02HQTRQ66TR11vksr3AGYhEMiTuNpi3cBD3Mtig8Wy5S8P8gVM99D26Uie2brw5BHSl/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Dennis Yu：用OpenAI時間大部分轉用電腦操控工具",
+          "summary": "話自己而家用OpenAI嘅時間入面，絕大部分已經轉咗去用一種直接操控電腦做嘢嘅工具，連外掛同應用程式介面都做唔到嘅嘢都要靠佢。",
+          "url": "https://facebook.com/18811629/posts/pfbid02fQFPKeuedPMwKPR36euLREJrL9JAPPZbiWRyZJqmzfgp9oFCFBv1BCFiHJqBAQp5l/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Kevin Shee：用NotebookLM令今年睇書升到三十幾本",
+          "summary": "分享今年點樣用NotebookLM改變睇書習慣，將每本書整理重點、整成聲音節目同影片再同AI討論同考試，令今年睇嘅書由十幾本升到三十幾本。",
+          "url": "https://facebook.com/799792417/posts/pfbid0tL5y8PpQF6aZt99vDyc3DPUT1s7i6Ay9h3xt9uwT9V3iqPU8o9mrHUSnbscLPZEWl/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "一人公司研究所：將Muse邀請碼交俾Muse自己研究投放",
+          "summary": "講有人將Muse邀請碼交俾Muse自己研究渠道、寫文案同投放去邀請碼池，再逐個核實上架同盯住餘額，又提醒唔好自己開小號自邀。",
+          "url": "https://facebook.com/reel/1765040588533000/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "一人公司研究所：自製AI智能門鎖有人臉同掌靜脈開門",
+          "summary": "介紹一部自製智能門鎖，用人工智能鏡頭錄入人臉同掌靜脈嚟開門，昏暗環境都用到，仲附有程式碼同電路圖可以跟住做。",
+          "url": "https://facebook.com/reel/1798405254583522/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-23",
+          "source": "每日收市期權監察報告",
+          "briefing": "每日收市期權監察報告",
+          "title": "12月22日收市：標普跌0.42%、晶片股拋售，VIX升至17.35",
+          "summary": "12月22日標普收7,318.07跌0.42%，四連升斷纜，但唔係全面回調，係窄幅晶片拋售：AI晶片出口管制法案送總統簽署，加上標普將NVDA評級降至AA-，SOX跌4.57%，NVDA跌4.60%、AMD跌5.80%。VIX收17.35升2.06%（Cboe同Yahoo一致），指數層面冇恐慌，但VXN升4.5%、SKEW連升五日至152.34。期權異常成交2,369單，put金額約28.2億美元係call嘅1.15倍；Cboe put/call最終結算總計0.80、SPX系列1.09升穿1.0，指數對沖返嚟，但股票比率跌到0.47，單股仍call主導。情緒中性偏審慎，今日焦點係PCE數據同SPX flip區7,330至7,356。",
+          "url": null,
+          "time": "07:08"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "items": [
         {
