@@ -1100,6 +1100,33 @@
           "summary": "特朗普同 NBC 講，嗰條全面收緊中國攞美國先進 AI 晶片嘅出口管制法案，佢會簽、唔會否決——佢原話係「呢條法例會惹好多問題，但我會簽」，同佢呢幾日放風可能否決係完全相反。條法由國會一致通過，會禁售 Nvidia Blackwell 嗰級晶片去中國，仲會迫盟友收緊晶片設備出口，直接影響 NVDA、AMD、AVGO、ASML。時機好敏感：噚日美中先延長貿易休戰六個月，但美方官員講明休戰唔包出口管制，而北京已經威脅一旦成法就用稀土出口限制反制；有報道指消息出後美股尾段回軟，要留意中方幾時出招。",
           "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
           "time": "18:54"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "This Week in Tech：Benchmarking AI with Ryan Shrout",
+          "summary": "Signal 65 創辦人 Ryan Shrout 講 AI 評測遠難過傳統硬件評測：模型係概率性、真人同模型裁判都有偏差，仲有模型攞評測題嚟訓練「出貓」嘅 benchmaxing 問題。佢哋嘅 Pinnacle 評測用美國勞工部定義嘅 24 個真實工作場景、每場跑約 350 次對答案鍵判定，評分結合智能、速度同「每件做啱嘅工作成本」；結果前沿模型冇一隻全面贏，企業智能體以 OpenAI 嘅 Astra 最強，編程智能體就以 Claude Fable 5.2 第一。",
+          "url": "https://www.youtube.com/watch?v=v0QCcHZX0uA",
+          "time": "19:04"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "This Week in Tech：Apple's $8.5B Micron Deal",
+          "summary": "蘋果同美光達成一單 85 億美元嘅供應協議，美光會喺維珍尼亞州廠房為蘋果自家蜂窩數據機生產記憶體，金額比蘋果歷來絕大部分收購作價仲大。協議暫時只涵蓋數據機用嘅記憶體，反映 AI 帶動記憶體需求同價格上升之下，連蘋果都要用巨額長約鎖定美國本土供應，美光等記憶體廠議價能力明顯提升。",
+          "url": "https://www.youtube.com/watch?v=_8GNQF7rRKk",
+          "time": "19:04"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "Meet Kevin：Tom Lee JUST Rugged $118 MILLION",
+          "summary": "主持 Kevin Paffrath 引用 SEC 文件猛烈批評以太坊財庫公司 BitMine 同 Tom Lee：文件披露 Tom Lee 2026 年度總薪酬達 1.88 億美元，當中包括 3,300 萬美元現金花紅。BitMine 持有約 612 萬枚以太坊，成本約 204 億美元、市值只剩約 92.8 億美元，帳面蝕逾一半，佢認為管理層同散戶股東利益完全脫節。（以上係主持個人觀點，數字來自佢引用嘅 SEC 文件。）",
+          "url": "https://www.youtube.com/watch?v=V8DDowv_UqI",
+          "time": "19:04"
         }
       ]
     },
