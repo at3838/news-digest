@@ -677,6 +677,177 @@
           "summary": "作者將 2026 年全年實測過嘅個人 AI 工作系統彙成一篇總覽：用 Claude Code 砌軟件、Supabase 資料庫、Vercel 部署，再加 Grok Bot 同 Claude 兩隊 AI 代理團隊同研究流程，並按次序串連返佢今年九篇核心文章做「照住起」嘅手冊；電郵可見部分屬預覽範圍，完整搭建細節同附送文件喺付費牆後。對 Andrew 嘅 AI 工具工作流有參考價值，尤其係「機械人只係系統一部分、資料庫先係核心」呢個講法，但內容屬作者自家做法分享，唔係投資建議。",
           "url": "https://www.operatingbyjohnbrewton.com/p/the-2027-personal-ai-operating-system",
           "time": "13:08"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "美股期指上升，晶片股反彈，加上中美貿易休戰延長，市場同時留意聯儲局會唔會加息，焦點股包括 BLIN、SPCX 同 CTRX。",
+          "summary": "美股期指上升，晶片股反彈，加上中美貿易休戰延長，市場同時留意聯儲局會唔會加息，焦點股包括 BLIN、SPCX 同 CTRX。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64426722/stock-market-today-dow-sp-500-nasdaq-futures-rise-on-trade-truce-extension-with-china-blin-spcx-ctrx-in-focus",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "特朗普簽署八年嚟第一份大型農業法案，擴大對農民支援、全年供應 E15 燃料、鄉郊信貸同肥料相關條款。",
+          "summary": "特朗普簽署八年嚟第一份大型農業法案，擴大對農民支援、全年供應 E15 燃料、鄉郊信貸同肥料相關條款。",
+          "url": "https://www.benzinga.com/news/politics/26/12/64428281/trump-signs-first-major-farm-bill-in-8-years-as-adam-schiff-says-this-wasnt-by-chance-i-fought-to-ensure",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "微軟（MSFT）受貿易休戰消息帶動延續升勢，分析員普遍維持買入評級。",
+          "summary": "微軟（MSFT）受貿易休戰消息帶動延續升勢，分析員普遍維持買入評級。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64428251/whats-going-on-with-microsoft-stock-thursday-6",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "甲骨文（ORCL）盤前升約 2%，報 120.10 美元，較十二月低位高約三成，但仍較五十二週高位低約 52%。",
+          "summary": "甲骨文（ORCL）盤前升約 2%，報 120.10 美元，較十二月低位高約三成，但仍較五十二週高位低約 52%。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64428385/oracle-stock-trades-30-above-december-low-still-52-below-52-week-high",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "特朗普質疑晶片法案，同時有報道指 SpaceX 明年可能成為輝達（NVDA）最大客戶。",
+          "summary": "特朗普質疑晶片法案，同時有報道指 SpaceX 明年可能成為輝達（NVDA）最大客戶。",
+          "url": "https://www.benzinga.com/opinion/26/12/64427039/trump-questions-chip-bill-nvidia-biggest-customer-next-year-may-be-spacex",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "特朗普話商務部長盧特尼克就輝達作證之後，股市「升到好似火箭咁」。",
+          "summary": "特朗普話商務部長盧特尼克就輝達作證之後，股市「升到好似火箭咁」。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64427110/trump-credits-howard-lutnick-market-went-up-like-rocket-after-nvidia-testimony",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "投資名家納維利爾預測標普 500 指數到 2027 年底升三成去到 9,500 點，睇好禮來（LLY）、科技股同能源股，話冇衰退風險。",
+          "summary": "投資名家納維利爾預測標普 500 指數到 2027 年底升三成去到 9,500 點，睇好禮來（LLY）、科技股同能源股，話冇衰退風險。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64427829/exclusive-louis-navellier-sees-sp-500-surging-30-to-9500-by-end-of-2027-favors-eli-lilly-tech-and-energy-there-is-no-recession-risk",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "第四季係網絡安全股天下，相關交易所買賣基金領漲，WCBR 年內升咗 105.8%，主要受人工智能帶動嘅網絡攻擊需求推升。",
+          "summary": "第四季係網絡安全股天下，相關交易所買賣基金領漲，WCBR 年內升咗 105.8%，主要受人工智能帶動嘅網絡攻擊需求推升。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64428308/firewall-fever-hits-wall-street-q4-cybersecurity-stocks",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "Ripple 旗下約 30 億美元穩定幣 RLUSD 發行方，可能喺新框架下再攞多一年豁免期繼續發行。",
+          "summary": "Ripple 旗下約 30 億美元穩定幣 RLUSD 發行方，可能喺新框架下再攞多一年豁免期繼續發行。",
+          "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64428237/ripples-3-billion-stablecoin-could-get-a-1-year-genius-act-exemption",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "Commercial Metals（CMC）業績就快公布，多位準確度高嘅分析員喺電話會議前修訂咗預測。",
+          "summary": "Commercial Metals（CMC）業績就快公布，多位準確度高嘅分析員喺電話會議前修訂咗預測。",
+          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64427686/commercial-metals-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-4",
+          "time": "14:00"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "彭禮賢會大展拳腳，定係先搞掂小事？",
+          "summary": "FT 白廳編輯 Lucy Fisher（Political Fix 播客主持）回應讀者提問：首相 Andy Burnham 嘅政府會唔會定大目標，定係去到下屆大選之前都只係處理啲細眉細眼嘅嘢？佢嘅獨家語音回應可以喺 Bluesky 或者 FT Edit 專頁聽到。標題嗰句就係佢嘅睇法：彭禮賢嘅重點，係修補市民日常生活中嘅 frustrations（小煩惱）。",
+          "url": "https://email.newsletters.ft.com/c/eJyckr1uHDsMhZ9m1MmQKEoUCxW-uFjAdZIHkIbUepD9y4wmi7x9kIUNt04aNuRHfDg4cx16vK6_ykXv20nH0NVI6Q25g9HiibMHhzkZPdfl9CJFMofkEawT8RbVedtE2IIPLLXljETmtZBEdYFiY3aRWkQQ11L2ADVQQzRLAQfJA6APER0_sevJJ5clReWOMKH7kNqe-niar2dzKq9j3LYpPE9wmOBwv9_fVhMc-rAqy5jC4c12Cv9_xneCNEEM_z3GpsezXsYDZkjYXCerVGebOzfrELudvSNghxxCeIf_gftbxJyWbbxIScmT1ASoopVT5YBKjtDc1qvs8yjbra7fzVrqCDnkCd3xTx6PAFf9sevjC2sECK3ZlHq2SCS2RpotUGot1cra6vu5yhe9yNfl_NEJJDPKvi8yhedPlWKs9bLVeSzXy4uUkFpSQLHqQ7dY42xrwmwFGqMLOUAMZt90_bYvUvLMuc-52ZpasyjElqWRFSKWlB03RvOzwO8AAAD__8SHzR0",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "華爾街回購金額破紀錄，高達 1.2 萬億美元",
+          "summary": "就算 AI 開支熱潮咁勁，美股回購都冇停過，總額創紀錄去到 1.2 萬億美元。大型科技「超大規模雲端商」嘅回購減少咗，但晶片同硬件公司接力補返個缺口。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkUtqHDEQQE_T2slIpdKnFloYwoDXSQ5QUpXsJjM9TrcmQ24fbBy89bo-vMfrPPX5uv-tm96Ps86pu5E6GtIAo9VnKh4clmT0wuv5SaoUCskjWCfiLarztomQBR9IuJWCOZuX2sAhNAoaIUvkJj4pZonRBwYebNYKDpIHQB8iOnogN5JPrkiKSgNhQfcJdTyM-dCvF3OuL3O-LuFxgdMCp_v9_jFZ4NSv29RtLnAKTJEd9jc0tpjKsNwj2siUqflCTuISTh9OS_j2FasF0qHPF93m-wlBwuZGtpq52zKoWYc4bPcuAzmkEII5r8d8kpqSz8IJUEWZElNAzS6jed2vcuuzHq-8_zJ75RlKKAu65ze0d-Ndf9_0_QtpBAit2ZRGsZizWI65W8iptcRM2vj_usp33eTHevmMiNnMerutsoTHL1WcO28H97letyepIbWkgGLVh2GRY7ecsFiBRuhCCRCDuR26_7ytUkunMnppllNrFiWTJWnZSs4kqThqhOZPhX8BAAD__yZWubQ",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "特朗普家族加密生意喺數碼資產低潮入面重傷",
+          "summary": "數碼資產大跌，總統本人同佢屋企人有份持股嘅項目，市值合共蒸發咗大約 85 億美元。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkU1uGz0MQE8zs2MgURxJXGgR4IOBrL_2AJRIJYPa43RGrtHbFzVSZJs1f_AeXpNhr9f9d9nsfpxtDNtnLb0Sd5yt-MTZo6McZ7vIen7RoplD9ITgVD2QOQ9VlQF9YJWaM6U0v5Xm2BbKmZ2JJpOcQpDWUF2oqH6Z14IOo0ckHxZy_MSuRx9d1rgYd8KJ3CfU8dTHU7te5nN5G-N9Cs8TniY83e_3j8mEp3bdhm1jwpOwCWfngKpXoMgMItihp5zFZElJaAqnD6cp_PcVqwnjYa8X28bjhDFSdT2BJWmQO1dwRB2adwnZEYcQ5vN6jBctMfqkEpFMTTgKB7LkEs3v-1VvbZTjXfYf815khBzyRO71L9rDeLefN3t8YVsQQ60QY89AKSnIkhpgirVGEbYq_9ZN_7dNv62Xz4iU5lFut1Wn8PylimOX7ZA21uv2oiXEGg1JwXzoQLI0kEgZFCuTCzngEubbYfv326olN8695QoSawXSxMBaE2hKrDE7rkzzr4J_AgAA__9PKbnK",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "2026 年係極端嘅一年（Martin Wolf 評論）",
+          "summary": "Martin Wolf 寫道：民主喺一啲地方贏咗，但暴政、戰爭同 AI 嘅魯莽行徑同時喺度升溫。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkU1uHC0QQE_T7LCgKApqwcLSp5G8_pIDAFXYrcz0ON1MRrl9lJEjb72uH72n1-vU1-v-u2x6P846p-5GymjIA4wWnzh7cJjJ6KWu5xcpkjmQR7BOxFtU520TYQs-sNSWM6Zk3kqsveYYOmJqHjFLYg1QaXDlMDibtYAD8gDoQ0THT-wGeXJZKCoPhAXdJ9TxNOZTv17MubzN-b6E5wVOC5zu9_vHZIFTv25Tt7nASWqPmXK0FIksRg-2CXqLLSsgj9iyX8Lpw2kJ_33FagE69PWi23ycMBA2N5LVVLvNg5t1iMN27xKwQw4hmPN6zBcpRD5JJUAVrUyVA2pyCc37fpVbn-V4r_sPs5c6Qw55Qff6F-1hvOvPmz6-sEaA0JolGtliSmJrTN1CotaoVtZW_62r_K-bfFsvnxExmVlut1WW8PylinOv21H7XK_bi5RAjRRQrPowLNbYbSXMVqAxupADxGBuh-7fb6uU3DmPnput1JpFSWxZWrKSEgtlx43R_CrwJwAA__-MfLjE",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "東京夜生活正在消亡（The Big Read）",
+          "summary": "通脹加上打工仔越嚟越少飲酒，好多居酒屋捱唔住要執笠。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkU1uGz0MQE8zs2MgURxKXGgR4IOBrL_2AJJIJYPa43RGrtHbFzVSZJs1f_AeXivDXq_777zZ_TjbGLbPmnsl6Thb9lGSR0eJZ7uU9fyiWZME9oTgVD2QOQ9VVQB9EC01JYpxfsuupMWbecbWaufQo1jrUduivVhZ5jWjQ_aI5MNCTp7EdfbskvJi0gkncp9Qx1MfT-16mc_5bYz3KTxPeJrwdL_fPyYTntp1G7aNCU-9V-FgDI4YgVIiqF0cBGwLBraaeprC6cNpCv99xWpCPuz1Ytt4nAgyVdcjWCwNUpcKjqhD8y6iOJIQwnxej_GimdlHLYxkakW4SCCLLtL8vl_11kY-3sv-Y95zGSGFNJF7_Yv2MN7t580eX8QWxFArMPcEFKNCWWIDjFwrlyJWy7910_9t02_r5TMixXnk223VKTx_qeLYy3aUNtbr9qI5cGVDUjAfOlBZGhSmBIpVyIUUcAnz7bD9-23VnJqk3lKFwrUCaRQQrRE0RlFOTqrQ_CvjnwAAAP__eIC6Og",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "走入 Moderna 嘅癌症疫苗工廠",
+          "summary": "呢間美國藥廠喺腫瘤科嘅野心大到上天，問題係佢做唔做得到。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkc1u2zAMgJ_GurGQKFoSDzoUGAL0vO0BJJFqjSVOZssL9vZDgw699swffB--Voa-Xre_edX7ftYxdDOSeyXuaDS7yMmhpRSMXspyfpEsiX1whGBFHJBaB1WEAZ1nKTUlitG8ZS7kUpFg--zIzmI1zjP11iTW3lI1S0aLwSGS8zNZfmLbgws2SZiVO-FE9hNqf-rjqV0v5pzfxrhN_nnC04Sn-_3-MZnw1K7r0HVMeCouOfWoQHNxQFQbpMgKvitGL2KtjZM_fThN_ttXrCYMu75edB2PE8ZA1fYIGkuD1LmCJerQnI3Ilth7b87LPl4kh-CilICkooVDYU8abSRz265ytJH3W9l-mS2X4ZNPE9nXd7SH8aa_D318YZ0Rfa0QQk9AMQqUOTbAGGoNpbDW8n9d5buu8mO5fEakaEY-jkUm__ylimMr617aWK7ri2QfalAkAXW-A5W5QQmUQLAyWZ88zt4cu24_j0VyapzeO0MJtQJJZGCpESRGlpAsVybzJ-O_AAAA___5GrmI",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "中國嘅機械人攻勢",
+          "summary": "北京重金押注呢項科技，但市場開始擔心會唔會係泡沫。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkU1u2zAQhU8j7hiQw9GQs-AiQGEg67YHIDnDRKgtuxJVo7cvYqTINuv5ee_D18rQ1-v2N6963886hm5Gcq_IHYxmHzl5cJjI6KUs5xfJkjiQR7BOxFtU520TYQs-sJSaEsZo3nJvHSgGkVk9FhHiCkgkhbzGpN0sGRyQB0AfZnT8xK6TJ5eEZuWOMKH7LLU_9fHUrhdzzm9j3KbwPMFpgtP9fv-YTHBq13XoOiY4QYmhdaoWOleLqSVbGiabpKTYaiP1fgqnD6YpfPsK1QS06-tF1_E4YSCsrkersTSb3oMcYrfNuwjskEMI5rzs40UykY9SCFBFC1PhgBpdRHPbrnK0kfdb2X6ZLZcRUkgTutf3ag_iTX8f-vjCOgOEWi1RTxZjFFvm2CxEqpVKYa3l_7rKd13lx3L5lIjRjHwci0zh-UsWx1bWvbSxXNcXyYEqKaBY9aFbLHOzhTBZgcroQgowB3Psuv08FsmpceotVVuoVosS2bLUaCVGFkqOK6P5k-FfAAAA___RZLqX",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "點解科學係你過節嘅好幫手",
+          "summary": "Anjana Ahuja 寫道：研究人員正著手應對氣候變化對全球聖誕樹市場嘅威脅。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkU1uGz0MQE8zs2MgURxKXGgR4IOBrL_2AJJIJYPa43RGrtHbFzVSZJs1f_AeXivDXq_777zZ_TjbGLbPmnsl6Thb9lGSR0eJZ7uU9fyiWZME9oTgVD2QOQ9VVQB9EC01JYpxfsuupMWbecbWaufQo1jrUduivVhZ5jWjQ_aI5MNCTp7EdfbskvJi0gkncp9Qx1MfT-16mc_5bYz3KTxPeJrwdL_fPyYTntp1G7aNCU-9V-FgDI4YgVIiqF0cBGwLBraaeprC6cNpCv99xWpCPuz1Ytt4nAgyVdcjWCwNUpcKjqhD8y6iOJIQwnxej_GimdlHLYxkakW4SCCLLtL8vl_11kY-3sv-Y95zGSGFNJF7_Yv2MN7t580eX8QWxFArMPcEFKNCWWIDjFwrlyJWy7910_9t02_r5TMixXnk223VKTx_qeLYy3aUNtbr9qI5cGVDUjAfOlBZGhSmBIpVyIUUcAnz7bD9-23VnJqk3lKFwrUCaRQQrRE0RlFOTqrQ_CvjnwAAAP__eIC6Og",
+          "time": "14:05"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "FT",
+          "briefing": "FT Edit",
+          "title": "年度詞彙：Blue wave（藍浪）",
+          "summary": "特朗普 2024 年嗰陣講過，通脹係「country buster」（可以拖垮一個國家嘅嘢）。",
+          "url": "https://email.newsletters.ft.com/c/eJyMkU1uGz0MQE8zs2MgURxKXGgR4IOBrL_2AJJIJYPa43RGrtHbFzVSZJs1f_AeXivDXq_777zZ_TjbGLbPmnsl6Thb9lGSR0eJZ7uU9fyiWZME9oTgVD2QOQ9VVQB9EC01JYpxfsvOAi3VWWzWkLx4Xdi4em3eund-XjM6ZI9IPizk5ElcZ88uKS8mnXAi9wl1PPXx1K6X-ZzfxnifwvOEpwlP9_v9YzLhqV23YduY8NRVoknpoOoqkMQCZTEFTNqioHJEm8Lpw2kK_33FakI-7PVi23icCDJV1yNYLA1SlwqOqEPzLqI4khDCfF6P8aKZ2UctjGRqRbhIIIsu0vy-X_XWRj7ey_5j3nMZIYU0kXv9i_Yw3u3nzR5fxBbEUCsw9wQUo0JZYgOMXCuXIlbLv3XT_23Tb-vlMyLFeeTbbdUpPH-p4tjLdpQ21uv2ojlwZUNSMB86UFkaFKYEilXIhRRwCfPtsP37bdWcmqTeUoXCtQJpFBCtETRGUU5OqtD8K-OfAAAA__8YRrpL",
+          "time": "14:05"
         }
       ]
     },
