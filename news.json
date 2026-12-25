@@ -1163,6 +1163,141 @@
           "summary": "Robinhood 行政總裁話，假設有一間一萬億美元市值公司上市，要複製 Home Depot 上市後一千倍回報，市值要升到一千萬億美元，先講得通嗰種升幅。",
           "url": "https://www.benzinga.com/markets/ipos/26/12/64440835/robinhood-ceo-says-a-1-trillion-ipo-would-need-to-hit-1-quadrillion-to-match-the-home-depots-1000x-return",
           "time": "17:32"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（夜晚 7 點）",
+          "title": "TheStreet：Nvidia 股價下一步走勢分析",
+          "summary": "TheStreet 講 Nvidia 股價下一步可能點走，出一篇走勢分析。",
+          "url": "https://www.threads.com/@thestreet/post/DhYcV9zFLB9",
+          "time": "18:57"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（夜晚 7 點）",
+          "title": "TheStreet：Coinbase 確認俾人利用漏洞入侵",
+          "summary": "美國最大加密貨幣交易所 Coinbase 確認俾人利用漏洞入侵。",
+          "url": "https://www.threads.com/@thestreet/post/DhYTL8ElEG6",
+          "time": "18:57"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（夜晚 7 點）",
+          "title": "WhaleAgent：黑客唔夠一日就利用新漏洞，企業修補時間大幅縮短",
+          "summary": "WhaleAgent 引述《金融時報》同 CrowdStrike 高層講法，指黑客而家唔夠一日就可以利用新漏洞，企業修補時間由以往 30 日大幅縮短，Bank of America 今年請咗 1,000 名合約員工修補 AI 搵出嘅漏洞。",
+          "url": "https://www.threads.com/@whaleagent/post/DhYbwyhk4OR",
+          "time": "18:57"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "title": "知識蒸餾所 by Fox Lui：實盤持倉俾「查理芒格」狠批，Tesla 432 倍市盈率成焦點",
+          "summary": "攤開運作九年嘅實盤持倉，請「查理芒格」逐隻狠批，第一刀斬向賺逾十一倍、佔倉逾兩成六嘅 Tesla，質疑佢 432 倍市盈率守唔守得住。",
+          "url": "https://facebook.com/100063548418729/posts/pfbid0GmKw27JYijcjwfxqZPD2c7ae7BaoNGz5XjkbPJavng4wYqXem2txFBTchv5jLkxvl/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "title": "吉米投資理財補給站 Ver2.0：人形機械人供應鏈關鍵零組件盤點",
+          "summary": "整理人形機械人供應鏈，點名 AI 晶片、感測器、電力、馬達同關節等環節嘅多間上市公司，話下一波資金會睇呢啲關鍵零組件。",
+          "url": "https://facebook.com/61565088683715/posts/pfbid02U94iWSQ1QZvFAPvEci2hgerQKRC7RAUWoYShALvFRxXuAqaSMscTGsDw5HMquBYsl/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（夜晚 7 點）",
+          "title": "Technews 科技新報：Tesla 無人車 Cybercab 首次交付私人車主",
+          "summary": "Tesla 無人車 Cybercab 首次交俾私人車主，因為冇軚盤同腳踏，要泊入車庫嗰陣要開螢幕搖桿模式手動操作。",
+          "url": "https://facebook.com/reel/1191906310021333/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "Pahud Hsieh：量化空間內測，AI 諗策略再變可稽核規則自動執行",
+          "summary": "發布量化空間內測，構想由 AI 按宏觀環境同市場情緒諗策略，再變成可稽核嘅規則頻密自動執行，駁 Robinhood 同 MooMoo 等美股券商，落單前可設風控同人手確認。",
+          "url": "https://facebook.com/660510468/posts/pfbid0ttQxk68zZUt5px7fC8FakGjoZx4QyQN5y4X4smKCzUAQUPtHDDfPmhTUcvb9d8Fal/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "開工吧老爸：借 Claude Pro 帳號逆向建模，184 萬三角形掃描檔變參數化實體",
+          "summary": "實測借返嚟嘅 Claude Pro 帳號做逆向建模，十幾分鐘就將高達一百八十四萬個三角形嘅掃描檔變成可編輯嘅參數化實體，拎游標卡尺實測對照嗰陣準到令作者好意外。",
+          "url": "https://facebook.com/reel/2191857554781678/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "科技工作講 Tech Job N Talk：OpenAI 創立同 Sam Altman 風波新戲新書",
+          "summary": "介紹一部講 OpenAI 創立、ChatGPT 發展同 Sam Altman 被董事會開除又返嚟嘅新戲，同埋一本講 OpenAI 崛起過程嘅新書。",
+          "url": "https://facebook.com/100067805616716/posts/pfbid0PTgJGo9819aXCBQiVCDqoxoPJqEmzAMHH4Yjzhoo4DDL8d7j53sdryRAUHxRaxZFl/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "電腦王阿達：ChatGPT 同 Codex 可直接生成音效同背景音樂",
+          "summary": "話 ChatGPT 同 Codex 而家可以直接生成音效同背景音樂，仲支援人聲同多層音訊混合。",
+          "url": "https://facebook.com/100044581292684/posts/pfbid023RFBfcUvqmq9SJsJbqbuf1DcWNmesqGbPb5DdgWmmCjSZ93T51muJQz9hEGUye9zl/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "松音：透過 MCP 加認證將本地模型生成影片能力駁俾雲端 AI",
+          "summary": "分享點樣透過 MCP 加認證，將屋企本地模型嘅生成影片能力駁俾雲端 AI 用，等唔同電腦同各家 AI 都方便接得到。",
+          "url": "https://facebook.com/100000300974295/posts/pfbid02oR3kquymHiLk8ZWjPdMuwGHdd86nfgaAahjARQw3smuLEP8xkjfyRotuEvueBe7Rl/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（夜晚 7 點）",
+          "title": "吳振銜：用屋企錄影相片加作息描述，俾 Claude Code 整成應用",
+          "summary": "作者話用 Opus 5.6 覺得 3D 建造進步好多，今次用屋企環境錄影同相片，加埋屋企人作息描述，俾 Claude Code 整成一個應用。",
+          "url": "https://facebook.com/groups/1224997379198346/permalink/1488000196231395/",
+          "time": "19:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "Meet Kevin：i JUST sold $4.1 million...",
+          "summary": "片名講嘅 410 萬美元唔係賣股票，而係佢間公司 Reinvest 預售未正式推出嘅 Reinvest 終端機，約三個月已錄得超過 410 萬美元總銷售，扣除費用後淨額約 390 萬美元；公司持有加州同猶他州共 38 間物業、超過 90 個出租單位，全部冇按揭，2025 年租金收入約 240 萬美元。新一輪集資 3,500 萬美元，細過年初嗰輪 3,800 萬美元可轉換債，今次用累積優先股年息 7%，到 2029 年底按每股 1.90 美元一對一轉普通股；佢自己講明股份冇流通市場、唔保證 2028 至 2029 年上市，投資者可以輸晒。",
+          "url": "https://www.youtube.com/watch?v=5VeiijF_HJI",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "硅谷101：实地探访美国数据中心：抗议者到底在反对什么？ 【101 Explain】",
+          "summary": "團隊實地去亞利桑那州睇數據中心同居民嘅矛盾：居民反覆講唔係反對數據或者科技，而係反對選址，驚施工強光、投運後 24 小時噪音同震動、柴油後備發電機測試嘅廢氣，同埋閉環冷卻實際補幾多水，園區旁邊仲有醫療診所同托兒所。片中講亞利桑那自 2013 年起畀合資格數據中心設備免州銷售稅，截至 2026 年 12 月全州有 233 座數據中心、73 個園區，但政策已經收緊，鳳凰城 2025 年改分區條例要專項許可，州政府 2026 年 7 月起暫停受理新免稅申請三年。成集結論唔判對錯，而係問三條問題：AI 收益邊個攞、噪音水電同房價代價邊個承擔、選址應該由邊個決定。",
+          "url": "https://www.youtube.com/watch?v=QHU1URoa2JQ",
+          "time": "19:03"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（夜晚 7 點）",
+          "title": "London Real：Russia Puts Ben Wallace On Trial: Bill Browder's Warning | London Real News",
+          "summary": "節目係聖誕前夕新聞回顧，頭條講俄羅斯軍事法庭傳召前英國國防大臣 Ben Wallace 出庭，指控佢協助恐怖主義，片中 Wallace 認為呢個係絕望策略、唔會應訊，但警告判決會成為俄方情報人員對付佢嘅藉口。其餘包括荷蘭法院禁止 Meta 喺荷蘭銷售相機眼鏡並面臨最高 1,000 萬歐元罰款、美國 FDA 預計 7 月初決定係咪批准賽洛西賓治療嚴重抑鬱症，同重溫地產投資者 Grant Cardone 主張一般人唔好買自住樓嘅 2018 年舊訪問；呢集五則都係舊訪問片段加新聞框架嘅回顧節目，唔係新專訪。",
+          "url": "https://www.youtube.com/watch?v=NzISU6EL3aI",
+          "time": "19:03"
         }
       ]
     },
