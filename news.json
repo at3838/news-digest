@@ -1,6 +1,245 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "date": "2026-12-25",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "皇室今日會去 Sandringham 出席傳統聖誕禮拜。",
+          "summary": "皇室今日會去 Sandringham 出席傳統聖誕禮拜。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "英國喺超過 150 個國防地點實施新無人機限制，加強基地上空管制。",
+          "summary": "英國喺超過 150 個國防地點實施新無人機限制，加強基地上空管制。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "除夕倫敦地鐵罷工已經取消，新年夜交通少一重憂慮。",
+          "summary": "除夕倫敦地鐵罷工已經取消，新年夜交通少一重憂慮。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "煙草商 Imperial Brands 同意約 £310 億收購，有機會退出倫敦股市。",
+          "summary": "煙草商 Imperial Brands 同意約 £310 億收購，有機會退出倫敦股市。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "俄烏聖誕停火方面，普京話大致有遵守，雙方仍互相指責有違規。",
+          "summary": "俄烏聖誕停火方面，普京話大致有遵守，雙方仍互相指責有違規。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "英倫銀行 12 月以 5 比 4 窄票維持利率喺 4.00%，2 月仍有可能加息；11 月通脹維持 3.6%，失業率 4.7%，第三季 GDP 修訂為增長 0.6%。英鎊兌美元約 1.278，10 年期金邊債息約 5.00%。",
+          "summary": "英倫銀行 12 月以 5 比 4 窄票維持利率喺 4.00%，2 月仍有可能加息；11 月通脹維持 3.6%，失業率 4.7%，第三季 GDP 修訂為增長 0.6%。英鎊兌美元約 1.278，10 年期金邊債息約 5.00%。",
+          "url": null,
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲新聞：烏克蘭等呼籲延長聖誕停火至東正教聖誕，克里姆林宮表明唔打算延長",
+          "summary": "烏克蘭同英、法、德、意、波蘭及歐盟一齊呼籲，將現時48小時聖誕停火延長做連續停火至1月8日東正教聖誕，普京話停火大致有遵守，但克里姆林宮已表明唔打算延長。塞爾維亞貝爾格萊德附近炸藥廠大爆炸死亡人數升至20人、逾1,700人傷，美方據報懷疑係俄羅斯軍情 sabotage。西班牙人民黨132席加極右Vox 52席合共184席過半，首相Sánchez已認輸並辭任社工黨黨魁。荷蘭法院裁定禁售Meta智能眼鏡；法國總統Macron宣布加快引入胰臟癌新藥。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "英國新聞：威爾斯王妃聖誕訊息講真正連結、英格蘭醫院2028年前要杜絕走廊護理",
+          "summary": "威爾斯王妃Kate喺聖誕頌歌禮拜訊息話，人與人之間真正連結嘅需要「從未如此大」，讚揚互相扶持係最好嘅禮物。多地傳統聖誕冬泳因RNLI新水上安全指引取消，主辦方呼籲泳客認真考慮水況。英格蘭醫院被定下死線：2028年12月前要全面杜絕「走廊護理」，各trust要喺聖誕前交改善計劃。前公務員首長Gus O'Donnell向《衛報》話，白廳要大力用AI改革過時電腦系統。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲財經：英倫銀行5比4維持利率4.00厘、歐央行加息至2.75厘",
+          "summary": "英倫銀行上週出乎意料以5比4票維持利率4.00厘不變，市場原本預期加息，英鎊一度跌至今年低位，兌美元約1.27；央行留口話通脹壓力再升，2月可能加息。歐洲央行就如預期加息25點子至2.75厘，並上調通脹預測，但歐元仍然偏弱，兌英鎊約0.837。英國第三季GDP修訂向下：按季增長0.6%（初值0.7%），按年1.8%；FTSE 100喺聖誕短週交投淡靜，仍喺12月8日紀錄高位附近徘徊。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：2026年回報最高ETF全屬網絡安全類，資金卻湧入半導體基金",
+          "summary": "2026 年回報最高嗰批交易所買賣基金全屬網絡安全類，但投資者啲錢反而湧入一隻只升約 47% 嘅半導體基金，嗰隻基金獨吸約 168 億美元，現價較高位低約 36%。",
+          "url": "https://www.threads.com/@whaleagent/post/DhXLFZik5Nh",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：中國草案擬全面禁止比特幣礦機相關活動",
+          "summary": "中國當局草案打算將比特幣礦機嘅生產、銷售、進口、儲存同維修一律列為挖礦活動禁止，諮詢期至 2027 年 1 月 21 日。",
+          "url": "https://www.threads.com/@whaleagent/post/DhXF70Ck0dr",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：Travis Kalanick 話 Tesla Cybercab 係佢日日搭嘅車",
+          "summary": "Travis Kalanick 話 Tesla 嘅 Cybercab 而家係佢日日搭嘅車，仲想自己買返一架。",
+          "url": "https://www.threads.com/@thestreet/post/DhXFYxhjgq_",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：最新數據令華爾街重新估計央行明年政策走向",
+          "summary": "最新數據令華爾街重新估計中央銀行明年嘅政策走向。",
+          "url": "https://www.threads.com/@thestreet/post/DhW-hK2Dp-w",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Satya Nadella 警告AI變強會令企業防禦開支成永久稅項",
+          "summary": "Microsoft 行政總裁 Satya Nadella 警告，AI 模型每變強一次，企業嘅防禦開支就可能要跟住加，形同永久稅項，佢主張俾防守者提早使用新模型。",
+          "url": "https://www.threads.com/@whaleagent/post/DhXHppxEzfz",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：受出口管制取消嘅 Nvidia 晶片訂單流入二手市場",
+          "summary": "一批因美國出口管制而取消嘅 Nvidia 晶片訂單正流入二手市場，牽涉以晶片做抵押嘅 AI 債務，債權人最終攞得返幾多要睇轉售價。",
+          "url": "https://www.threads.com/@whaleagent/post/DhXCgKyk15p",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Amazon 計劃2026年俾送貨員配備5,000副AI眼鏡",
+          "summary": "Amazon 計劃 2026 年俾送貨員配備 5,000 副 AI 眼鏡，送貨到門前會影相，客戶暫時冇得拒絕，公司話相片會自動模糊人臉同車牌。",
+          "url": "https://www.threads.com/@whaleagent/post/DhW_ENUk9kO",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Loyal AI 將 Meta 模型縮細到6.9GB，入門手提電腦都行到",
+          "summary": "Loyal AI 將 Meta 嘅 AI 模型縮細到 6.9GB，話入門級手提電腦都行到，自家測試平均保留原版約九成分數，授權條款仲列明禁止 Anthropic 使用。",
+          "url": "https://www.threads.com/@whaleagent/post/DhW9WfzExxf",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "易思行：2026年新股市場靠巨無霸撐住，2027年睇定價紀律同OpenAI能否上市",
+          "summary": "盤點 2026 年美股、港股同科創板新股市場，話表面集資破紀錄其實靠幾隻巨無霸撐住，2027 年要睇定價紀律同 OpenAI 能否上市。",
+          "url": "https://facebook.com/100063850337797/posts/pfbid02EXarn7n8PHpvMDKRUw6Qukwj15Yw38mNTXHPbgcvMoenKVsbytPaXTv7fPeU7oaCl/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "CJay Tech：SpaceX五位副總裁多出身賽車同製造業第一線",
+          "summary": "拆解 SpaceX 負責星艦同猛禽引擎嘅五位副總裁履歷，話佢哋多數出身賽車、汽車同製造業第一線，靠量產思維先令引擎成本大降同做到日產超過一具。",
+          "url": "https://facebook.com/100045240550117/posts/pfbid083aKFZ8FSPhckbFpZbVBoAG1mDfeDQzYmnLBJco826z6KuFzNLkNQP532rHRACc2l/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "新聞追蹤：日本五年投入約3,702億日圓開發深海稀土泥",
+          "summary": "日本拍板未來五年投入約 3,702 億日圓開發南鳥島周邊深海稀土泥，目標 2031 財年商業化量產，減少對中國稀土供應嘅依賴。",
+          "url": "https://facebook.com/61581176953466/posts/pfbid02CofnswMdy7tirxBW9pbRfHCDsTzm22zS3HBXaDLChHLXn5uhVVYMnYKjHn4K5K3l/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "AI郵報：用Claude做嘅體感滑雪遊戲，側身傾斜就轉彎",
+          "summary": "介紹一款用 Claude 做嘅體感滑雪遊戲，企喺電腦鏡頭前側身傾斜就可以轉彎，唔使手掣同體感主機都玩到。",
+          "url": "https://facebook.com/reel/2393706651388563/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "哈利說：OpenAI公布由AI自行舉辦婚禮嘅細節",
+          "summary": "話 OpenAI 終於公布由 AI 自行舉辦婚禮嘅細節，仲話實際情況比想像中再誇張十倍。",
+          "url": "https://facebook.com/reel/2291379818105460/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "20VC with Harry Stebbings：Perplexity's $1B Comeback",
+          "summary": "短 clip 講 Perplexity 點翻身：當初靠「搜尋加大型語言模型」做切入點，但一年內大廠模型都加咗搜尋功能，優勢好快俾人追平。片中人話佢哋最叻係成日早過其他人諗到下一個大家都會做嘅產品；最新數字指 Perplexity 收入大約去到 10 億美元規模，絕大部分嚟自企業客戶，已經由消費級搜尋工具轉型做企業生意。AI 搜尋嘅護城河唔喺第一個功能，而喺出新產品嘅速度同企業端落地。",
+          "url": "https://www.youtube.com/watch?v=VEdEwUmIFIc",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "Rob Berger：Somewhere, There Might Be a Fortune Buried Under a House.",
+          "summary": "一分幾鐘短片，Rob Berger 講有人喺屋企地庫混凝土底挖窿放入夾萬，將硬幣收埋並一直保密。片中提到將錢換成金幣、銀幣收埋可能比紙幣保存得更耐，真空包裝、咖啡罐都係民間常見長期保存做法；內容偏向趣聞性質，提醒屋企地底隨時可能埋住上一手人留低嘅「寶藏」，唔係投資分析。",
+          "url": "https://www.youtube.com/watch?v=eXBlrayU0xM",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "pjfp 文章：2026 in Review: The Year the Clocks Came Apart",
+          "summary": "年終回顧主線係「時間嘅快慢唔再同步」：軟件同數學快到離譜，但實體世界、制度同人嘅理解力仍然慢，快時鐘硬駁慢時鐘就有嘢撕裂。文中例子包括約64個 Claude agent 用11日搬移 Bun 引擎、OpenAI 約一萬個 agent 用88小時解決 Navier-Stokes 千禧難題版本、變壓器平均要等約128星期，以及71%美國人反對自己區起AI數據中心。結論係要分清邊啲等待只係摩擦、邊啲等待本身就係工作，2027年真正嘅工作係定清楚邊個有權叫停，係制度問題而唔係智能問題。",
+          "url": "https://pjfp.com/2026-in-review-clocks-came-apart/",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-25",
+          "source": "每日收市期權監察報告",
+          "briefing": "每日收市期權監察報告",
+          "title": "12月24日收市：標普升0.71%、半日市全面升但晶片股尾市捱沽",
+          "summary": "12月24日平安夜半日市，標普收7,430.93升0.71%、納指升0.63%、道指升0.86%，11個板塊全升、Santa Claus rally窗口開局，但成交只有20日平均一半多啲；尾市特朗普表示會簽署收緊中國取得先進AI晶片嘅出口管制法案，AMD、MU、INTC等晶片股捱沽，SOX跌0.90%，NVDA守住141.83升0.72%。VIX收14.82跌5.48%（Cboe同Yahoo收市數一致，美東13:00提早收市結算）；Cboe put/call最終結算總計0.61、指數0.74、股票0.44，Mercury全市場0.54，方向一致係call主導、對沖冇加碼，異常成交put金額約為call嘅4.02倍主要俾NVDA深度價內put等結構單扭曲，唔可當方向讀數。情緒中性偏樂觀、短線升勢確認延續，但要扣半日薄成交水分；今日12月25日聖誕休市，下一個交易日12月28日重點係長假期缺口風險、NVDA守唔守140、flip線7,379同VIX對1月期貨3.74點差距。",
+          "url": null,
+          "time": "07:04"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "items": [
         {
