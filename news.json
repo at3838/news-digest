@@ -722,6 +722,96 @@
           "summary": "Solana 價格重上六十美元，但做多嘅倉位仍然佔爆倉總數七成，槓桿風險未消。",
           "url": "https://www.tradingview.com/news/newsbtc:92a219ac1094b:0-solana-price-reclaims-60-longs-still-take-70-of-liquidations/",
           "time": "17:00"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "大型科技股重返榜首，只係唔好再叫佢哋做「七巨頭」",
+          "summary": "晶片股2026年開局勁爆之後大幅回落，華爾街分析師而家押注另一班科技巨企會帶領2027年大市。呢班所謂 AI 超大規模雲端商（hyperscalers），包括亞馬遜、Alphabet 等「七巨頭」元老，亦包括 SpaceX 同甲骨文（Oracle）。佢哋資產負債表相對穩健、核心業務暢旺，又喺 AI 普及入面企喺領導位置。無論數據中心開支熱潮繼續定熄火，呢班公司都企喺受惠位置。",
+          "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "2024年傷過民主黨嘅議題，已經開始分化2028年潛在參選人",
+          "summary": "民主黨準備重奪國會之際，內部正爭論點樣處理移民問題、又點樣講先啱。前芝加哥市長 Rahm Emanuel 行中間路線，警告唔好俾邊境陷入混亂；加州眾議員 Ro Khanna 就主張廢除 ICE（移民及海關執法局）同停止遞解出境。自奧巴馬年代之後，民主黨一直搵唔到一套統一講法，呢啲早期分歧正正反映呢點。",
+          "url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "將歐洲連串災難同破壞行動連埋一齊嗰條線索",
+          "summary": "歐洲各地工廠、商店同倉庫接連發生爆炸同火災，當中有個共通點，係一般工業意外好少見嘅：好多都喺凌晨時分發生。西方官員懷疑幕後係俄羅斯，目的係削弱各國對烏克蘭嘅支持、同埋動搖北約。莫斯科否認有咁嘅行動，但西方分析員話，事發時間呢條共通線索，正正指向係罪行而唔係意外。",
+          "url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "私募信貸想投資 cult 片、垃圾車同威士忌",
+          "summary": "私募信貸起初主要借錢俾大型收購同中型公司。而家靠資產抵押借貸，佢哋連信用卡、汽車債務、樓宇貸款同埋好冷門嘅範疇都有份：出錢俾電子遊戲業，換取玩家升級武器嗰陣俾嘅費用；醫療方面，接受照顧早產嬰兒所需嘅設備做抵押；仲有幾十億美元計嘅交易，去資助 AI 數據中心，好多都用晶片做抵押。佢哋甚至睇中埋廢鐵場——退役飛機引擎同垃圾車都唔放過。",
+          "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "中國海軍正深入太平洋",
+          "summary": "十月一個早上，短短一個鐘之內，日本軍方追蹤到八艘中國艦艇駛過切穿日本島鏈嘅海峽。呢啲航行係北京挑戰美國喺區內主導地位嘅其中一環。《華爾街日報》分析咗日本當局十幾年嚟追蹤中國海軍動向嘅數據，睇到中國艦隊點樣擴展活動範圍，同埋呢啲動向對一場潛在美中衝突有咩啟示。",
+          "url": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "今日數字：7%",
+          "summary": "新入職嘅基層員工，平均人工比做同一份工嘅同事低大約 7%。AI 幫到初級員工快啲做完瑣碎工作、專注高層次解難，但呢啲得益唔一定變成更高人工；需求轉冷加自動化增加，新人議價能力反而弱咗。",
+          "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "焦點：女子 flag football 熱爆，私募股權想入場",
+          "summary": "而家有超過十萬名高中女生玩呢項運動，疫情尾聲嗰陣佢作為正式高中活動幾乎唔存在。唔使專用場地、唔使貴價裝備，喺 400 億美元青少年體育產業入面係難得嘅平價選擇。而家私募股權公司買起聯賽、球會同錦標賽，私人教練教細至 8 歲嘅女仔，收費去到每小時 150 美元。",
+          "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "補返幾條：奢侈品最熱增長趨勢，投資者冇份參與等",
+          "summary": "奢侈品最熱增長趨勢，投資者冇份參與；特朗普喺南美嘅右翼盟友撞上民怨之牆；胡塞武裝襲擊沙特首都，造成兩人死亡。",
+          "url": null,
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "生活貼士：屋企保險索償俾人拒絕咗，點算？",
+          "summary": "業主同保險專家分享點樣爭取到賠償、同埋賠得足嘅策略。",
+          "url": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
+          "time": "17:15"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "WSJ",
+          "briefing": "WSJ What's News（即時）",
+          "title": "輕鬆吓：愛達荷州嘅薯仔除夕倒數",
+          "summary": "時代廣場有水晶球，愛達荷州就有 GlowTato——一個 3,200 磅重嘅玻璃纖維大薯仔，裝咗一萬盞燈同煙霧機。多年嚟幾千人聚喺 Boise 市中心睇佢喺除夕夜由吊車慢慢降下。今年活動搬去 Caldwell，原因包括之前同 Boise 官員有過幾次摩擦，其中一次係因為一隻冇獲邀請、叫做 Clyde 嘅駱駝。",
+          "url": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
+          "time": "17:15"
         }
       ]
     },
