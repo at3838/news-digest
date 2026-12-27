@@ -1,6 +1,227 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "date": "2026-12-27",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "英國多份周日報章報道，俄羅斯涉嫌干擾約2,000班英國航班嘅GPS系統，航空安全再惹關注。",
+          "summary": "英國多份周日報章報道，俄羅斯涉嫌干擾約2,000班英國航班嘅GPS系統，航空安全再惹關注。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "首相施紀賢話，動用凍結嘅俄羅斯資產援助烏克蘭，可能成為戰局轉捩點。",
+          "summary": "首相施紀賢話，動用凍結嘅俄羅斯資產援助烏克蘭，可能成為戰局轉捩點。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "教宗良十四世據報計劃出年歷史性訪問英國。",
+          "summary": "教宗良十四世據報計劃出年歷史性訪問英國。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "Boxing Day之後多處仍有洪水警告，天氣轉冷，嚟緊要留意濕凍天氣。",
+          "summary": "Boxing Day之後多處仍有洪水警告，天氣轉冷，嚟緊要留意濕凍天氣。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "政府宣布，由2027年8月起，無英國牌照嘅賭博公司唔可以再贊助體育隊伍同運動員。",
+          "summary": "政府宣布，由2027年8月起，無英國牌照嘅賭博公司唔可以再贊助體育隊伍同運動員。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "財經方面，英倫銀行12月以5比4僅僅決定維持利率喺4厘，11月通脹維持3.6%，銀行話2月仍有可能再加息；1月能源價格上限據報升約26%，家庭開支壓力未減。英鎊早前曾跌至約1.271美元嘅20個月低位，之後回返約1.279美元。",
+          "summary": "財經方面，英倫銀行12月以5比4僅僅決定維持利率喺4厘，11月通脹維持3.6%，銀行話2月仍有可能再加息；1月能源價格上限據報升約26%，家庭開支壓力未減。英鎊早前曾跌至約1.271美元嘅20個月低位，之後回返約1.279美元。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "今日焦點：聖誕行情開咗，但未確認築底（大叔美股筆記）",
+          "summary": "大叔美股筆記《聖誕行情來了嗎？》講，S&P 500喺12月24日收7,430.93點，係十月底以嚟第一次同時企返上50日同200日均線，自家市場趨勢評分由上週−3分回升到−1分。不過要連續五個交易日收喺200日線之上、同時50日線停止下彎，先可以由超跌反彈升級做底部形成；核心PCE年增率創三年新高、10年期債息企上5%，策略維持參與但唔追價、分批但保留子彈。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Samuel Cheng：歲末回顧《走在前面的人》",
+          "summary": "Samuel Cheng今期唔係行情文，係歲末回顧，內容係白沙屯媽祖進香、家族同故鄉苑裡回憶，同埋寫俾兩個仔嘅說話，冇大市數字可以引。投資相關只係重提自己交易室套利同權證造市避險出身，同細仔係Claude愛用者、聖誕前將Anthropic相關持倉喺158元出咗一段經歷，當心境參考，唔構成買賣訊號。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Robin Brooks：德國2027年需要咩（Shadow Price Macro）",
+          "summary": "Robin Brooks主張德國CDU要離開同SPD嘅大聯合政府、組成少數政府，先搶得返推動AfD上升嘅議題。佢指德國兩大問題係移民存量壓力同歐元變成高債務國家嘅財政支援工具，認為要禁止歐洲央行做準財政救助、容許唔守財政紀律嘅國家違約，換嚟弱啲嘅歐元同真正財政紀律，係中線結構性睇法，唔係短線交易訊號。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "中國去美元化同黃金：美債持倉創2008年以來最低",
+          "summary": "Global Markets Investor話中國持有美債10月再減52億美元、落到5,590億美元，係2008年金融海嘯以嚟最低，較2013年高峰1.32萬億美元減超過一半；同期人民銀行官方黃金儲備自2022年11月以嚟累增507噸、去到破紀錄2,455噸。Metals and Miners就話金銀比返到80–100區間，歷史上通常係白銀相對黃金嘅累積區。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "導讀一行區：The Street Sheet、GoldFix、QTR's Fringe Finance",
+          "summary": "The Street Sheet（4分）年終報告導讀：頂級分析師2027年仍評買入嘅4隻股、唔再睇好嘅2隻，名單要入會先睇到。GoldFix（3分）轉述TS Lombard睇法：2027年美股可能有最後一升，但如果聯儲局加息到5%加埋中國刺穿AI泡沫，美元今次唔會係避險天堂，正文付費。QTR's Fringe Finance（3分）列2027年20隻可能有收購興趣嘅公司，名單付費。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲新聞：澤連斯基警告俄羅斯喺下一次停火前可能發動大規模空襲",
+          "summary": "澤連斯基警告俄羅斯喺下一次停火前可能發動大規模空襲，聖誕48小時停火大致守得住，但克里姆林宮已拒絕延長。芬蘭指控俄軍機再侵犯領空，幾日前先擊落一件懷疑係俄羅斯Kh-101巡航導彈嘅物體，波蘭亦報有俄無人機入境，北約話會加強東北翼防衛。歐盟領袖喺布魯塞爾開完特別峰會都傾唔掂2028–2034預算，同埋450億歐元借俾烏克蘭嘅方案，匈牙利等四國反對共同軍費，要留到1月再傾。法、德、英正搞E3共同外交格式，想喺烏克蘭和平談判入面爭返歐洲一席，涵蓋安全保證同制裁執行。比利時國王藉聖誕文告呼籲結束國內政治危機；教宗良十四世亦為烏克蘭、加沙同蘇丹嘅兒童祈禱和平。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "英國新聞：啱過完歷來最暖嘅聖誕日之一，氣象局已發水浸警告",
+          "summary": "啱過完歷來最暖嘅聖誕日之一，氣象局已發水浸警告，冷鋒Boxing Day向東南掃落嚟，會帶大雨同大風。NHS癌症等候爆煲：英格蘭近乎所有醫院信託都達唔到關鍵目標，約10萬名癌症病人仲等緊治療。水務升級工程延誤，拖住英格蘭同威爾斯6.7萬間新屋起唔到；加強監管水務公司又被警告可能令英國每年多使40億鎊。稅局HMRC今秋被拖欠270億鎊逾期稅款，經濟緊絀下追數壓力大增。Boxing Day預計上街買減價貨嘅人會再少，家庭開支受壓；好消息係倫敦地鐵除夕罷工已取消。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲財經：歐央行加息四分一厘去到2.75%，英倫銀行維持4厘不變",
+          "summary": "歐央行加息四分一厘去到2.75%，係2026年第三次加；英倫銀行就出乎意料以5比4票維持4厘不變，話最快2月4日先再睇通脹決定。英鎊受英倫銀行按兵不動拖累，對歐元跌到兩個月低位，對美元約1.28；市場假期氣氛濃，倫敦股市聖誕休市、星期一28號亦休市，交投會薄。歐股假期前靠穩：富時100指數約10,938點升0.28%，泛歐STOXX 600同德國DAX早前都造好，德國汽車股受歐盟11月汽車登記升7.8%帶動。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "大叔美股筆記：新一期講聖誕行情，標普 500 七個交易日升咗 7.8%、重上 200 日線",
+          "summary": "新一期講聖誕行情，標普 500 七個交易日升咗 7.8%、重上 200 日線，但半導體一週跌 4.43%，核心 PCE 又創三年新高，佢逐項拆邊啲買盤退場、邊啲接手",
+          "url": "https://www.threads.com/@unclestocknotes/post/DhcLPkrIKRz",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "Fomo研究院：美國眾議院以 331 比 0 通過出口管制法案",
+          "summary": "美國眾議院以 331 比 0 通過出口管制法案，將 NVDA 高階晶片同 ASML 光刻機維修納入管制，但唔少贊成嘅議員其實對部分條文有保留",
+          "url": "https://www.threads.com/@fomo_soc/post/DhcA_cXGY5c",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：有銀行更新咗 2027 年太空股展望",
+          "summary": "有銀行更新咗 2027 年太空股展望，講 SpaceX 股份出年可能點走",
+          "url": "https://www.threads.com/@thestreet/post/DhcO-QhjtOg",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：Palantir 行政總裁 Alex Karp 向美國最有錢嗰班人放話",
+          "summary": "Palantir 行政總裁 Alex Karp 向美國最有錢嗰班人放話，言詞相當直接",
+          "url": "https://www.threads.com/@thestreet/post/DhcBPs8jhhl",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：有開發者寫咗個程式，令配備 RTX 3090 嘅電腦開機就跑到阿里巴巴嘅 AI 模型",
+          "summary": "有開發者寫咗個程式，令配備 RTX 3090 嘅電腦唔使裝視窗系統、開機就跑到阿里巴巴嘅 AI 模型，每秒生成超過 300 個 token，速度係常用工具 llama.cpp 嘅 2.6 倍",
+          "url": "https://www.threads.com/@whaleagent/post/Dhb67CwEyjE",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "美股老司機 3.0：大摩將 2027 年全球投資機會歸納為 11 個核心主題",
+          "summary": "大摩將 2027 年全球投資機會歸納為 11 個核心主題，過半圍繞人工智能基建、電力同商業變現，又點名 BE、WULF、HUT 等受惠股",
+          "url": "https://facebook.com/61564607679559/posts/pfbid02tjEszK7xpuiEwyda8pDjGnC1QyXwYLJea3AyPPzaqfDwR1u6Pqn9D3QN1yJff4WWl/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "東岸跪婦的大城小事 Real Housemaid Digest：Anthropic 喺 12 月 21 日正式更新 Claude 嘅憲章",
+          "summary": "Anthropic 喺 12 月 21 日正式更新 Claude 嘅憲章，回應外界對人工智能失控嘅擔憂，全面升級核心價值同行為準則",
+          "url": "https://facebook.com/100071791046301/posts/pfbid02zSFoGbiriNWYd6fKPAH2KqCX4VYc2P58bru5TbpVQUqFZBwfQmrMaju6VBXcQrWkl/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "張維峰：Anthropic 做 Claude Code 嘅 Addy Osmani 整理咗 12 個將大工作交俾 Claude 嘅方法",
+          "summary": "Anthropic 做 Claude Code 嘅 Addy Osmani 整理咗 12 個將大工作交俾 Claude 嘅方法，短片介紹點樣叫佢自己開網站測試、開工前先訪問用家、同搵另一個 Claude 挑毛病",
+          "url": "https://facebook.com/reel/2976093009457646/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "羅達老師：提醒唔好見到一堆人工智能技能就全部裝晒",
+          "summary": "提醒唔好見到一堆人工智能技能就全部裝晒，裝太多會拖慢判斷又食額度，建議一次只加一個、用一星期先決定留唔留",
+          "url": "https://facebook.com/reel/1860517871804858/",
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-27",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "王介立醫師：分享將 ChatGPT 對話由本機搬上雲端嘅做法",
+          "summary": "分享將 ChatGPT 對話由本機搬上雲端，再用網絡鉤連串連多個人工智能代理雙向通訊嘅做法同初步心得",
+          "url": "https://facebook.com/100050186212776/posts/pfbid0paS4Neq5CfaSUxS77ds5PnnxfEMrqtRkyhLiPRhqCiqa9P4cgNbn9XKwrNgnUU8wl/",
+          "time": "07:01"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "items": [
         {
