@@ -1001,6 +1001,96 @@
           "summary": "作者自 9 月起將 37 個 LLM 模型放上真倉前向測試，用同一套 prompt 讀新聞判斷 QQQ 升跌，四個月做咗超過 2,400 次預測；佢聲稱最佳模型準確率約 70%、前列模型超過 60%，而且頭五名只有一隻係前沿大模型，Claude 系唔喺前列，完整排名喺付費牆後面。要留意呢啲係作者自報、未經獨立核實，亦冇交代交易成本同滑價，按 Andrew 嘅研究標準只可以當趣聞同候選意念，唔可以當已驗證嘅 AI 交易證據。",
           "url": "https://angusslq.substack.com/p/i-tested-37-llm-models-to-trade-based",
           "time": "13:09"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "特朗普宣布美國空襲古巴之後，道指、標普五百同納指一百期指一齊跌，扭轉上星期四升勢，市場焦點落喺 SMCI、RKLB 同 NVDA 身上。",
+          "summary": "特朗普宣布美國空襲古巴之後，道指、標普五百同納指一百期指一齊跌，扭轉上星期四升勢，市場焦點落喺 SMCI、RKLB 同 NVDA 身上。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64444563/stock-market-today-dow-jones-sp-500-futures-fall-after-trump-announces-us-strike-on-cuba-smci-rklb-nvda-in-focus",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "特朗普俾限制對中國出口先進晶片嘅法案唔簽名自動生效，惹嚟兩黨議員同分析員齊聲鬧佢向北京讓步。",
+          "summary": "特朗普俾限制對中國出口先進晶片嘅法案唔簽名自動生效，惹嚟兩黨議員同分析員齊聲鬧佢向北京讓步。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64443360/trump-lets-chip-export-bill-become-law-unsigned-lawmakers-analysts-react",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "NVDA 盤前跌約百分之三，美國收緊人工智能晶片出口規則，加上古巴空襲消息，拖住成個科技股板塊向下。",
+          "summary": "NVDA 盤前跌約百分之三，美國收緊人工智能晶片出口規則，加上古巴空襲消息，拖住成個科技股板塊向下。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64445048/why-is-nvidia-stock-falling-monday-2",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "MU 跌約百分之三，晶片出口限制陰影壓住股價，市場同時警告二零二七年波幅會好大，雖然仍有人睇好人工智能記憶體需求。",
+          "summary": "MU 跌約百分之三，晶片出口限制陰影壓住股價，市場同時警告二零二七年波幅會好大，雖然仍有人睇好人工智能記憶體需求。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64445297/why-is-micron-technology-stock-falling-monday-2",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "INTC 盤前跌約百分之三，特朗普俾限制人工智能晶片出口去中國嘅法案自動生效，成個晶片板塊受壓。",
+          "summary": "INTC 盤前跌約百分之三，特朗普俾限制人工智能晶片出口去中國嘅法案自動生效，成個晶片板塊受壓。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64446381/why-is-intel-stock-falling-monday-2",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "SNDK 星期一回落，市場等緊佢業績，不過隻股過去十二個月仍然累升約百分之一百八十六。",
+          "summary": "SNDK 星期一回落，市場等緊佢業績，不過隻股過去十二個月仍然累升約百分之一百八十六。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64446521/why-is-sandisk-stock-falling-monday-2",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "CRWV 盤前下跌，人工智能氣氛轉弱、潛在晶片出口限制，加上市場傳出相關大客季度表現未達標，幾樣嘢一齊壓住。",
+          "summary": "CRWV 盤前下跌，人工智能氣氛轉弱、潛在晶片出口限制，加上市場傳出相關大客季度表現未達標，幾樣嘢一齊壓住。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64447077/whats-going-on-with-coreweave-stock-on-monday",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "RKLB 股價回落，但公司二零二六年完成破紀錄嘅二十六次發射，手頭積壓訂單過百個任務，新火箭亦計劃二零二七年登場。",
+          "summary": "RKLB 股價回落，但公司二零二六年完成破紀錄嘅二十六次發射，手頭積壓訂單過百個任務，新火箭亦計劃二零二七年登場。",
+          "url": "https://www.benzinga.com/news/space/26/12/64446405/whats-going-on-with-rocket-lab-stock-monday-7",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "MSTR 股價下跌，比特幣回軟拖累，之前星期四曾經急升百分之七點三一，今轉帳面損失話題再浮面，話已超過二百三十億美元。",
+          "summary": "MSTR 股價下跌，比特幣回軟拖累，之前星期四曾經急升百分之七點三一，今轉帳面損失話題再浮面，話已超過二百三十億美元。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64447201/strategy-stock-falls-as-its-bitcoin-paper-loss-tops-23-billion",
+          "time": "14:04"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "有大行重申睇好 SPCX，話目標價二百四十五美元、潛在升幅約六成，理由係大型火箭完成歷史性雙回收，完全重用又行近一步。",
+          "summary": "有大行重申睇好 SPCX，話目標價二百四十五美元、潛在升幅約六成，理由係大型火箭完成歷史性雙回收，完全重用又行近一步。",
+          "url": "https://www.benzinga.com/news/space/26/12/64444348/top-analyst-says-spcx-stock-could-rally-60-as-elon-musks-spacex-pulls-off-historic-starship-double-catch-bringing-full-rocket-reusability-closer",
+          "time": "14:04"
         }
       ]
     },
