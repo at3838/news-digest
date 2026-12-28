@@ -1,6 +1,344 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "date": "2026-12-28",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "英國今日係 Boxing Day 補假，市場同好多機構休息。",
+          "summary": "英國今日係 Boxing Day 補假，市場同好多機構休息。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "工會 TUC 警告，唔少公共部門員工頂唔順明年加薪跑輸物價，生活壓力會再加大。",
+          "summary": "工會 TUC 警告，唔少公共部門員工頂唔順明年加薪跑輸物價，生活壓力會再加大。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "最新議席預測話，工黨就算而家大選會係最大黨，314 席，仍然差 12 席先過半數。",
+          "summary": "最新議席預測話，工黨就算而家大選會係最大黨，314 席，仍然差 12 席先過半數。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "《電訊報》報道，九成 NHS 信託夜晚唔要求有產科顧問喺院內當值，惹起產婦夜間安全關注。",
+          "summary": "《電訊報》報道，九成 NHS 信託夜晚唔要求有產科顧問喺院內當值，惹起產婦夜間安全關注。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "《i Paper》分析話，敏感軍事基地保安人手自 2010 年起削咗約三分之一。",
+          "summary": "《i Paper》分析話，敏感軍事基地保安人手自 2010 年起削咗約三分之一。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "早晨簡報",
+          "briefing": "早晨簡報新聞節",
+          "title": "財經方面，英倫銀行 12 月 17 日以五比四維持利率喺 4 厘，話通脹而家 3.6%，明年中有機會升返去約 4%，2 月唔排除再加息；富時 100 指數企喺 10,938 點，英鎊兌美元約 1.28，布蘭特原油跌至約 88.27 美元。",
+          "summary": "財經方面，英倫銀行 12 月 17 日以五比四維持利率喺 4 厘，話通脹而家 3.6%，明年中有機會升返去約 4%，2 月唔排除再加息；富時 100 指數企喺 10,938 點，英鎊兌美元約 1.28，布蘭特原油跌至約 88.27 美元。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "今日焦點：聖誕反彈廣度改善，但半導體獨弱，賣家返嚟先係真考驗（Street Alpha）",
+          "summary": "Street Alpha 週度前瞻講，上星期費城半導體指數跌 4.4%，跑輸標普 500 成 6.2 個百分點，但標普照升 1.8%、等權重指數升 1.7%，升勢唔再靠幾隻巨頭；標普上升股份連續 7 個交易日多過下跌股份，係 2024 年 11 月以來首次。不過聖誕週成交得平時約三分之二，標普嗰兩日先收復 50 日同 200 日線，係真見底定賣家放假，要等 1 月資金返嚟先知；週末晶片出口管制再有新發展，係短線最大變數。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Robin Brooks：全球債務危機喺門口，法國長債最危險（Shadow Price Macro）",
+          "summary": "Robin Brooks 連出兩篇，核心係九個發達經濟體嘅長端遠期殖利率年底企喺 2026 年高位附近，法國長債壓力接近 10 月高位，外資持有比例高，一撤資殖利率可以升得好快，再傳去其他高負債歐元區國家。另一篇講聯儲局就算轉鴿都未必推高長端殖利率，因為法國危機反而增加美債避險買盤；2027 年宏觀主線係長端利率同主權債壓力，唔係減息幾多。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Adam Mancini：ES 跌親就買，守 7,279 上望 7,502",
+          "summary": "Adam Mancini 嗰份係聖誕前 12 月 28 日計劃嘅重發版：ES 經歷約 500 點急升之後買盤一直係跌親就買，睇 7,279／7,223 守得住就上望 7,380、7,435、7,502，實際已經掂過 7,435 之後回落整固。後半付費，壓縮講係短線偏多，但已經升咗一大段，追高要等回落守位。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Metals and Miners：AI 資本開支見頂或提早到 2027 年",
+          "summary": "Metals and Miners（3 分，壓縮）認為政治同市場壓力令 AI 資本開支見頂有機會提早到 2027 年出現，市場炒嘅係增速變化率，一旦 AI 支出增速放慢又冇新增長引擎接力，估值風險會好大。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "不預測漲跌：2027 年研究重心轉去推理晶片、機器人同 SpaceX",
+          "summary": "不預測漲跌新篇定 2027 年研究重心做三條線：推理晶片、機器人同 SpaceX。邏輯係市場要由數邊個買幾多晶片、起幾多機房，轉去數起好嘅算力用咗去邊、邊個俾錢，因為佢設嘅 AI 支出硬測試喺 2028 年，折舊同回報率壓力到時可能一齊浮面；機器人淨追真係開工、有冇俾錢同台廠具名訂單，SpaceX 就分開 Starlink 同太空資料中心兩本帳追。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "不預測漲跌：AI 載板三廠設備單逾新台幣 750 億元，關聯交易要留意",
+          "summary": "不預測漲跌另一篇拆載板三廠欣興、景碩同臻鼎子公司禮鼎：2026 年三家合共公告 58 則設備單、總額超過新台幣 750 億元，當中約三成半金額開俾連達關聯企業。訊號係 AI 載板擴產仲好積極，但設備錢高度集中去同一集團，值得留意係咪關聯交易定真需求。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "大叔美股筆記：「川普帳戶」稅務篇，2009 年出世嗰批要趕 12 月 31 日",
+          "summary": "大叔美股筆記今期係實用稅務篇「川普帳戶」：2009 至 2026 年出世、有社安號嘅美國細路開呢種未成年傳統 IRA，可以攞聯邦 1,000 美元、SpaceX 贈股同戴爾夫婦 250 美元等贈款，每年供款上限 5,000 美元，暫時得 SPYM 一隻標普 500 ETF 可以買，18 歲前原則上唔提得。最急係 2009 年出世嗰批，股份要喺 2026 年 12 月 31 日前入帳先趕得切；大叔強調唔係稅務建議，要問返自己嘅稅務顧問。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Compounding Quality：2027 年十隻細型長跑股（Tiny Titans）",
+          "summary": "Compounding Quality 出「10 Favorite Getting Rich Stocks」，揀 2027 年十隻細型長跑股，免費部分睇到頭六至七隻：意大利豪華遊艇 Sanlorenzo、專做律師行金融嘅 Esquire Financial、Cummins 分拆嘅 Atmus Filtration、瑞典頭盔安全層授權商 MIPS、瑞典收購型 Teqnion、加拿大 Western Investment，同德國 Chapters Group（作者話係佢 2027 年最大信念之一）；後段付費。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Gmail 股市信件",
+          "briefing": "Gmail 股市信件每日摘要",
+          "title": "Samuel Cheng：冇新市場分析，最近一封係個人文章《走在前面的人》",
+          "summary": "Samuel Cheng 過去 24 小時冇新嘅市場分析，擴到 3 日最近一封係 12 月 26 日另一刊《認真思考》嘅個人文章〈走在前面的人〉，講仔女追尋事業機會嘅感想，唔係股市內容，唔當市場觀點用。必包來源核實：Catherine Wood／ARK、The Daily Upside、Beth Kindig、Benedict Evans 過去 3 日都冇新信；Michael Burry 同 Tae Kim 冇新信，The Street Sheet 得年尾訂閱優惠信、冇市場正文。",
+          "url": null,
+          "time": "06:59"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲新聞：俄軍再打基輔，澤連斯基警告更大規模空襲",
+          "summary": "聖誕停火一完，俄軍即刻再打基輔，市長話大片地區冇水冇暖氣，澤連斯基警告嚟緊可能有更大規模空襲，又話烏軍用自家導彈反擊。芬蘭指俄軍機侵犯領空，歐盟話係莫斯科一連串挑釁；塞爾維亞學生運動大勝總統選舉，候選人 Saičić 初步得 83.7% 票，當地炸藥廠爆炸死亡人數升到 20 人。英、法、德想用 E3 形式爭取喺烏克蘭和談有更大話事權，但第一段假期停火已經冇延長到。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "英國新聞：《電訊報》頭條：九成 NHS 信託夜晚唔使產科顧問醫生駐院",
+          "summary": "《電訊報》頭條指九成 NHS 信託夜晚唔使產科顧問醫生駐院，延誤搵資深醫生會令媽媽同 BB 有風險。《i Paper》話敏感軍事基地守衛人手自 2010 年起削咗三分一；《泰晤士報》警告年薪 £40,000 嘅人可能要做足 60 年先儲夠退休收入，TUC 領袖亦警告首相唔可以靠俾公務員實質減薪解決生活成本。《衛報》引警方數字：12 月 1 日至平安夜拘捕 2,976 名藥駕司機，遠多過 983 名酒駕。年尾轉冷，部分地區有機會落雪。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲財經：英倫銀行維持利率 4%，歐央行加息至 2.75%",
+          "summary": "英倫銀行 12 月以 5 比 4 險票維持利率 4% 不變，下次議息係 2027 年 2 月 4 日；歐央行加息 25 點子去到 2.75%，並將 2027 年通脹預測上調到 3.1%。《金融時報》話價值股今年跑贏增長股，係 2000 年以來最好一年。年尾股市造好：富時 100 企喺約 10,940 點高位，STOXX 600 收 658.29、全年升 11.2%；英鎊兌美元約 1.28、兌歐元約 1.19。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "每週深度研究",
+          "briefing": "每週深度研究",
+          "title": "美中晶片戰升級——休戰延長半年，出口管制卻寫入法律",
+          "summary": "美國國會以近乎全票通過 Export Controls Modernization Act of 2026：Blackwell 級別晶片至少 18 個月封死、總統冇得喺貿易談判放寬，H200 級別有提前通知國會同輸華數量唔過美國本土交付量 50% 嘅上限，雲端算力同晶片追蹤都管埋；MATCH Act 設備線逼荷蘭、日本等盟友 150 日內跟美國睇齊。美中休戰延長到 2027 年 7 月 10 日，但美方講明唔包出口管制；費城半導體指數全週跌 4.4%，設備股傷得比晶片商更重，北京威脅稀土反制。之後跟進 2027 年 1 月 1 日法案成法期限、商務部細則同北京反制實質內容。",
+          "url": null,
+          "time": "07:01"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：帖文指 Nvidia 計劃喺五個季度內用 2,273 億美元回購股份，平均每季約 455 億美元，約係上季兩倍",
+          "summary": "帖文指 Nvidia 計劃喺五個季度內用 2,273 億美元回購股份，平均每季約 455 億美元，約係上季兩倍",
+          "url": "https://www.threads.com/@whaleagent/post/Dhe2CDck31k",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "90s.PM.Investment：Xerox 一星期內由傳統印刷機股變成資安概念股，單一故事已經擴散到海內外唔同平台",
+          "summary": "Xerox 一星期內由傳統印刷機股變成資安概念股，單一故事已經擴散到海內外唔同平台",
+          "url": "https://www.threads.com/@90s.pm.investing/post/DhezyAuDrhl",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "stockfundamentalslab：帖文拆解特朗普行使晶片出口管制法案否決權嘅時間差，話否決期限同今屆國會結束只差兩日，國會想推翻會好趕",
+          "summary": "帖文拆解特朗普行使晶片出口管制法案否決權嘅時間差，話否決期限同今屆國會結束只差兩日，國會想推翻會好趕",
+          "url": "https://www.threads.com/@sflab/post/Dhehtn7ESbh",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：講將 24 萬美元滾到近 98.5 萬美元背後嘅計法",
+          "summary": "講將 24 萬美元滾到近 98.5 萬美元背後嘅計法",
+          "url": "https://www.threads.com/@thestreet/post/Dhe3L-5DpRV",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：幾間已經全線結業嘅美國零售品牌，包括 The Children's Place，帖文話佢哋嘅牌子名有機會重出江湖",
+          "summary": "幾間已經全線結業嘅美國零售品牌，包括 The Children's Place，帖文話佢哋嘅牌子名有機會重出江湖",
+          "url": "https://www.threads.com/@thestreet/post/Dhes6LPjlhD",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：日本央行議息意見摘要顯示，擔心日圓貶值推高物價，係會上支持加息嘅理由之一",
+          "summary": "日本央行議息意見摘要顯示，擔心日圓貶值推高物價，係會上支持加息嘅理由之一",
+          "url": "https://www.threads.com/@whaleagent/post/Dheru-LkwXl",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：中國《人工智能法（草案）》首次提交全國人大常委會審議，共 81 條，提出分級分類監管，未履行安全義務引致風險或嚴重後果要負法律責任",
+          "summary": "中國《人工智能法（草案）》首次提交全國人大常委會審議，共 81 條，提出分級分類監管，未履行安全義務引致風險或嚴重後果要負法律責任",
+          "url": "https://www.threads.com/@whaleagent/post/Dhe5eMTExIa",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：帖文引述開發者講，GPT-6.3 Astra 同 Claude Opus 5.6 各自由零設計處理器，前者平啲、測試全過，後者貴好多、快更多但有兩項測試未過",
+          "summary": "帖文引述開發者講，GPT-6.3 Astra 同 Claude Opus 5.6 各自由零設計處理器，前者平啲、測試全過，後者貴好多、快更多但有兩項測試未過",
+          "url": "https://www.threads.com/@whaleagent/post/Dhe3wj3BgZu",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：帖文話 Claude 桌面版曾檢查部分用戶電腦，Anthropic 員工稱嗰個測試已經關閉，冇讀取對話",
+          "summary": "帖文話 Claude 桌面版曾檢查部分用戶電腦，Anthropic 員工稱嗰個測試已經關閉，冇讀取對話",
+          "url": "https://www.threads.com/@whaleagent/post/Dheymedkz2h",
+          "time": "07:02"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "曾淯菁：講川普表明唔會簽署國會送嚟嘅法案、但亦唔會否決，法案會喺 1 月 1 日自動成為法律，帖文同時提到美中貿易協議早前宣布延長半年，後續要睇商務部長盧特尼克點跟進",
+          "summary": "講川普表明唔會簽署國會送嚟嘅法案、但亦唔會否決，法案會喺 1 月 1 日自動成為法律，帖文同時提到美中貿易協議早前宣布延長半年，後續要睇商務部長盧特尼克點跟進",
+          "url": "https://facebook.com/1356112269/posts/pfbid02oGkTVTBJ6EqZfcnaKosz5UcCFLWiVnZq6DQHQcwrLN6QyuM6cxF4qy7c5KzNaMx3l/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "CJay Tech：日本正式取消無人駕駛車必須配備方向盤同踏板嘅法規要求，Tesla 嘅 Cybercab 手動限速合乎新規，有望好快喺日本街頭出現",
+          "summary": "日本正式取消無人駕駛車必須配備方向盤同踏板嘅法規要求，Tesla 嘅 Cybercab 手動限速合乎新規，有望好快喺日本街頭出現",
+          "url": "https://facebook.com/100045240550117/posts/pfbid0CNKhupZCLJYHftNe46Hmxa2o49rGNjSCZzpTEAMSX2k2jamZiW8AUMEjrFzzNWgTl/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "electrify.tw：Cybercab 首批車主實測自動超充流程，架車自己由停車位出發去充電、充完再返原位，不過暫時仲要超充站現場人員幫手插槍",
+          "summary": "Cybercab 首批車主實測自動超充流程，架車自己由停車位出發去充電、充完再返原位，不過暫時仲要超充站現場人員幫手插槍",
+          "url": "https://facebook.com/100071311704868/posts/pfbid02EyMprtTLqVGtoicGgeArBsxA9jmNLNAGm2F1wSfhWFWAJVtmNCs6MdX8CyytWGZYl/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "CJay Tech：講馬斯克喺 SpaceX 同 Tesla 長年用「白痴指數」逐個零件檢視製造成本，要求團隊由成品價同原料價差距最大嗰啲項目落手改革",
+          "summary": "講馬斯克喺 SpaceX 同 Tesla 長年用「白痴指數」逐個零件檢視製造成本，要求團隊由成品價同原料價差距最大嗰啲項目落手改革",
+          "url": "https://facebook.com/100045240550117/posts/pfbid02zxQ5o1Jrd9CcSppm9ubS8MPbgLXXe4rcr6QukWrF8dFf8KNpkSPB4aQQGS5VCtxPl/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "煮酒論英雄 世界政經轉譯機：講烏克蘭前線嘅星鏈衛星通訊俾俄軍新部署嘅電子戰系統干擾，烏軍正研究對方嘅干擾戰術，打算日後用返去對付俄羅斯自己嘅衛星網絡",
+          "summary": "講烏克蘭前線嘅星鏈衛星通訊俾俄軍新部署嘅電子戰系統干擾，烏軍正研究對方嘅干擾戰術，打算日後用返去對付俄羅斯自己嘅衛星網絡",
+          "url": "https://facebook.com/100064689975476/posts/pfbid034tyWZxL3ryENoyt5pqpnE7LA5qr4YG3LtmqNcCKeGm5QeNwaZjWrEoqw7hs3mQ2Ll/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Andy Zhang：分享用 Muse 砌出一個叫「拾間」嘅立體房間空間應用，入面可以放便條、待辦、相片同檔案，免費兼核心開源",
+          "summary": "分享用 Muse 砌出一個叫「拾間」嘅立體房間空間應用，入面可以放便條、待辦、相片同檔案，免費兼核心開源",
+          "url": "https://facebook.com/groups/1486405560129534/permalink/1512876677482422/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Triton Zai：靠 Muse 一步步幫手除錯同推介資源，成功自己寫韌體將 Muse 裝入智能裝置，並搞掂埋中文語言支援",
+          "summary": "靠 Muse 一步步幫手除錯同推介資源，成功自己寫韌體將 Muse 裝入智能裝置，並搞掂埋中文語言支援",
+          "url": "https://facebook.com/groups/muse.ai.taiwan/permalink/2095254201169895/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Yahoo奇摩電競：講一款喺 Steam 免費試玩嘅遊戲用人工智能即時生成語音同對話，俾玩家開咪用日文同遊戲入面嘅客人對話，順便練日文口說",
+          "summary": "講一款喺 Steam 免費試玩嘅遊戲用人工智能即時生成語音同對話，俾玩家開咪用日文同遊戲入面嘅客人對話，順便練日文口說",
+          "url": "https://facebook.com/100044337913842/posts/pfbid02K4nKeFcHGw7VNHxKYe1ZoZwfFYLfLpvgESEf6ERvBKrLkTF6Lk3uxuKk6hJkKNFNl/",
+          "time": "07:03"
+        },
+        {
+          "date": "2026-12-28",
+          "source": "每日收市期權監察報告",
+          "briefing": "每日收市期權監察報告",
+          "title": "12月24日收市（假期後冇新收市）：標普收7,430.93、VIX 14.82",
+          "summary": "自 12 月 24 日平安夜半日市之後，美股冇新收市：12 月 25 日聖誕全日休市、26 至 27 日週末，12 月 28 日朝早美股仲未開市，所以冇新嘅指數收市、VIX、Cboe put/call 或者期權異常成交最終結算，唔會將舊數扮新數。12 月 24 日嗰份報告重點：標普收 7,430.93 升 0.71%、VIX 收 14.82（Cboe 同 Yahoo 一致，美東 13:00 提早收市結算）、Cboe put/call 總計最終結算 0.61。今日開市後重點睇長假期缺口風險、NVDA 守唔守得住 140、標普 gamma flip 線 7,379、Cboe 比率會唔會返上 0.7，同 10 年債息 5.03% 企唔企得穩。",
+          "url": null,
+          "time": "07:04"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "items": [
         {
