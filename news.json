@@ -983,6 +983,159 @@
           "summary": "作者警告用 AI 做投資研究會放大確認偏誤：你問嘅第一條問題已經帶方向，AI 沿住你嘅思路搵到十幾份支持證據，唔等於由十幾個角度研究過，注碼反而會因為「做足功課」而放大。佢用半導體做例：需求同訂單估啱都未夠，仲要睇供應擴產幾時令每粒晶片賺少咗，同埋現價已經反映幾多預期，估中盈利增長都可以輸錢。對 Andrew 嘅 NVDA、MU、TSM、AVGO 研究最貼身：查 AI 股嗰陣要刻意問供應、產能同估值已反映程度，唔好淨追需求證據。",
           "url": "https://lazybeanz.substack.com/p/ai-731",
           "time": "13:09"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "美股三大期貨星期二偏軟，延續星期一跌勢，市場消化美國對古巴行動引起嘅反彈聲浪，焦點股包括 IONQ。",
+          "summary": "美股三大期貨星期二偏軟，延續星期一跌勢，市場消化美國對古巴行動引起嘅反彈聲浪，焦點股包括 IONQ。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64471016/stock-market-today-dow-jones-sp-500-futures-fall-as-trump-faces-backlash-on-cuba-attacks-ionq-and-skhy-in-focus",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "有分析指 2027 年真正可能重創經濟嘅唔係更高利率，而係標普五百指數更深嘅拋售，或者一場網絡安全事故。",
+          "summary": "有分析指 2027 年真正可能重創經濟嘅唔係更高利率，而係標普五百指數更深嘅拋售，或者一場網絡安全事故。",
+          "url": "https://www.benzinga.com/markets/economic-data/26/12/64473726/jim-bianco-flags-2-risks-that-could-murder-the-economy-in-2027-higher-interest-rates-arent-one",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "富國銀行話 2027 年係要交出盈利增長嘅一年，佢最睇好嘅兩個板塊唔係科技股本身，但兩者都同人工智能主題有關。",
+          "summary": "富國銀行話 2027 年係要交出盈利增長嘅一年，佢最睇好嘅兩個板塊唔係科技股本身，但兩者都同人工智能主題有關。",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64473820/wells-fargo-2-favorite-sectors-2027-arent-tech-both-ai-plays",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "IONQ 股價向上，因為標普道瓊斯指數公司公布佢會喺一月四號加入標普中型股四百指數。",
+          "summary": "IONQ 股價向上，因為標普道瓊斯指數公司公布佢會喺一月四號加入標普中型股四百指數。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64473868/ionq-stock-climbs-as-sp-midcap-400-entry-set-for-jan-4",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "NVDA 星期二輕微偏軟，投資者一邊睇佢嘅人工智能晶片租賃計劃，一邊擔心對中國出口限制越收越緊。",
+          "summary": "NVDA 星期二輕微偏軟，投資者一邊睇佢嘅人工智能晶片租賃計劃，一邊擔心對中國出口限制越收越緊。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64472152/whats-going-on-with-nvidia-stock-tuesday-7",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "AMD 盤前下跌，美國收緊人工智能晶片出口規則，成個半導體板塊都受壓。",
+          "summary": "AMD 盤前下跌，美國收緊人工智能晶片出口規則，成個半導體板塊都受壓。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64473604/whats-going-on-with-amd-stock-tuesday-15",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "AVGO 星期二跟隨納斯達克偏軟，新一輪對中國晶片出口限制亦係拖累之一。",
+          "summary": "AVGO 星期二跟隨納斯達克偏軟，新一輪對中國晶片出口限制亦係拖累之一。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64470938/whats-going-on-with-broadcom-stock-tuesday-12",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "INTC 盤前下跌，晶片出口規則收緊嘅影響，蓋過咗一項同中國相關嘅潛在因素。",
+          "summary": "INTC 盤前下跌，晶片出口規則收緊嘅影響，蓋過咗一項同中國相關嘅潛在因素。",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64472542/whats-going-on-with-intel-stock-tuesday-13",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "MU 再度下跌，五角大樓將中國對手長鑫存儲移出黑名單，加上美國晶片規則，都令股價受壓。",
+          "summary": "MU 再度下跌，五角大樓將中國對手長鑫存儲移出黑名單，加上美國晶片規則，都令股價受壓。",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64472817/micron-stock-slides-again-tuesday-whats-going-on",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Benzinga",
+          "briefing": "Benzinga 美股頭條（開市前）",
+          "title": "伊朗拒絕美國直接談判嘅提議，要求先結束制裁、海上封鎖同敵對行動，先至有得傾。",
+          "summary": "伊朗拒絕美國直接談判嘅提議，要求先結束制裁、海上封鎖同敵對行動，先至有得傾。",
+          "url": "https://www.benzinga.com/news/politics/26/12/64471454/iran-rejects-us-talks-sanctions-blockade",
+          "time": "13:59"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Reddit",
+          "briefing": "Reddit 熱門美股＋AI（開市）",
+          "title": "有帖文將 Alphabet（GOOGL）最新季度申報入面未上資產負債表嘅未來付款承擔加總，話總額高達一萬零八百億美元，主要係數據中心硬件採購承擔，當中二千一百三十億美元喺十二個月內到期，規模大過公司過去一年約一千八百億美元嘅經營現金流；呢啲數字係發帖者自己加總，唔係公司正式披露嘅總數。",
+          "summary": "有帖文將 Alphabet（GOOGL）最新季度申報入面未上資產負債表嘅未來付款承擔加總，話總額高達一萬零八百億美元，主要係數據中心硬件採購承擔，當中二千一百三十億美元喺十二個月內到期，規模大過公司過去一年約一千八百億美元嘅經營現金流；呢啲數字係發帖者自己加總，唔係公司正式披露嘅總數。",
+          "url": "https://www.reddit.com/r/stocks/comments/1yweb2i/google_has_committed_to_108_trillion_of_payments/",
+          "time": "14:28"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Reddit",
+          "briefing": "Reddit 熱門美股＋AI（開市）",
+          "title": "有帖文轉載消息，話美國決定將中國記憶體廠長鑫存儲移出五角大樓嘅中國軍方公司名單，決定同八月上訴法院一宗裁決有關，消息出嚟之後 Micron（MU）股價受壓下跌，市場擔心中國記憶體競爭會再升溫。",
+          "summary": "有帖文轉載消息，話美國決定將中國記憶體廠長鑫存儲移出五角大樓嘅中國軍方公司名單，決定同八月上訴法院一宗裁決有關，消息出嚟之後 Micron（MU）股價受壓下跌，市場擔心中國記憶體競爭會再升溫。",
+          "url": "https://www.reddit.com/r/stocks/comments/1yvp3ia/us_removes_cxmt_the_worlds_fourthlargest_dram/",
+          "time": "14:28"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "十年期美債息升穿五厘，壓住華爾街年底最後三個交易日嘅升勢，科技股同半導體出口限制憂慮再受壓，IONQ 因納入標普中型股指數盤前升逾六個百分點。",
+          "summary": "十年期美債息升穿五厘，壓住華爾街年底最後三個交易日嘅升勢，科技股同半導體出口限制憂慮再受壓，IONQ 因納入標普中型股指數盤前升逾六個百分點。",
+          "url": "https://darrenkrueger.substack.com/p/rising-treasury-yields-put-wall-streets",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "NVDA 一間公司撐起指數、信貸同增長，十一月至十二月治理風波、遲交十季報同出口調查令股價由高位跌五成一，文章話政府保供應鏈唔等於保股價。",
+          "summary": "NVDA 一間公司撐起指數、信貸同增長，十一月至十二月治理風波、遲交十季報同出口調查令股價由高位跌五成一，文章話政府保供應鏈唔等於保股價。",
+          "url": "https://tidetrader.substack.com/p/the-silicon-put-systemic-concentration",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "自訂 AI 晶片今年蠶食 NVDA 份額，佢由八成跌到約七成半，Google 嘅 TPU 升到約一成一五，自家晶片整體升到一成六，長遠 NVDA 份額或跌到五成半。",
+          "summary": "自訂 AI 晶片今年蠶食 NVDA 份額，佢由八成跌到約七成半，Google 嘅 TPU 升到約一成一五，自家晶片整體升到一成六，長遠 NVDA 份額或跌到五成半。",
+          "url": "https://linleyonai.substack.com/p/custom-ai-chips-erode-nvidias-lead",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "NVDA 跌到由十月高位腰斬，報道指佢暫停向中國出四款合規晶片，同期 Oracle 業績後升近一成，Anthropic 解禁首日反而升近五個百分點。",
+          "summary": "NVDA 跌到由十月高位腰斬，報道指佢暫停向中國出四款合規晶片，同期 Oracle 業績後升近一成，Anthropic 解禁首日反而升近五個百分點。",
+          "url": "https://dolphinresearch.substack.com/p/dolphin-daily-nvda-halves-ant-rallies",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "Substack",
+          "briefing": "Substack 熱門美股＋AI（開市）",
+          "title": "NVDA 二十年嚟首次遲交季報兼自認內控重大弱點，同日 OpenAI 收入停滯，文章指爆嘅唔係 AI 需求，而係圍住 NVDA 同 OpenAI 嘅信貸循環，資金轉去自訂晶片同中立樽頸位。",
+          "summary": "NVDA 二十年嚟首次遲交季報兼自認內控重大弱點，同日 OpenAI 收入停滯，文章指爆嘅唔係 AI 需求，而係圍住 NVDA 同 OpenAI 嘅信貸循環，資金轉去自訂晶片同中立樽頸位。",
+          "url": "https://jstockai.substack.com/p/nvidias-first-late-10-q-in-20-years",
+          "time": "14:30"
         }
       ]
     },
