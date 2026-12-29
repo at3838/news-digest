@@ -362,6 +362,96 @@
           "summary": "文章講 Anthropic 一項新突破，認為人工智能發展有可能削弱 Nvidia 過往建立競爭優勢嘅基礎，而呢個優勢曾經幫 Nvidia 成為市值數萬億美元嘅公司。",
           "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/",
           "time": "07:26"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "高盛：美國人工智能開支料繼續燒到出年年底（2026 年 12 月 28 日）",
+          "summary": "高盛估計美國人工智能開支到出年年底年化規模去到 1.4 萬億美元，比今年多約 5,000 億美元；真正考驗喺 2028 年，六大超級雲端商每年要做到約 3,500 億美元人工智能收入，先夠覆蓋折舊同營運開支。呢則係公開報導版本。",
+          "url": "https://longbridge.com/en/news/309939914",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "高盛：十大 2026 年預測六中四錯（2026 年 12 月 28 日）",
+          "summary": "高盛回顧年頭十個經濟預測，自評六中四錯，最大錯判係通脹，核心貨品通脹高過 2%；聯儲局冇減息，反而將利率目標推到 4.00 至 4.25 厘，通脹壓力料到 2027 年尾先緩和。呢則係公開報導版本。",
+          "url": "https://www.gurufocus.com/news/9272834/gs-goldman-says-6-of-10-2026-forecasts-were-right",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "美銀：2027 年環球股票策略，納指或回落兩成半至三成（2026 年 12 月 28 日）",
+          "summary": "美銀用動量指標推算，納指由 2026 年 10 月高位有機會回落 25% 至 30%，但泡沫風險指標未過 0.8 門檻，判斷人工智能升浪未完；大型雲端商自由現金流料 2027 年轉負約 1,310 億美元，真正軟肋係人工智能需求放慢。呢則係公開報導版本。",
+          "url": "https://unhidea.com/en/articles/bank-of-america-2027-global-equity-strategy-nasdaq-may-pull-7a4ed845",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "美銀：晶片股料 2027 年第一季見底（2026 年 12 月 29 日）",
+          "summary": "美銀話人工智能資本開支出年年初會放慢但唔係下滑，費城半導體指數或再跌 10% 至 15%，去到 8,000 至 8,500 點先喺 2027 年第一季見底；精選名單有 AVGO、MU、Synopsys、Marvell 同 Coherent，NVDA 冇入精選，目標價另被大削至 180 美元但維持買入。呢則係公開報導版本。",
+          "url": "https://news.platform.elebank.com/en/post/1008419216/no-nvidia-bank-of-america-predicts-chip-stocks-will-bottom",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "花旗：科技硬件 2027 年展望，日子唔易過（2026 年 12 月 28 日）",
+          "summary": "花旗睇 2027 年科技硬件，話人工智能建設不確定、利率攀升同企業盈利下跌係成個行業三大逆風，對網絡設備相對睇好，對個人電腦生產商就審慎；伺服器廠最怕客戶收緊預算，SMCI 被點名風險最高。呢則係公開報導版本。",
+          "url": "https://www.fool.com/investing/2026/12/28/why-dell-technologies-stock-got-mashed-on-monday/",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "花旗：SPCX 算力收費貴絕同行，客戶集中風險高（2026 年 12 月 28 日）",
+          "summary": "花旗估計 Anthropic 向 SPCX 買臨時算力，價錢約每吉瓦每年 400 億美元，差唔多係傳統雲端商收費嘅三倍；但單一客戶估計佔 SPCX 第三季收入 34.5%，一旦合約放慢、重談或者轉台，人工智能收入線會好受打擊。呢則係公開報導版本。",
+          "url": "https://www.staronlinenews.com/2026/12/citigroup-says-anthropic-pays-elon.html",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "瑞銀：半導體短線策略性睇好（2026 年 12 月 28 日）",
+          "summary": "瑞銀話庫存周期接近尾聲，出年晶片業經營環境會更嚴峻，但短線仍然策略性睇好，理由係市場情緒過份悲觀同板塊估值去到歷史支持區；運算同網絡晶片首選 AVGO，記憶體繼續睇好被低估嘅 MU。呢則係公開報導版本。",
+          "url": "https://www.bbagl.com/feed/news/1741693/",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "巴克萊：Anthropic 第四季增長放慢到低谷（2026 年 12 月 28 日）",
+          "summary": "巴克萊估計 Anthropic 第四季收入按季增長由第三季約 47% 急跌至約 14%，收入約 193 億美元，形容第四季係增長低谷，預期 2027 年上半年重新加速；算力同基建開支佔收入升到 58%，經營線轉蝕 5.67 億美元。呢則係公開報導版本。",
+          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/anthropic-s-margin-test-barclays-flags-a-fourth-quarter-slowdown-while-citi-starts-coverage-at-185/70707745",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "德銀：美國通脹展望，整體回落但核心橫行（2026 年 12 月 28 日）",
+          "summary": "德銀預測美國整體消費物價按年升幅由 2026 年 12 月嘅 3.37% 跌到 2027 年 5 月嘅 1.77%，6 月再回升至 2.38%，跌勢主要靠汽油價；核心通脹未來一年料大致橫行，加價類別淨佔比接近五成，唔似 2% 通脹嗰種形狀。呢則係公開報導版本。",
+          "url": "https://unhidea.com/en/articles/deutsche-bank-u-s-headline-cpi-to-fall-then-rise-while-core-f043c025",
+          "time": "08:55"
+        },
+        {
+          "date": "2026-12-29",
+          "source": "大行報告",
+          "briefing": "大行新報告撮要",
+          "title": "滙豐：2027 年全球經濟展望，增長動能逐步拓寬（2026 年 12 月 29 日）",
+          "summary": "滙豐喺上海發布 2027 年全球經濟展望，預期環球經濟增長 2027 同 2028 年基本保持穩定，增長動能有望逐步拓寬；全球出口量按年增長料由 2026 年嘅 7.1% 放慢到 2027 年嘅 4.8%，外貿拉動力會細返。呢則係公開報導版本。",
+          "url": "https://news.eigeninfo.com/finance-markets/p/5be0159a-b204-45df-8963-872e44421fe8",
+          "time": "08:55"
         }
       ]
     },
