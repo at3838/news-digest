@@ -5,6 +5,15 @@
       "items": [
         {
           "date": "2026-12-30",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "pjfp 文章：Umber Finch: What Anthropic Hid in Claude Desktop and What Is Confirmed",
+          "summary": "Anthropic 喺 Claude Desktop 入面放咗一個叫 Umber Finch 嘅隱藏裝置掃描模組，公司話只係 12 月 15 至 27 日嘅防詐騙測試，影響少過 10% 個人帳戶，拎嘅係雜湊裝置識別碼、硬件同系統資料，冇拎對話或打字內容；但公司承認段程式碼比測試需要闊得多，更新到 20.3155.2 版已經移除。篇文同時提到 METR 審計發現 Anthropic 內部監察只擋到 15% 逼真攻擊嘗試，爭議核心係秘密掃描造成嘅信任損害。",
+          "url": "https://pjfp.com/umber-finch-anthropic-claude-desktop-fingerprinting/",
+          "time": "06:58"
+        },
+        {
+          "date": "2026-12-30",
           "source": "Finimize",
           "briefing": "Finimize Daily（即時）",
           "title": "你嘅hea住睇清單嚟喇：全年最受歡迎嘅洞見，等你終於靜落嚟嗰陣睇",
