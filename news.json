@@ -74,6 +74,276 @@
           "summary": "FTSE 100 全年升約 10% 收官，雖然年內有戰事同加息壓力。",
           "url": null,
           "time": "06:58"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "pjfp 文章：FrontierRSI Explained: Grok 5 Is #1, Claude Was Blocked by Anthropic",
+          "summary": "FrontierRSI 專測 AI 能唔能夠做「改善 AI 本身」嘅研究工作，Grok 5 以 83.4 分排第一、GPT-6.3 Astra 80.4 分第二、Claude Opus 5.6 得 63.5 分第三。Opus 5.6 喺四個預訓練任務合共 16 次嘗試全部俾 Anthropic 自己嘅安全分類器截停而計零分，篇文指呢個零分反映嘅係廠商政策而唔係模型本身做唔到。",
+          "url": "https://pjfp.com/frontierrsi-grok-5-claude-opus-5-6-blocked-ai-research/",
+          "time": "06:58"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "YouTube",
+          "briefing": "YouTube 財經／科技 Podcast 更新（朝早 7 點）",
+          "title": "pjfp 文章：T3OS: Why Theo Built an Operating System for AI Agents, Not You",
+          "summary": "T3OS 係 Theo Browne 新出、專俾 AI coding agent 用嘅開源系統（底層 Ubuntu 26.04 Server，現時 early alpha），設計由 agent 出錯紀錄嘅測試結果決定，唔係就人嘅喜好。實測一部 700 美元迷你電腦喺 agent 日常細檔案工作上整體快過頂配 MacBook Pro 約三成，但安全面要留神：硬碟冇加密、登入資料明文存放，只適合用喺獨立、權限收窄嘅後備機。",
+          "url": "https://pjfp.com/t3os-theo-browne-operating-system-ai-agents/",
+          "time": "06:58"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲新聞：俄烏新年停火大致守得住，歐洲領袖新年講話齊講安全",
+          "summary": "俄烏48小時新年停火大致守得住，雙方互指違規，兩邊再交換戰俘 700 人。馬克龍做最後一次總統新年講話，望停火變停戰，話法國十年內軍費翻倍兼擴大核威懾；德國總理默茨話結束烏戰都係為德國自身安全。澤連斯基話烏軍無人機同導彈技術有進展，正同美國傾買 100 架 F-16；芬蘭再指俄羅斯侵犯領空；塞爾維亞學生運動宣稱贏咗總統選舉，候選人初步得票 83.7%。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "英國新聞：家庭生活成本今年料多約 £1,100，世代禁煙令生效",
+          "summary": "《泰晤士報》頭版話英國家庭今年生活成本要多約 £1,100，主要係能源同食物加價，《每日郵報》話 1 月 1 日起能源費平均再加約 £450。世代禁煙令生效：2008 年之後出世、即係今個星期五起滿 18 歲嘅人，以後永遠唔可以合法買煙。風暴 Eric 帶嚟寒潮，英格蘭發出寒冷健康警報；首相白安迪新年訊息將應對生活成本放喺 2027 年計劃核心；《衛報》揭英格蘭近九成 NHS 信託達唔到癌症等候時間目標。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "英國報章",
+          "briefing": "英國報章早晨摘要",
+          "title": "歐洲財經：富時 100 全年升約一成，英倫銀行險守 4 厘、歐央行加到 2.75 厘",
+          "summary": "倫敦股市年尾交投淡靜收爐，富時 100 全 2026 年升約 10%，年尾收近 10,960 點。英倫銀行 12 月以 5 比 4 票維持利率 4.00 厘不變，下次 2 月 4 日再議；歐洲央行就加息 0.25 厘，存款利率升到 2.75 厘，係 2026 年第三次加息。英鎊兌美元約 1.27，兌歐元約 1.20。",
+          "url": null,
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "Sega Cheng：Tesla 公開第三代人形機械人 Optimus 嘅新片，兩台機械人踢波兼合力搬沙發，仲識跌低執返個波自己救返，作者話關鍵係產能、算力同商業模式幾時跟得上",
+          "summary": "Tesla 公開第三代人形機械人 Optimus 嘅新片，兩台機械人踢波兼合力搬沙發，仲識跌低執返個波自己救返，作者話關鍵係產能、算力同商業模式幾時跟得上",
+          "url": "https://facebook.com/219981/posts/pfbid02Q6A71cih3MnQLCb7ZHK1P6jo4rCzf6pYgAxHx8hNZoMFBMwrUGeYnu5GbhdH2iuVl/",
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "Frontier Signal：同樣講 Tesla 嗰段 Optimus Gen 3 影片，強調全程自主、冇人遙控，靠自身鏡頭同運算完成踢波、搬運同執波",
+          "summary": "同樣講 Tesla 嗰段 Optimus Gen 3 影片，強調全程自主、冇人遙控，靠自身鏡頭同運算完成踢波、搬運同執波",
+          "url": "https://facebook.com/reel/1854446262174864/",
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Facebook",
+          "briefing": "Facebook 美股摘要（朝早 7 點）",
+          "title": "IEObserve 國際經濟觀察：Tesla 終於放出 Optimus 第三代，睇落已經做到實際工作、多台協作，同埋任務失敗之後自己回復再試",
+          "summary": "Tesla 終於放出 Optimus 第三代，睇落已經做到實際工作、多台協作，同埋任務失敗之後自己回復再試",
+          "url": "https://facebook.com/100044239125779/posts/pfbid0v5z5wYJSL3xu5D9oFsKcRDvLWJWRhjRwmKgEx8SdvhaFDrmrS6R4gWb6KKS2EBaHl/",
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "CJay Tech：SpaceX 正式推出 Grok 5，作者引述馬斯克話佢喺用人工智能研發下一代人工智能方面攞到排行榜第一，仲列咗幾項工程同程式測試成績",
+          "summary": "SpaceX 正式推出 Grok 5，作者引述馬斯克話佢喺用人工智能研發下一代人工智能方面攞到排行榜第一，仲列咗幾項工程同程式測試成績",
+          "url": "https://facebook.com/100045240550117/posts/pfbid02tVvJmUAGHCqL8rzuaRgbpBY89krTXATLYQgJoQP7nHR5PJtN593A6tPuwRfNp1Pgl/",
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Kevin Lin：分享點樣令 Muse 唔好成日唔記得規矩，做法係將最常重講嘅規矩寫成「做咩、因為咩」放喺每次開工前必睇嘅固定位置",
+          "summary": "分享點樣令 Muse 唔好成日唔記得規矩，做法係將最常重講嘅規矩寫成「做咩、因為咩」放喺每次開工前必睇嘅固定位置",
+          "url": "https://facebook.com/groups/1844411460113128/permalink/1860466625174278/",
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Facebook",
+          "briefing": "Facebook AI 摘要（朝早 7 點）",
+          "title": "Will 保哥的技術交流中心：macOS 注音輸入法唯音加入人工智能自動校正打字功能，作者話佢已經成為最強注音輸入法",
+          "summary": "macOS 注音輸入法唯音加入人工智能自動校正打字功能，作者話佢已經成為最強注音輸入法",
+          "url": "https://facebook.com/100064322940906/posts/pfbid02Tj3PmjUPt43DmPpfahMMp7N6YFDNyPjvUVcKLR26teDT1e7dRKAeFcrjYGfLo8Yul/",
+          "time": "07:00"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "TheStreet：2027 年職場退休供款上限調高，但個人退休賬戶扣稅額逐步取消嘅安排亦有變，好多儲蓄者實際攞到嘅稅務寬減會比預期少",
+          "summary": "2027 年職場退休供款上限調高，但個人退休賬戶扣稅額逐步取消嘅安排亦有變，好多儲蓄者實際攞到嘅稅務寬減會比預期少",
+          "url": "https://www.threads.com/@thestreet/post/DhpKXmiDpb9",
+          "time": "07:01"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：Sony 入稟控告美國政府，要求退還被裁定唔合法徵收嘅關稅，不過加價之後買咗遊戲主機嘅玩家暫時分唔到退款",
+          "summary": "Sony 入稟控告美國政府，要求退還被裁定唔合法徵收嘅關稅，不過加價之後買咗遊戲主機嘅玩家暫時分唔到退款",
+          "url": "https://www.threads.com/@whaleagent/post/DhpJNijE6tc",
+          "time": "07:01"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "每日一篇教66歲丫媽學投資：回顧過去一年投資有賺有蝕，提醒買正路資產唔好因為帳面一時見紅就當自己做錯，頂得住波動先換到長遠回報",
+          "summary": "回顧過去一年投資有賺有蝕，提醒買正路資產唔好因為帳面一時見紅就當自己做錯，頂得住波動先換到長遠回報",
+          "url": "https://www.threads.com/@teachthe66yearsoldmominvest/post/DhpHKbPEa_Q",
+          "time": "07:01"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Threads",
+          "briefing": "Threads 美股摘要（朝早 7 點）",
+          "title": "WhaleAgent：戰火推高油輪運費，運費期貨基金 BWET 年初入場一千美元年底升到約四萬四千美元，全年升約四千三百三十五個巴仙，不過中途亦試過約一個月跌近一半，波動極大",
+          "summary": "戰火推高油輪運費，運費期貨基金 BWET 年初入場一千美元年底升到約四萬四千美元，全年升約四千三百三十五個巴仙，不過中途亦試過約一個月跌近一半，波動極大",
+          "url": "https://www.threads.com/@whaleagent/post/DhpFx_5EwA4",
+          "time": "07:01"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "Threads",
+          "briefing": "Threads AI 摘要（朝早 7 點）",
+          "title": "WhaleAgent：Microsoft 話旗下專搵軟件漏洞嘅人工智能模型，運算成本只係對手同類模型約一成一，搵到約八成半已知漏洞，表現略遜對手嘅九成左右，一月一日起俾部分客戶試用",
+          "summary": "Microsoft 話旗下專搵軟件漏洞嘅人工智能模型，運算成本只係對手同類模型約一成一，搵到約八成半已知漏洞，表現略遜對手嘅九成左右，一月一日起俾部分客戶試用",
+          "url": "https://www.threads.com/@whaleagent/post/DhpMpbBE9oQ",
+          "time": "07:01"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "每日收市期權監察報告",
+          "briefing": "每日收市期權監察報告",
+          "title": "12月31日收市：標普跌0.90%、連跌第四日，VIX升至17.69",
+          "summary": "S&P 500 收 7,265.61 跌 0.90%、Nasdaq 跌 0.96%、道指跌 0.88%，連跌第四日兼廣度極差（標普得約 59 隻股上升），主因係傳媒報道美國考慮對伊朗新一輪空襲推升油價約 6%，同 10 年期美債息單日升約 14 點子至 5.20%、係 2001 年以來首次以 5% 以上年結。VIX 收 17.69 升 5.17%（Cboe 收市數，同 Yahoo 一致），連升四日；Cboe 最終結算 Total Put/Call 0.95、Index 1.15、SPX 1.33，指數層面保護需求再加碼，但 Equity 得 0.55，個股未見恐慌。期權異常成交 Put 金額約係 Call 嘅 2.45 倍，但俾 ARM 深度價內大 Put 等結構單扭曲，唔好照字面讀成睇淡。情緒中性偏審慎，1 月 1 日元旦休市，下一個交易日 1 月 4 日重點睇 VIX 企唔企得穩 17.69、SPY 守唔守得住 put 牆 720 同債息走向。",
+          "url": null,
+          "time": "07:04"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@KobeissiLetter：美國對加拿大汽車同零件關稅升至 35%，1 月 4 日生效",
+          "summary": "特朗普同加拿大總理 Carney 今個星期傾過，但據 WSJ 報道，較廣泛嘅貿易休戰談判仍然「卡住」，美加貿易戰再度升溫。",
+          "url": "https://x.com/KobeissiLetter/status/2138775979669467498",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@unusual_whales：美國 30 年期按揭利率 2026 年以 7.25% 收尾",
+          "summary": "一年前係 6.15%，今次係 2001 年以來首次有年份以高過 7% 收尾，高按揭利率繼續壓住樓市負擔能力。",
+          "url": "https://x.com/unusual_whales/status/2138820252565987539",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@NickTimiraos：十年期美債息升至 5.197%",
+          "summary": "星期四單日升 0.141 個百分點；全年升 1.044 個百分點，係 2022 年以來最大全年升幅，距離 10 月 5 日 52 星期高位 5.31% 只差 0.113 個百分點。",
+          "url": "https://x.com/NickTimiraos/status/2138744422670204935",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@charliebilello：美國債市回撤已持續 77 個月",
+          "summary": "帖文指呢段回撤係歷來最長。",
+          "url": "https://x.com/charliebilello/status/2138768515025010967",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@charliebilello：標普 500 年底連跌四個月，歷來未見過",
+          "summary": "9 月 -0.5%、10 月 -0.9%、11 月 -3.1%、12 月 -1.1%；自指數 1957 年成立以來，從未試過年底連跌四個月，連連跌三個月都未試過。",
+          "url": "https://x.com/charliebilello/status/2138761038682108289",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@charliebilello：標普 500 全年總回報仍升 7.4%",
+          "summary": "過去 8 年有 7 年上升，過去 18 年有 16 年上升；過去 4 年累計升一倍（+100%），係 1996–1999 年以來最大四年升幅。",
+          "url": "https://x.com/charliebilello/status/2138746585962127413",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@bespokeinvest：Russell 1000 2026 年最佳表現股，Moderna 升 781% 居首",
+          "summary": "頭兩位都係醫療股，之後連續十隻都係科技股。",
+          "url": "https://x.com/bespokeinvest/status/2138761805728006633",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@Convertbond：11–12 月合計跌 4.15%，係 30 年來第五差",
+          "summary": "11 月 -3.10%、12 月 -1.08%；30 年入面只有兩年係最後兩個月齊跌，另一年係 2007 年，相比之下過去 10 年最後兩個月平均升 4.2%。",
+          "url": "https://x.com/Convertbond/status/2138752100377223305",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@SemiAnalysis_：Grok 5 喺 GDPx 評測總排名第三",
+          "summary": "總分 29.9%，僅次於 Claude Opus 5.6（33.7%）同 GPT-Ada（33.6%）；平均每項任務成本 51.28 美元，低過 GPT-6.3 Astra 嘅 117.89 美元一半以上。網絡安全最強：59.3%，每項任務 2.71 美元，係通用模型入面最高；晶片設計 20.9%，亦係排行榜首次有 OpenAI 同 Anthropic 以外嘅模型得分高過 5%。",
+          "url": "https://x.com/SemiAnalysis_/status/2138743159324660041",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@dylan522p：Grok 5 並非由 Anthropic 模型蒸餾而成",
+          "summary": "佢指 Grok 5 喺 GDPx 唔同領域嘅得分同 Anthropic 模型差異好大，使用感覺亦唔同；失敗模式分析顯示，兩者係以好唔同嘅方式出錯。",
+          "url": "https://x.com/dylan522p/status/2138797491889807412",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@zerohedge：Anthropic 承認曾向外判商洩露用戶資料",
+          "summary": "帖文指洩露包括對話標題、逐字 prompt 同電話位置，涉及所有計劃，自 2024 年 6 月起發生；Anthropic 官方承認「搵到一啲錯誤」。",
+          "url": "https://x.com/zerohedge/status/2138836038043001042",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@unusual_whales：Meta 首席 AI 主管 Alexandr Wang 言論惹爭議後致歉",
+          "summary": "據《紐約時報》報道，Wang 喺私人退修會同創辦人講 AI 將會比人類更識建立生意；Wang 話有關言論俾人斷章取義，並為自己用字致歉。",
+          "url": "https://x.com/unusual_whales/status/2138850955001319503",
+          "time": "07:06"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "X財經台",
+          "briefing": "X財經台朝早",
+          "title": "@emollick：現時 AI 最明顯嘅「 jagged frontier」係長篇寫作",
+          "summary": "佢指現時系統唔擅長有意義嘅長篇寫作、原創情節、立體角色、故事弧線同唔老套嘅主題；如果呢幾方面解決到，會係一大突破。",
+          "url": "https://x.com/emollick/status/2138769285958815929",
+          "time": "07:06"
         }
       ]
     },
